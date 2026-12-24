@@ -22,7 +22,7 @@ public final class CrossingFar {
 	private static final int LAP = 3;
 	/** Two storeys that meet are in two pictures, so that no sheet shows a strip of the next one. */
 	public static final int PICTURES = 2;
-	/** How far back the pictures lie in their models, as tools/crossing_far.py writes them, and how much of its height the most upright one leans back. */
+	/** How far back the pictures lie in their models and how much of its height the most upright one leans back. */
 	public static final double LIES = Math.toRadians(60);
 	private static final double LEAST = 0.02;
 

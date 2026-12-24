@@ -36,7 +36,7 @@ import net.minecraft.world.item.Items;
  *
  * <p>Every wave mob sheds lint and has two parts of its own. Each kind of tunnel has one thing its mobs carry, and any of them
  * may have one of eight belongings nobody on site will claim. {@code RiftMobs} holds the drop tables and the Tunnel Salvage
- * branch of the research tree opens the recipes. Every look is a flat icon from tools/flat_rift.py; the base item is only
+ * branch of the research tree opens the recipes. Every look is a flat icon; the base item is only
  * what a client without the pack would see.
  */
 final class RiftSpoils {

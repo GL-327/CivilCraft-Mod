@@ -64,7 +64,7 @@ public final class Between extends Copy {
 		return List.of();
 	}
 
-	/** Every biome of the original has a twin here in this world's own colours (tools/heaven.py). */
+	/** Every biome of the original has a twin here in this world's own colours. */
 	@Override
 	public String twins() {
 		return "heaven";

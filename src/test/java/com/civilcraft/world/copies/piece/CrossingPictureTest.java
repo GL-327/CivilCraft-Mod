@@ -19,7 +19,7 @@ import org.junit.jupiter.api.Test;
 
 /**
  * The picture of the great wall that somebody far off is shown. With {@code CIVILCRAFT_WRITE_CROSSING=1} this looks at every block of the wall from
- * the south and writes down what it is and how far back it lies, for {@code tools/crossing_far.py} to paint. Without it, it only makes sure that
+ * the south and writes down what it is and how far back it lies, for the sheets to be painted from. Without it, it only makes sure that
  * the sheets the pack has are still the sheets the wall is cut into.
  */
 public class CrossingPictureTest {
@@ -91,13 +91,13 @@ public class CrossingPictureTest {
 
 	@Test
 	void thePackHasTheSheetsOfThisWall() throws IOException {
-		Path tools = Path.of("tools");
+		Path kept = Path.of("src/test/resources/crossing_wall.txt");
 		if ("1".equals(System.getenv("CIVILCRAFT_WRITE_CROSSING"))) {
-			ImageIO.write(picture(land()), "png", tools.resolve("crossing_wall.png").toFile());
-			Files.writeString(tools.resolve("crossing_wall.txt"), String.join("\n", lines()) + "\n");
+			ImageIO.write(picture(land()), "png", Path.of("build/crossing_wall.png").toFile());
+			Files.writeString(kept, String.join("\n", lines()) + "\n");
 		}
-		List<String> had = Files.readAllLines(tools.resolve("crossing_wall.txt")).stream().filter(line -> !line.isBlank()).toList();
-		assertEquals(had, lines(), "the wall has changed: run this with CIVILCRAFT_WRITE_CROSSING=1 and then tools/crossing_far.py");
+		List<String> had = Files.readAllLines(kept).stream().filter(line -> !line.isBlank()).toList();
+		assertEquals(had, lines(), "the wall has changed: run this with CIVILCRAFT_WRITE_CROSSING=1 and paint the sheets again");
 		for (CrossingFar.Sheet sheet : CrossingFar.sheets()) {
 			assertTrue(Files.exists(Path.of("src/main/resources/assets/civilcraft/items/crossing/far_" + sheet.number() + ".json")), "sheet " + sheet.number() + " has no picture");
 		}

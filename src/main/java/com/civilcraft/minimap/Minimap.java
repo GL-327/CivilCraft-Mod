@@ -111,12 +111,12 @@ public final class Minimap {
 	// The corner map
 	//
 	// The map in the top left corner is text. Each square is one character of the civilcraft:minimap font, coloured by the text
-	// colour, and the pack's text shader moves every one to its place in the corner (tools/minimap.py). The text rides in the
+	// colour, and the pack's text shader moves every one to its place in the corner. The text rides in the
 	// titles of two boss bars of the player's own, whose strips the pack leaves blank: one for the ground, which is long and
 	// changes only when the player steps onto another block, and one for the marks on top of it, which is short and changes
 	// as often as anyone turns or moves. The old map item still works for anyone who kept one, but nobody is given a new one.
 
-	/** Tiles across and down, and the first character of the fonts. Kept in step with tools/minimap.py. */
+	/** Tiles across and down, and the first character of the fonts. Kept in step with the font files. */
 	static final int TILES = 80;
 	private static final int FIRST_TILE = 0xE000;
 	/** The ground is looked at again this often even when the player stands still, for what was built or dug meanwhile. */

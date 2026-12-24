@@ -13,7 +13,7 @@ import net.minecraft.world.entity.Pose;
 
 /**
  * How a player shaped body is built: slim arms or broad ones, how tall it stands next to a player and how it holds itself. The art
- * tool writes one for every suit into {@code civilcraft/mob_builds.json} (tools/mob_builds.py).
+ * tool writes one for every suit into {@code civilcraft/mob_builds.json}.
  */
 record MobBuild(boolean slim, double height, Pose pose) {
 	static final MobBuild PLAIN = new MobBuild(false, 1, Pose.STANDING);

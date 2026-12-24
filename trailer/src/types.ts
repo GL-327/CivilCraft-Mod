@@ -1,4 +1,4 @@
-// One entry of src/timeline.json. Clips play back to back; music/score.py reads the same file for its hits.
+// One entry of src/timeline.json. Clips play back to back.
 export type Clip = {
 	kind: "film" | "ui" | "black" | "title" | "end";
 	// footage/<shot>.mp4 for film, ui/<shot>.png for ui.

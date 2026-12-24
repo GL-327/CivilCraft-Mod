@@ -16,8 +16,6 @@ import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
-import java.util.regex.Matcher;
-import java.util.regex.Pattern;
 import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
@@ -489,23 +487,5 @@ class LettersAndLinesTest {
 		assertTrue(Finds.reached(10.5, 70, 0.5, new net.minecraft.core.BlockPos(0, 64, 0)));
 		assertFalse(Finds.reached(30.5, 70, 0.5, new net.minecraft.core.BlockPos(0, 64, 0)));
 		assertFalse(Finds.reached(0.5, 90, 0.5, new net.minecraft.core.BlockPos(0, 64, 0)), "not from far above");
-	}
-
-	@Test
-	void copykitKnowsTheSameOldNumbers() throws IOException {
-		String kit = Files.readString(Path.of("tools/copykit.py"), StandardCharsets.UTF_8);
-		Matcher pairs = Pattern.compile("'([0-9.]+)': '([A-Za-z0-9.]+)'").matcher(kit.substring(kit.indexOf("LABELS = {")));
-		Map<String, String> found = new LinkedHashMap<>();
-		while (pairs.find() && found.size() < Renames.LABELS.size()) {
-			found.put(pairs.group(1), pairs.group(2));
-		}
-		assertEquals(Renames.LABELS, found);
-		Matcher lines = Pattern.compile("(\\d+): '([A-Za-z ]+)'").matcher(kit.substring(kit.indexOf("LINES = {"), kit.indexOf("}", kit.indexOf("LINES = {"))));
-		int count = 0;
-		while (lines.find()) {
-			assertEquals(Copies.lineName(Integer.parseInt(lines.group(1))), lines.group(2), "line " + lines.group(1));
-			count++;
-		}
-		assertEquals(Copy.LINES, count, "copykit knows all twelve lines");
 	}
 }

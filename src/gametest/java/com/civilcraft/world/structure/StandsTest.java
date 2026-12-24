@@ -27,7 +27,7 @@ import net.minecraft.world.level.block.state.BlockState;
 /**
  * Whatever a structure is drawn with has to be able to stay where it is. A flower on bare stone or a lantern under a leaf hangs on until
  * somebody touches the block beside it, and then it drops. Every structure is looked at as it is drawn, on grass. What would fall is
- * printed with its cell, and {@code tools/stands.py} mends the drawings from that.
+ * printed with its cell, so the drawing can be mended.
  */
 public class StandsTest {
 	private static final int SHOWN = 12;

@@ -30,7 +30,7 @@ import net.minecraft.world.phys.shapes.CollisionContext;
 
 /**
  * Takes what a doorway shows of each copy in CC_COPIES (all of them with none): five square pictures from where people step out of it,
- * and how far off everything ahead is. {@code tools/doorway.py} makes the sprites from them. Run with {@code -Ptests=doorphotos}.
+ * and how far off everything ahead is. The sprites are made from them. Run with {@code -Ptests=doorphotos}.
  */
 public final class DoorPhotosTest implements FabricClientGameTest {
 	/** Texels across the half sphere of distances. The picture is twice as fine. */

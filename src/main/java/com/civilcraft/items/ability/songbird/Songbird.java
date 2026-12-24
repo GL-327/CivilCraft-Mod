@@ -45,7 +45,7 @@ import org.jspecify.annotations.Nullable;
  */
 public final class Songbird {
 	public static final String MACE = "songbirds_requiem";
-	/** The whistle, in the pack as civilcraft:songbird.whistle with six takes (tools/songbird_whistle.py). */
+	/** The whistle, in the pack as civilcraft:songbird.whistle with six takes. */
 	public static final SoundEvent WHISTLE = SoundEvent.createVariableRangeEvent(Ids.of("songbird.whistle"));
 	/** How far a sound is sent. Anybody further than this from the killer hears the victim's end of it only if they are near that. */
 	private static final double HEARD = 16;

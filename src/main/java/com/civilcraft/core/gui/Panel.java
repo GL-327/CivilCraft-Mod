@@ -8,8 +8,8 @@ import net.minecraft.network.chat.Style;
 
 /**
  * The art behind a menu. A chest menu is a vanilla window, so its look is one glyph of the civilcraft:gui font put
- * in the window's title and moved left until it covers the window. {@code tools/gui.py} draws the glyphs and the code
- * points here are kept in step with it.
+ * in the window's title and moved left until it covers the window. The code points here are
+ * kept in step with the font file.
  */
 public final class Panel {
 	/** White, or the font tints the art with the colour of the text. */

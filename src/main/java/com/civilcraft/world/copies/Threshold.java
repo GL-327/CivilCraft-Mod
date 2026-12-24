@@ -16,8 +16,8 @@ import net.minecraft.world.phys.Vec3;
 import org.jspecify.annotations.Nullable;
 
 /**
- * What a doorway stands in. Where people step out of one there is the whole works, a structure of its own (structures/gate_*.json, drawn by
- * {@code tools/gate.py}): two presses with their jaws on the frame, coolant, coils and a desk on either side. A way down in the
+ * What a doorway stands in. Where people step out of one there is the whole works, a structure of its own (structures/gate_*.json):
+ * two presses with their jaws on the frame, coolant, coils and a desk on either side. A way down in the
  * middle of somebody's hall has a frame that two people could carry, put up out of what they had.
  *
  * @param foot the middle of the sill, at floor height

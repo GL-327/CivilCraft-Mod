@@ -5,7 +5,7 @@ import java.util.List;
 import org.jspecify.annotations.Nullable;
 
 /**
- * What one custom mob wears, as names of art made by {@code tools/mob_looks.py}. A name {@code n} stands for these files under
+ * What one custom mob wears, as names of its art. A name {@code n} stands for these files under
  * {@code assets/civilcraft}:
  * <ul>
  * <li>suit: {@code equipment/mob/n.json} and the sheets {@code textures/entity/equipment/humanoid/mob/n.png} and

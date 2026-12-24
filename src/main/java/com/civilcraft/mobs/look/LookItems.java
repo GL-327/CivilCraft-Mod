@@ -26,7 +26,7 @@ final class LookItems {
 
 	/**
 	 * A piece drawn from an equipment asset: {@code mob/<name>} names {@code equipment/mob/<name>.json}. The model has no file and
-	 * a Java client never asks for it. It is how the Bedrock pack tells one piece of paper from another (tools/bedrock_pack.py).
+	 * a Java client never asks for it. It is how the Bedrock pack tells one piece of paper from another.
 	 */
 	static ItemStack worn(EquipmentSlot slot, String asset) {
 		ItemStack stack = base();

@@ -4,8 +4,8 @@ import java.util.List;
 
 /**
  * Where the Capitol's monorail runs and when. The way is a figure of eight whose two halves cross in the great hall at two heights, and the
- * timetable is the same every round, so where a train is follows from the clock alone. The builder draws the beam from the same numbers in
- * {@code tools/capitol_plan.py}. Places are in the city's own frame: x east, z south, the crossing in the middle at 0, 0.
+ * timetable is the same every round, so where a train is follows from the clock alone. The beam is drawn from the
+ * same numbers. Places are in the city's own frame: x east, z south, the crossing in the middle at 0, 0.
  */
 final class Track {
 	private static final double HUB = 70;

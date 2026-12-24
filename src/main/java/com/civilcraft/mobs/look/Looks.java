@@ -1,8 +1,8 @@
 package com.civilcraft.mobs.look;
 
 /**
- * Which look each custom mob type wears, and the types that keep the vanilla one on purpose. The art is made by
- * {@code tools/mob_looks.py} and {@code tools/mob_looks_*.py}; a name here is the name of a function there. A shell raised or
+ * Which look each custom mob type wears, and the types that keep the vanilla one on purpose. A name here is
+ * the name of the art in the pack. A shell raised or
  * zoomed here must match the lift and zoom the shell was drawn with.
  */
 final class Looks {

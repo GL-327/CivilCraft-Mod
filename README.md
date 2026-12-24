@@ -112,7 +112,7 @@ src/main/java/com/civilcraft/
   mixin/        the places where the game itself had to be patched
 structures/     every building as a JSON spec
 look/           an optional pack for the game's own items
-tools/          Python scripts that draw models, icons and buildings
+tools/          Gradle and shell helpers for building, testing and live updates
 docs/           lore, a list of places and how to write a copy
 ```
 
@@ -121,7 +121,7 @@ Vanilla health is shown on a larger scale: one point of it is 5 HP and a player'
 ## Adding things
 
 - **An item, a set or a recipe** is a row in one of the files in `items/content`.
-- **A model** is a JSON file in `assets/civilcraft/models/item`, named on the item with `.model("name")`. [tools/README.md](tools/README.md) shows how to draw one.
+- **A model** is a JSON file in `assets/civilcraft/models/item`, named on the item with `.model("name")`.
 - **A boss** extends `BossFight`. `mobs/example/BarrowBrute.java` is a small one to start from.
 - **A station** is one `StationTypes.register` call. `world/station/Workbench.java` is the shortest example.
 - **A copy** is one file in `world/copies/kinds`, one line in `AllCopies` and its buildings in `structures/`. [docs/copies-authoring.md](docs/copies-authoring.md) goes through it step by step.

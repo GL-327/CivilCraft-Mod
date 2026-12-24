@@ -22,7 +22,7 @@ import net.minecraft.world.entity.decoration.Mannequin;
 import net.minecraft.world.item.ItemStack;
 
 /**
- * Holds one item of every motion class (see {@code MOTIONS} in {@code tools/models.py}) in first person, third person from
+ * Holds one item of every motion class in first person, third person from
  * the front and from the side, idle and with its button held: attack against a bedrock wall, or use for a channelled item.
  * The first shot with the button down is a few ticks in, so a swing shows. The side view is a mannequin holding the item,
  * so it shows the swing and the use pose but not the attack model, which is only for the player whose eyes these are. Run

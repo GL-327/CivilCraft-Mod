@@ -22,7 +22,7 @@ import org.jspecify.annotations.Nullable;
 /**
  * The void ores as blocks of their own, each with its own face. A client without the mod cannot be sent a new block, so every
  * ore borrows one of the note block's many states that nobody hears the difference between, and the pack paints that state
- * with the ore's texture (tools/ore_blocks.py). To the server it is a plain block of rock that pickaxes cut.
+ * with the ore's texture. To the server it is a plain block of rock that pickaxes cut.
  *
  * <p>Until this is registered, which tests never do, an ore wears the vanilla block in its table row instead.
  */

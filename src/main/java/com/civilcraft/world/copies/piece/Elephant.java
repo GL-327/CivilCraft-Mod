@@ -5,7 +5,7 @@ import org.joml.Quaternionf;
 
 /**
  * One elephant of E12 as sums: a jointed board forty blocks high at the shoulder with a castle on his back. Where each of his parts is pinned to
- * the next and how it hangs at a moment of his walk. {@code tools/crossing_elephant.py} paints the parts and has the same numbers.
+ * the next and how it hangs at a moment of his walk. The pictures of the parts are painted to the same numbers.
  *
  * <p>A place on him is counted from the ground under his middle: {@code a} forward, {@code h} up and {@code b} to his right, in blocks. An angle is
  * counted from hanging straight down and is more than nought when the lower end is in front.

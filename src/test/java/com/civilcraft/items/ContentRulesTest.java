@@ -53,7 +53,7 @@ class ContentRulesTest {
 				missing.add(item.id());
 			}
 		}
-		assertTrue(missing.isEmpty(), "no model from tools/models.py or icon from tools/flat.py for " + missing);
+		assertTrue(missing.isEmpty(), "no model or icon for " + missing);
 	}
 
 	@Test
@@ -73,7 +73,7 @@ class ContentRulesTest {
 				continue;
 			}
 			String worn = item.look().worn();
-			assertNotNull(worn, item.id() + " has no worn textures from tools/armor.py");
+			assertNotNull(worn, item.id() + " has no worn textures");
 			boolean leggings = item.kind() == ItemKind.LEGGINGS;
 			BufferedImage sheet = sheet(leggings ? "humanoid_leggings" : "humanoid", worn);
 			int paint = switch (item.kind()) {

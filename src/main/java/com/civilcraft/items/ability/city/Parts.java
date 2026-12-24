@@ -14,8 +14,8 @@ import net.minecraft.world.item.Items;
 import net.minecraft.world.item.component.CustomModelData;
 
 /**
- * The pieces the goods are drawn with: the car, the bones, the dome and the rest from models/item/city, which {@code tools/city_props.py}
- * makes. The middle of a piece stands where the transform says, its front looks to +Z and at scale 1 sixteen of its units are a block.
+ * The pieces the goods are drawn with: the car, the bones, the dome and the rest from models/item/city.
+ * The middle of a piece stands where the transform says, its front looks to +Z and at scale 1 sixteen of its units are a block.
  */
 final class Parts {
 	private Parts() {

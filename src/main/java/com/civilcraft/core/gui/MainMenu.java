@@ -46,7 +46,7 @@ public final class MainMenu extends Menu {
 	/**
 	 * The rows, top to bottom. An entry goes in the first row that has a word of its name, so a feature needs no row of
 	 * its own to be found: a name that matches nothing lands in the last one. The panel has each row's name engraved on
-	 * the tab at its left, so the names here are kept in step with {@code tools/gui.py}.
+	 * the tab at its left, so the names here are kept in step with the picture.
 	 */
 	private enum Group {
 		YOU("You", "&b", "Your stats, your skills and what you carry",

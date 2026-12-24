@@ -153,7 +153,7 @@ public final class Finds {
 		return false;
 	}
 
-	/** One of the pieces of models/item/finds, which {@code tools/finds_props.py} makes. Its middle stands where the transform says. */
+	/** One of the pieces of models/item/finds. Its middle stands where the transform says. */
 	public static ItemDisplayElement piece(String name, Xf xf) {
 		ItemStack stack = new ItemStack(Items.PAPER);
 		stack.set(DataComponents.ITEM_MODEL, Ids.of("finds/" + name));

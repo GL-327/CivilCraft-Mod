@@ -32,7 +32,7 @@ layout(location = 4) out vec4 overlayColor;
 
 layout(location = 5) out vec2 texCoord0;
 #ifndef OIT_ALPHA_ONLY
-// CivilCraft: a doorway to another copy is one flat sprite, and item.fsh looks through it (tools/doorway.py makes the sprites).
+// CivilCraft: a doorway to another copy is one flat sprite, and item.fsh looks through it.
 // Eight by eight texels in each corner of the picture say which corner it is, so nothing but a doorway is ever touched: red 211,
 // green 37 and in blue 40 for the top left, 41 top right, 42 bottom left, 43 bottom right, four more for a round doorway, whose
 // quad ends nearer the edge. What the fragment needs: the kind and where the picture starts in the atlas, how far across and down

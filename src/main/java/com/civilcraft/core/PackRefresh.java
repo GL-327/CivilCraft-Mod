@@ -61,7 +61,7 @@ public final class PackRefresh {
 
 	static String describe(Path file, String id) throws IOException {
 		return "Pack built: " + String.format("%.1f", Files.size(file) / 1_048_576.0) + " MB. A host that serves it needs resource-pack-sha1="
-			+ sha1(file) + " and resource-pack-id=" + id + ". Bedrock players need python tools/bedrock_pack.py and a restart of the proxy.";
+			+ sha1(file) + " and resource-pack-id=" + id + ". The pack for Bedrock players has to be made again as well, and the proxy restarted.";
 	}
 
 	private static void register(CommandDispatcher<CommandSourceStack> dispatcher) {

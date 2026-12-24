@@ -28,7 +28,7 @@ import org.jspecify.annotations.Nullable;
 public final class Pack {
 	private static final int WHITE = 0xFFFFFF;
 	private static final String[] IN_HAND = {"firstperson_righthand", "firstperson_lefthand", "thirdperson_righthand", "thirdperson_lefthand"};
-	/** Folder of the flat pictures of box models, drawn by {@code tools/icons.py}. */
+	/** Folder of the flat pictures of box models. */
 	private static final String ICONS = "icon/";
 	/** Folder of the second definitions, which show the box model everywhere. See {@link #solid}. */
 	static final String SOLID = "solid/";
@@ -94,7 +94,7 @@ public final class Pack {
 		return Json.GSON.toJson(root);
 	}
 
-	/** The flat picture {@code tools/icons.py} drew of the look's box model, or null when it has none: a flat item, or a machine that stays a box. */
+	/** The flat picture of the look's box model, or null when it has none: a flat item, or a machine that stays a box. */
 	static @Nullable String flatIcon(Look look) {
 		String shown = look.iconDye() >= 0 ? null : look.shownModel();
 		return shown != null && Look.hasModel(ICONS + shown) ? ICONS + shown : null;
@@ -141,7 +141,7 @@ public final class Pack {
 		int dye = look.iconDye();
 		if (dye >= 0) {
 			// The vanilla leather piece in the set's colour. Its first layer takes the dye and the overlay stays as it is. A set with
-			// worn textures also has its pattern on top, painted by tools/armor_icons.py.
+			// worn textures also has its pattern on top.
 			JsonObject json = new JsonObject();
 			json.addProperty("type", "minecraft:model");
 			String pattern = look.worn() == null ? null : "armor_icon/" + look.worn() + "_" + look.piece();
@@ -290,7 +290,7 @@ public final class Pack {
 	}
 
 	/**
-	 * A set's own worn textures, painted by {@code tools/armor.py}: one sheet for the helmet, chestplate and boots and one for the
+	 * A set's own worn textures: one sheet for the helmet, chestplate and boots and one for the
 	 * leggings, both named after the set. Baby mobs use a sheet with another layout that the sets do not paint, so one that picks
 	 * a piece up wears the plain material.
 	 */

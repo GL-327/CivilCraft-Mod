@@ -32,16 +32,10 @@ replay_*.log
 # structure tool output and caches
 /structures/renders/
 /structures/exports/
-__pycache__/
-.pytest_cache/
 
 # written by tests and dev runs
 /config/
 /logs/
-
-# python
-**/__pycache__/
-*.pyc
 
 # alternate build folders
 build-alt/

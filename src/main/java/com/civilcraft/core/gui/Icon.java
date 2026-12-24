@@ -25,7 +25,7 @@ public final class Icon {
 	private final List<Component> lore = new ArrayList<>();
 	private boolean glint;
 	private int count = -1;
-	/** A model of the menu art in place of the item's own. See {@code tools/gui.py}. */
+	/** A model of the menu art in place of the item's own. */
 	private Identifier model;
 	/** Shows nothing when the pointer is on it. */
 	private boolean silent;
@@ -56,7 +56,7 @@ public final class Icon {
 		return new Icon(() -> copy, true);
 	}
 
-	/** A button drawn by the menu art: back, close, search and the rest of {@code tools/gui.py}. */
+	/** A button drawn by the menu art: back, close, search and the rest. */
 	public static Icon gui(String art) {
 		Icon icon = new Icon(Items.PAPER::getDefaultInstance, true);
 		icon.model = Ids.of("gui/" + art);

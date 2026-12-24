@@ -127,7 +127,7 @@ class MobLookTest {
 				continue;
 			}
 			MobBuild build = MobBuild.of(look.suit());
-			assertTrue(build != MobBuild.PLAIN, look.suit() + " has no build, run tools/mob_looks.py");
+			assertTrue(build != MobBuild.PLAIN, look.suit() + " has no build in mob_builds.json");
 			assertTrue(build.height() >= 0.6 && build.height() <= 1.3, look.suit() + " stands " + build.height() + " times a player");
 			assertTrue(List.of(Pose.STANDING, Pose.CROUCHING, Pose.SWIMMING).contains(build.pose()), look.suit() + " holds itself as " + build.pose());
 			slim += build.slim() ? 1 : 0;

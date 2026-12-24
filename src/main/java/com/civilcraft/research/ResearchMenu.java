@@ -168,7 +168,7 @@ public final class ResearchMenu {
 
 	/**
 	 * Where node index of a branch sits on its page: three to a row, read left to right and then right to left, on rows 1, 3,
-	 * 5 and 7. Kept in step with path_cell in tools/gui.py, which draws the track between them.
+	 * 5 and 7. Kept in step with the panel, which has the track between them drawn on it.
 	 */
 	static int pathSlot(int index) {
 		int lap = index / 3;
@@ -906,7 +906,7 @@ public final class ResearchMenu {
 
 	/**
 	 * One set on a page of its own: the armour down a stand on the left as it is worn, its weapons and its tools in two blocks
-	 * beside it, and under the bar what wearing it does and what it is made of. Kept in step with set_page in tools/gui.py.
+	 * beside it, and under the bar what wearing it does and what it is made of. Kept in step with the panel.
 	 */
 	private static final class SetView extends Menu {
 		/** Places for weapons, and as many again for tools: three rows of five. */

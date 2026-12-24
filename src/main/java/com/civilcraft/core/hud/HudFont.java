@@ -7,8 +7,8 @@ import net.minecraft.network.chat.MutableComponent;
 import net.minecraft.network.chat.Style;
 
 /**
- * The civilcraft:hud font that {@code tools/hud.py} writes: the vanilla letters moved down to just above the experience level,
- * the stat icons and blank advances for placing text. The code points here are kept in step with that script.
+ * The civilcraft:hud font: the vanilla letters moved down to just above the experience level,
+ * the stat icons and blank advances for placing text. The code points here are kept in step with the font file.
  */
 public final class HudFont {
 	public static final Style STYLE = Style.EMPTY.withFont(new FontDescription.Resource(Ids.of("hud"))).withBold(false).withItalic(false);

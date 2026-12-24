@@ -26,7 +26,7 @@ public record Look(Item base, int tint, boolean glinting, @Nullable String model
 	static final String[] WORN_LAYERS = {"humanoid", "humanoid_leggings"};
 	private static final String[] PIECES = {"helmet", "chestplate", "leggings", "boots"};
 	private static final java.util.Map<String, Boolean> MODELS = new java.util.concurrent.ConcurrentHashMap<>();
-	/** Each set's inventory colour, written by {@code tools/armor.py}. */
+	/** Each set's inventory colour. */
 	private static final java.util.function.Supplier<java.util.Map<String, Integer>> COLOURS = com.google.common.base.Suppliers.memoize(Look::readColours);
 
 	private static java.util.Map<String, Integer> readColours() {
@@ -82,7 +82,7 @@ public record Look(Item base, int tint, boolean glinting, @Nullable String model
 
 	/**
 	 * The set's own worn textures: {@code textures/entity/equipment/humanoid/<name>.png} for the helmet, chestplate and boots and
-	 * {@code humanoid_leggings/<name>.png} for the leggings, both painted by {@code tools/armor.py}. Clients without the pack keep
+	 * {@code humanoid_leggings/<name>.png} for the leggings. Clients without the pack keep
 	 * the material given to {@link #armor}.
 	 */
 	public Look worn(String name) {
@@ -90,7 +90,7 @@ public record Look(Item base, int tint, boolean glinting, @Nullable String model
 	}
 
 	/**
-	 * Also wears {@code textures/entity/equipment/wings/<name>.png}, painted by {@code tools/armor.py}. The client draws that layer
+	 * Also wears {@code textures/entity/equipment/wings/<name>.png}. The client draws that layer
 	 * with the elytra model for any chestplate that has an equipment asset, glider or not: folded on the back while walking and
 	 * spread while gliding. Only a chestplate with {@link #worn} textures can carry it.
 	 */
@@ -107,7 +107,7 @@ public record Look(Item base, int tint, boolean glinting, @Nullable String model
 		return tinted() || shownModel() != null || iconDye() >= 0;
 	}
 
-	/** The model the pack shows for this look: a set's head for its helmet (written by {@code tools/armor.py}), otherwise {@link #model}. */
+	/** The model the pack shows for this look: a set's head for its helmet, otherwise {@link #model}. */
 	public @Nullable String shownModel() {
 		String head = headModel();
 		return head != null ? head : model;
@@ -154,7 +154,7 @@ public record Look(Item base, int tint, boolean glinting, @Nullable String model
 		return worn != null ? ResourceKey.create(EquipmentAssets.ROOT_ID, Ids.of(worn)) : armor.asset();
 	}
 
-	/** Whether {@code tools/models.py} or {@code tools/armor.py} has written a model of this name. Asked often, so remembered. */
+	/** Whether the pack has a model of this name. Asked often, so remembered. */
 	static boolean hasModel(String name) {
 		return MODELS.computeIfAbsent(name, key -> Look.class.getResource("/assets/civilcraft/models/item/" + key + ".json") != null);
 	}
@@ -165,7 +165,7 @@ public record Look(Item base, int tint, boolean glinting, @Nullable String model
 			throw new IllegalStateException(itemId + ": a tint or custom model needs a flat vanilla item as its base, not a block item");
 		}
 		if (tinted() && model != null && model.startsWith("flat/")) {
-			throw new IllegalStateException(itemId + ": a flat icon from tools/flat.py is drawn in its own colours, so it takes no tint");
+			throw new IllegalStateException(itemId + ": a flat icon is drawn in its own colours, so it takes no tint");
 		}
 		if ((trimPattern != null) != (trimMaterial != null)) {
 			throw new IllegalStateException(itemId + ": a trim needs both a pattern and a material");

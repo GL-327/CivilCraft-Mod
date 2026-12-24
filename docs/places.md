@@ -1,6 +1,6 @@
 # What stands in the copies
 
-Every place somebody can come across in a copy, with how large it is in blocks and what it is. There are 551 of them in 76 copies. Written by `tools/places_doc.py` from the drawings, so change those and not this.
+Every place somebody can come across in a copy, with how large it is in blocks and what it is. There are 551 of them in 76 copies. The sizes come from the drawings in `structures/`.
 
 ## A1 The Morning
 

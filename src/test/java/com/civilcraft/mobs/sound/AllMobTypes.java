@@ -4,9 +4,6 @@ import com.civilcraft.items.TestItems;
 import com.civilcraft.mobs.MobType;
 import java.nio.file.Files;
 import java.nio.file.Path;
-import java.util.ArrayList;
-import java.util.List;
-import net.minecraft.core.registries.BuiltInRegistries;
 
 /** Loads every class that defines custom mobs and registers the copies, so {@link MobType#all()} is the whole list. */
 final class AllMobTypes {
@@ -32,16 +29,6 @@ final class AllMobTypes {
 			}
 		}
 		// The copies are not registered here: that puts their items into the shared registry after the game has bound its
-		// components, and every later test that reads the item registry fails. tools/mob_sounds.py keeps their rows.
-	}
-
-	/** One tab separated line per type: id, name, base entity, family. Feeds tools/mob_sounds.py. */
-	static List<String> rows() {
-		List<String> rows = new ArrayList<>();
-		for (MobType t : MobType.all()) {
-			rows.add(t.id() + "\t" + t.name() + "\t" + BuiltInRegistries.ENTITY_TYPE.getKey(t.entityType()).getPath() + "\t" + t.family());
-		}
-		rows.sort(null);
-		return rows;
+		// components, and every later test that reads the item registry fails.
 	}
 }

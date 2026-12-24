@@ -24,7 +24,7 @@ import net.minecraft.world.level.block.state.BlockState;
 import org.jspecify.annotations.Nullable;
 
 /**
- * One structure spec turned into a block grid, built the way {@code tools/structure/structure_tool/spec.py} builds it: a
+ * One structure spec turned into a block grid: a
  * palette of roles, then {@code set}, {@code fill} and {@code hollow} ops in order, later ops over earlier ones. Y 0 is the
  * ground course. A spec that cannot be read is logged once and left out.
  */

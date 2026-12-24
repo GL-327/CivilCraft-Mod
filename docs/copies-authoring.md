@@ -1,6 +1,6 @@
 # Writing a copy
 
-How a copy is made. Two files each, and nothing else needs touching except one line in `AllCopies.every()`. The finished examples are `kinds/Twin.java` with `tools/copy_002.py`, and `kinds/LeftHand.java` with `tools/copy_003.py`. Read both pairs before writing one.
+How a copy is made. One Java file, its art in the pack and its buildings in `structures/`. Nothing else needs touching except one line in `AllCopies.every()`. The finished examples are `kinds/Twin.java` and `kinds/LeftHand.java`. Read both before writing one.
 
 Every copy has to be fully unique. If a piece of land, a structure, a weapon's effect or a boss move could be lifted into another copy with the colours changed, it is not done.
 
@@ -18,7 +18,7 @@ Names and the story of each copy are in `docs/LORE.md`. Where a copy sits, its l
 
 A copy is a line (1 to 12) and a letter (A to F): label `B3`, world `copy_b3`. Lines 11 and 12 are the great copies. Their nodes open with their section and never hold the next one up, so they can be written in any order. The letter sets how strong everything in it is: creature level, gear strength, gear tier, warp and prices all come from the table in `Letter.java` and are the same for every copy of that letter. Nothing in a copy file sets them. The Bottom comes after the last letter of every line. A copy off the lines has a label with a point in it, such as `103.5` or the tutorial's `1.5`, borrows a letter's strength and is never next on a line.
 
-The thirty copies that had numbers keep the number as the name of their files and their seed (`Copy.files()`, from the table in `Renames.java`), so their ground never changes. A new copy's files go by its label in lower case: biomes in `worldgen/biome/copies/a3/`, the art in `tools/copy_a3.py` with `Copy('a3')`.
+The thirty copies that had numbers keep the number as the name of their files and their seed (`Copy.files()`, from the table in `Renames.java`), so their ground never changes. A new copy's files go by its label in lower case: biomes in `worldgen/biome/copies/a3/`.
 
 ## The Java file: `src/main/java/com/civilcraft/world/copies/kinds/<Name>.java`
 
@@ -65,10 +65,10 @@ Anything bigger than a structure spec (they stop at about 63 blocks and are past
   - `new Rect(x, z, sizeX, sizeZ)` is a block of ground: a pyramid, terraces, a pit. `.cells(8, 8)` cuts it into a grid and every column knows its `cellX`, `cellZ` and where it is in the cell.
   - `.bays(80)` cuts a shape into that many bays of the same length, `.bay(41)` into bays that long. Every column then knows `bay`, `inBay`, `fromBayMiddle()` and `fromBayEnd()`, which is all one arch needs.
   - `.reaches(below, above)` says how far under and over its `base` it goes. The piece reports its own `bounds()` from these.
-- **Sections.** A lambda `(c, at) -> ...` that sets blocks with `c.set` and `c.fill`, heights from `at.base`. It must depend on nothing but `at`. `Sections.steps(rise, run, most, body, top)` is a pyramid or terraces, `Sections.alongBays(spec, dy)` lays an ordinary spec from `structures/` in every bay, bent round a ring or along a strip (its x along the bay, its z inward), and `Sections.inCells(spec, dy, turn)` lays one in every cell of a grid, turned as you like. So one bay of arches, one bay of pigeonholes, one clay figure or one house front is drawn as a small spec with `c.build` and repeated as far as you want.
+- **Sections.** A lambda `(c, at) -> ...` that sets blocks with `c.set` and `c.fill`, heights from `at.base`. It must depend on nothing but `at`. `Sections.steps(rise, run, most, body, top)` is a pyramid or terraces, `Sections.alongBays(spec, dy)` lays an ordinary spec from `structures/` in every bay, bent round a ring or along a strip (its x along the bay, its z inward), and `Sections.inCells(spec, dy, turn)` lays one in every cell of a grid, turned as you like. So one bay of arches, one bay of pigeonholes, one clay figure or one house front is drawn as a small spec and repeated as far as you want.
 - **Named spots.** `.zone("subject", dx, dy, dz)`, `"thin"` and `"post"` are found by the copy's default hooks, so a piece can hold all three. Any other name is yours to read with `zone(name)`.
 - **Things that move.** `.mover(Mover.grid(...))` or `Mover.at(...)`: the spots where something moves and what to show there, as a `Scene` of one to eight display blocks with tweens on `scene.every`. Once a second each person gets the six nearest spots within 64 blocks and a world shows 24 at most, so ten thousand heads that turn cost the same as six. Never spawn mobs for this.
-- **Height.** A copy's world runs from y -64 to 319, and every piece must fit, which `CopyPrep` checks and logs. A copy with land of its own may ask for up to 512 high from y -64 (to y 447) with `c.world(..., height=448)` in its `tools/copy_*.py`; a test holds every world to that. A copy made from the original's ground keeps 384. A taller world makes every chunk a little slower to make, and Bedrock clients only know a world of y -64 to 319, so Bedrock players through Geyser will most likely not see anything above it. Check that on the Bedrock proxy before a copy relies on it.
+- **Height.** A copy's world runs from y -64 to 319, and every piece must fit, which `CopyPrep` checks and logs. A copy with land of its own may ask for up to 512 high from y -64 (to y 447) in its dimension type; a test holds every world to that. A copy made from the original's ground keeps 384. A taller world makes every chunk a little slower to make, and Bedrock clients only know a world of y -64 to 319, so Bedrock players through Geyser will most likely not see anything above it. Check that on the Bedrock proxy before a copy relies on it.
 - **Look at it.** `/cca piece colosseum` opens a world of its own with flat grass and only the piece on it, made as you walk, and stands you outside the apron. `/cca piece close` throws it away. Add a new piece to `PiecePreview.PIECES` to see it the same way.
 - **Speed.** A chunk asks for 256 columns, each of which may run every section of every shape over it. Work out a column from sums, never by looking at blocks or other columns. The arena does one oval sum and a loop up its height for each column.
 
@@ -91,19 +91,16 @@ An ability must do what its text says. Effects on enemies go through `Gear.enemi
 
 Extend `CopyBoss`. `pct(28)` is 28% of the health of somebody in this copy's armour. `circles`, `lanes`, `round`, `everyone`, `call` and the ready shapes in `Moves` cover most moves, and at least two moves should be written out by hand because they are this boss's idea. Wind-ups are 1.0 to 2.0 seconds. `dress()` builds the body out of 12 to 25 blocks with `Body` on a hidden mob: give it a shape that reads from 20 blocks away.
 
-## The Python file: `tools/copy_<files>.py`
+## The art and the buildings
 
-`from copykit import *`, then `c = Copy('13')` for an old copy (B4) or `c = Copy('a3')` for a new one, in `tools/copy_a3.py`. Run `python tools/copykit.py --only B4 --sheet DIR` (a label or an old number) and look at every sheet. 103.5 is `Copy('103.5')` in `copy_103h.py` and 1.5 is `Copy('1.5')` in `copy_001h.py`.
-
-- `c.world(...)` is the sky: colours, fog distances, a stopped sun, stars, particles, music. Make the light of the place part of what it is.
-- `c.biome(name, ...)` for each name in `biomes()`, in any order.
-- `c.ground(id, style, base, accent, second)` and `c.ore(id, colour, face, raw, pure, host)`. The styles and shapes are listed in `copykit.py`. No two ores in one copy share a face or a shape.
-- `c.icon(id, colour, rows, **extras)` for the boss's part, drawn by hand. `c.food(id, shape, colour, a, b, c)`.
-- `c.mat(name, kind, colour)` makes materials, named `c13_something`. Gear is made with the calls in `tools/models.py` (see `tools/README.md`). At least three of the five weapons are modelled by hand with `@model`. Coordinates stay between -16 and 32.
-- `icons(set, ...)` for the armour in the pack and `@armor(set)` for it worn: hand placed pixels on every part. Chestplates with a cape or wings use `s.wing`, and then the Java needs `.winged()`.
-- `@humanoid(name)` for creatures on zombie and skeleton bodies, with a head built in `s.kit`. `@shell` for anything else.
-- `c.build(id, size, why, **blocks)` for structures. A floor is at y 0 and people stand at y 1. Vary every wall, put three layers of detail on it, furnish it, light it and make the outline good from outside. The boss's place is 41 to 63 across, has room to fight in and calls `lair((x, y, z) of the boss, (x, y, z) of the tunnel)`. It stands `bossRooms()` times (4 unless the copy says otherwise) round the arrival: the first 160 to 280 blocks out, the rest out to 400, each with the way down; the minimap points at the nearest until the boss is beaten. Structures use the copy's own blocks.
-- Every chest, note and floor has to be reached on foot. `python tools/walk.py structures/<id>.json` walks through a structure and names what nobody can get to, and pits with no way out. It reads from the copy's class how deep a place is dug in. `WaysTest` does the same in the game for whole copies, with the land round each place as it is: set `CC_WAYS` to labels or `all` and run `gradlew runGameTest -Ponly=ways_test_*`. It also says where a place is not as it was drawn. A ring wall round a boss gets its gates with `ways(cx, cz, angles, inner, outer, frame, lamp)`. Anything forgotten later goes into the table in `tools/ways.py`.
+- **The sky.** A dimension type and biomes with colours, fog distances, a stopped sun, stars, particles and music. Make the light of the place part of what it is.
+- **Ores.** Four of them. No two ores in one copy share a face or a shape.
+- **Gear.** Every item has a flat icon and a solid model. At least three of the five weapons have a model of their own. Coordinates stay between -16 and 32.
+- **Armour.** Icons for the pack and sheets for it worn. Chestplates with a cape or wings need a wing sheet and `.winged()` in the Java.
+- **Creatures.** A skin for zombie and skeleton bodies, a shell for anything else.
+- **Buildings.** One JSON spec each in `structures/`. A floor is at y 0 and people stand at y 1. Vary every wall, put three layers of detail on it, furnish it, light it and make the outline good from outside. Use the copy's own blocks.
+- **The boss's place.** It is 41 to 63 across, has room to fight in and marks where the boss and the tunnel stand. It stands `bossRooms()` times (4 unless the copy says otherwise) round the arrival: the first 160 to 280 blocks out, the rest out to 400, each with the way down. The minimap points at the nearest until the boss is beaten.
+- **On foot.** Every chest, note and floor has to be reached by walking. `WaysTest` checks whole copies in the game, with the land round each place as it is: set `CC_WAYS` to labels or `all` and run `gradlew runGameTest -Ponly=ways_test_*`. It also says where a place is not as it was drawn.
 
 ## Slips that have happened
 
@@ -117,7 +114,7 @@ Extend `CopyBoss`. `pct(28)` is 28% of the health of somebody in this copy's arm
 - A keeper's place is turned by chance when it is set down. A keeper never moves by a fixed offset from `centre()` along x or z. Ask the place itself, as the Crier does with `zone("tunnel")`.
 - `floats` is for lands with nothing under a place. The ground is worked to meet the floor of a place everywhere else. A land of hills that only looks as if it floats gets doors that open into a slope, as Clicker did.
 - A structure clears the columns it stands in. Water of a pond that reaches into it is left standing open on that side. `Land.stands` hands a land its structures before any ground is made, so `column` can leave such a pond dry. `surface` may not ask them. `PansByPlacesTest` looks for it.
-- The generator writes over an older item's art without a word. Check an id against `models/item` and `structures` before the first run.
+- A new file with an old name replaces that art without a word. Check an id against `models/item` and `structures` first.
 - `.winged()` without a painted `s.wing` stops every item in the mod from loading.
 - An old void ore comes in with `DeepOre.take`. Give it heights when the copy's land is not where the ore lies at home.
 - `Xf.aim` takes the shortest turn, and on a slope that rolls a thing over. It is for ropes and beams. Whatever has a top takes `Xf.heading`. No test without a client can see it, so work out which way is up in a unit test the way `HaulWayTest` does.
@@ -125,7 +122,7 @@ Extend `CopyBoss`. `pct(28)` is 28% of the health of somebody in this copy's arm
 - The game gives somebody who died a new body on the old connection. What is sent to `player.connection` for the old one arrives in the world they came back to.
 - Copies are visited in creative as well. Nothing a visitor should see may wait for survival.
 - Something long that goes round a bend swings both its ends out over the edge. Work out once what room it takes on its whole way, cut the rock back to that and keep everything people have built out of it. `CrossingLane` does it for elephants forty four long and its test found fifteen hundred places nobody would have seen on a picture.
-- `light[level=11]` hangs on nothing, so tidying a drawing takes it out again. It goes in after that, as `lit` in `tools/crossing_mason.py` does it.
+- `light[level=11]` hangs on nothing, so tidying a drawing takes it out again. Put it in after that.
 - A place that is dug into the ground says how deep twice: `Build.level` in the drawing and the sink of its `Stand`.
 - The game lights what an item display shows by the side of a block each face is nearest to in its model, turned the way the display is turned. `shade_direction_override` changes nothing about it. A sheet that stands up gets between a half and three quarters of the light, by where it looks, so sheets side by side show as a patchwork. One that lies back 60 degrees in its model counts as a top, and `CrossingFar.upright` stands it up again with all its light.
 - What is drawn in place of land that is too far off is also wanted for land that has not come yet. Somebody who arrives has a few chunks round their feet and nothing where the great thing should be. `CrossingWallSight` asks for each sheet whether its chunks were sent, and `FarView.sent` asks the same for a direction.
@@ -145,11 +142,11 @@ Never use anything from a real game, film or brand.
 
 ## Checks before it is done
 
-1. `python tools/copykit.py --only N --sheet DIR` runs clean and every picture has been looked at and is good.
+1. Every picture has been looked at in the game and is good.
 2. `tools/copies-check.sh compileJava` prints exit 0.
 3. Every id is new: `grep -r '"the_id"' src/main/java` finds only your file.
 4. A copy with a set piece has a test like `SetPieceTest`: its bounds fit the world and every column comes out the same whichever order the columns are asked for.
 5. `/cca copy where <label>` in the copy shows where its subject, thin point and post landed. `/cca copy find <label>` puts all three on your file.
 6. No line breaks the rules under Words. `StyleTest` finds the commas.
 7. The copy has been through `CopyOnServerTest`: set `CC_COPY` to its label and `JAVA_TOOL_OPTIONS` to `-Dfabric-api.gametest.filter=civilcraft-test:copy_on_server_test_*` and run `runGameTest`. Without a client it opens the copy, compares each kind of place with its drawing, walks into it from the land around, uses every item and fights the keeper to the end. What it finds is on the lines that start with `[onserver]`, and it takes about three minutes.
-8. All of `test` passes and not only the tests of the copy. `MobLookTest` wants a row in `mob_builds.json` for each creature with a body, which `python tools/mob_looks.py` writes.
+8. All of `test` passes and not only the tests of the copy. `MobLookTest` wants a row in `mob_builds.json` for each creature with a body.

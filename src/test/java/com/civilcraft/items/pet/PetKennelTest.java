@@ -75,7 +75,7 @@ class PetKennelTest {
 		for (Pet pet : made()) {
 			CustomItem item = CustomItems.get(pet.id());
 			assertEquals(ItemKind.PET, item.kind());
-			assertNotNull(item.look().model(), pet.id() + " needs an icon from tools/flat_pets.py");
+			assertNotNull(item.look().model(), pet.id() + " needs an icon");
 			assertEquals(3, pet.perks().length, pet.id());
 			assertEquals(3, pet.boons().length, pet.id());
 			for (int i = 0; i < 3; i++) {

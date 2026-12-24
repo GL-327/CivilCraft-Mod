@@ -15,7 +15,7 @@ import net.minecraft.world.item.component.CustomModelData;
 import net.minecraft.world.phys.Vec3;
 
 /**
- * Sprite and mesh effects drawn with item displays whose models and textures ship in the resource pack (see tools/fx.py).
+ * Sprite and mesh effects drawn with item displays whose models and textures ship in the resource pack.
  * Colours are 0xRRGGBB tints, durations are ticks, and every effect is a {@link Scene} inside the cosmetic budget.
  * Displays have no opacity: the textures carry their own alpha, and a fade is a darker tint plus a shrink.
  * Effects that anchor to a level take a position; effects that follow something take the entity.
@@ -75,7 +75,7 @@ public final class Fx {
 
 	/**
 	 * An item that shows the named sprite or mesh model in {@code rgb}. Colour 0 of its custom model data is the effect's own; a
-	 * sprite of light also has a glow and a core, which take 1 and 2 (see tools/fx.py).
+	 * sprite of light also has a glow and a core, which take 1 and 2.
 	 */
 	public static ItemStack stack(String name, int rgb) {
 		ItemStack stack = new ItemStack(Items.PAPER);

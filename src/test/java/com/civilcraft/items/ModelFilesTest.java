@@ -30,7 +30,7 @@ import org.junit.jupiter.api.Test;
 
 /**
  * The hand-made item models: they parse, stay inside the range the client accepts and only use textures vanilla ships or the mod's own
- * material library. The flat icons from tools/flat.py are the other kind: a generated item model over one pixel art texture.
+ * material library. The flat icons are the other kind: a generated item model over one pixel art texture.
  */
 class ModelFilesTest {
 	private static final Set<String> VANILLA_TEXTURES = new HashSet<>();

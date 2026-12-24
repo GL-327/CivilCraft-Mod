@@ -1,7 +1,7 @@
 # CivilCraft Reimagined trailer
 
 A trailer of about two minutes at 1920x1080, 24 fps, H.264 with AAC, built in three steps: the footage is filmed in the game by a
-client game test, the score is synthesized in Python and the edit is a Remotion project. Everything here is made from
+client game test, the frames and the score are made into clips and one WAV, and the edit is a Remotion project. Everything here is made from
 scratch: no music or sound from the game or anyone else.
 
 ```
@@ -9,12 +9,9 @@ trailer/
   frames/<shot>/0000.png   filmed frames (not in git)
   public/footage/*.mp4      the frames as clips (not in git)
   public/ui/*.png           menu stills (not in git)
-  public/audio/score.wav    the synthesized score (not in git)
+  public/audio/score.wav    the score (not in git)
   public/art/               a copy fragment from the mod's textures
   src/timeline.json         the edit: every clip, its trim, text and hit, in order
-  music/score.py            the score and the sound effects, timed from src/timeline.json
-  scripts/encode.py         frames to clips
-  scripts/contact.py        the contact sheet
 ```
 
 Run the commands below from the repository root unless they start with `cd trailer`.
@@ -48,25 +45,13 @@ Film only some of it:
 
 Progress lines start with `[trailer]` in `build-copies/trailer.log`.
 
-## 2. Encode the frames
+## 2. Clips and score
 
-```
-cd trailer
-python scripts/encode.py              # new or changed shots only
-python scripts/encode.py copy91_boss  # just these, again
-```
+Make one MP4 at 24 fps out of each folder in `frames/` and put it in `public/footage/` under the name of the shot. The score goes in
+`public/audio/score.wav`. Its hits belong on clips with `"hit"` in `src/timeline.json`, whooshes on `"in": "whip"` and glitches on
+`"in": "glitch"`.
 
-## 3. Make the score
-
-```
-cd trailer
-python music/score.py
-```
-
-It reads `src/timeline.json`, so run it again after any change to the edit. Hits land on clips with `"hit"`, whooshes on
-`"in": "whip"`, glitches on `"in": "glitch"` and the arrangement follows each clip's `"section"`.
-
-## 4. Edit and preview
+## 3. Edit and preview
 
 ```
 cd trailer
@@ -77,7 +62,7 @@ npm run dev
 Studio opens the `Trailer` composition. The edit is `src/timeline.json`: clips play back to back, `trim` is where a clip
 starts in its footage, `dur` how long it stays and `rate` its speed. Text goes in `lore`, `big`, `label` and `copy`.
 
-## 5. Render
+## 4. Render
 
 ```
 cd trailer
@@ -91,12 +76,3 @@ npx remotion render Trailer out/CivilCraft-Trailer.mp4 --codec h264 --audio-code
 ```
 
 The default is "Address in the description".
-
-## 6. Contact sheet
-
-```
-cd trailer
-python scripts/contact.py
-```
-
-It takes one frame from each clip marked `"sheet": true` and writes `out/contact-sheet.png`.

@@ -40,8 +40,8 @@ import net.minecraft.world.level.block.state.BlockState;
  * about. Everything here is tier 0, below the standard kit, and crafted on the grid from what the first copy grows. The matter
  * of the copy is not quite what it was outside, which is why any of it holds up.
  *
- * <p>This is also the pattern for a batch of content: one class, one {@code register()}, a model for every item from
- * {@code tools/models_makeshift.py} and worn textures for the set from {@code tools/armor_makeshift.py}. See {@code tools/README.md}.
+ * <p>This is also the pattern for a batch of content: one class, one {@code register()}, a model for every item
+ * and worn textures for the set.
  */
 final class MakeshiftGear {
 	static final String LEAFWRAP = "leafwrap";

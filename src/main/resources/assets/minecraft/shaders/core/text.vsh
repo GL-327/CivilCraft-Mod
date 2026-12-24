@@ -27,7 +27,7 @@ uniform sampler2D Sampler0;
 layout(location = 2) out vec4 vertexColor;
 layout(location = 3) out vec2 texCoord0;
 
-// CivilCraft: the corner minimap is text too (tools/minimap.py). A tile is a glyph three texels square whose corner texels are nearly
+// CivilCraft: the corner minimap is text too. A tile is a glyph three texels square whose corner texels are nearly
 // see-through and hold the tile's column in green and its row in blue. Their red is 204 for a tile one GUI pixel across and 205 for
 // one of two. Wherever the text it came in was drawn, the tile goes to its place in the top left corner of the screen, and all four
 // of its corners read the one white texel in its middle, so it is a flat square of the text colour with no edge to fall between texels.

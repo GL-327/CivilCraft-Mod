@@ -33,8 +33,8 @@ import net.minecraft.world.phys.Vec3;
 import org.jspecify.annotations.Nullable;
 
 /**
- * The light in a doorway and what can be seen through it. Each face is one sprite that the item shader looks through
- * ({@code tools/doorway.py} makes them), so the far side moves behind the frame as somebody walks past it, near things in front of far
+ * The light in a doorway and what can be seen through it. Each face is one sprite that the item shader looks through,
+ * so the far side moves behind the frame as somebody walks past it, near things in front of far
  * ones. Bedrock players have no such shader and get a rim and a curtain of motes in the same colour.
  */
 public final class Film {

@@ -133,7 +133,7 @@ class PackTest {
 	}
 
 	/**
-	 * A box model is for the hands and the head. In every other place the item is the flat picture tools/icons.py drew of it, so
+	 * A box model is for the hands and the head. In every other place the item is the flat picture of it, so
 	 * the inventory looks like the game's own. The laser drill stands in the world as its own item model and stays a box, as a
 	 * block does.
 	 */
@@ -173,7 +173,7 @@ class PackTest {
 			var parsed = ClientItem.CODEC.parse(JsonOps.INSTANCE, JsonParser.parseString(Pack.itemDefinition(look)));
 			assertTrue(parsed.result().isPresent(), () -> parsed.error().map(error -> error.message()).orElse("") + " for " + item.id());
 		}
-		assertTrue(bare.isEmpty(), () -> bare.size() + " box models have no picture yet, run tools/icons.py: " + String.join(", ", bare));
+		assertTrue(bare.isEmpty(), () -> bare.size() + " box models have no picture yet: " + String.join(", ", bare));
 		assertTrue(pictures > 0);
 	}
 

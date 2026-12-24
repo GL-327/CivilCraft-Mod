@@ -1,7 +1,0 @@
-The Tile Dog
-Keeper of Copy C-12. The mosaic dog from a doorstep, black on white tiles and the size of a horse, chained to the step. It was laid by a man who owned a dog like it. When it is hit the tiles fly and it is smaller. Then it pulls tiles out of the walls and is whole again.
-Chain Lunge: it lunges along a pale lane, as far as its chain would allow if it had one. The lane is drawn first. Step out of it.
-Pull Tiles: a gold line is drawn from it to the nearest wall and tiles slide along it to mend it. Stand in the line and the tiles fall where they are. Keep it away from the walls.
-Mosaic Sweep: three black lanes cross the floor one after another. Lanes are drawn first. Step off each lane as it comes.
-Bark: a pale ring rings out from it. The ground close against it and the ground well away are safe. The ring is drawn first. Stand close in or stay well out.
-Tile Burst: red rings are dropped on everyone and round the one it is after. Rings are drawn first. Step out of your ring.

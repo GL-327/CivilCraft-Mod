@@ -19,8 +19,8 @@ import org.jspecify.annotations.Nullable;
 
 /**
  * How a held model moves for a client with the pack: its attack swing, the model it is held as and the model it switches
- * to while a button is held. {@code tools/models.py} sorts every held model into a class (drill, hammer, polearm and so on)
- * and writes the result to {@code held_motions.json}; the numbers for each class are in its {@code MOTIONS} table.
+ * to while a button is held. Every held model has a class (drill, hammer, polearm and so on) in
+ * {@code held_motions.json}, with the numbers for it.
  *
  * @param name the class
  * @param swing the attack animation

@@ -12,7 +12,7 @@ import org.jspecify.annotations.Nullable;
 
 /**
  * The voice of a custom mob. Each type has its own ambient, hurt, death and step events, named
- * {@code civilcraft:mob.<id>.<kind>}. The pack defines them in assets/civilcraft/sounds.json (written by tools/mob_sounds.py)
+ * {@code civilcraft:mob.<id>.<kind>}. The pack defines them in assets/civilcraft/sounds.json
  * out of the game's own sound files, so a mob stops sounding like the zombie or skeleton under it.
  */
 public final class MobSounds {

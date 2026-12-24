@@ -11,8 +11,6 @@ import com.google.gson.JsonParser;
 import java.io.InputStream;
 import java.io.InputStreamReader;
 import java.nio.charset.StandardCharsets;
-import java.nio.file.Files;
-import java.nio.file.Path;
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.HashSet;
@@ -32,14 +30,11 @@ class MobSoundsTest {
 	static void load() throws Exception {
 		AllMobTypes.load();
 		try (InputStream in = MobSoundsTest.class.getResourceAsStream("/assets/civilcraft/sounds.json")) {
-			assertTrue(in != null, "assets/civilcraft/sounds.json is missing; run tools/mob_sounds.py");
+			assertTrue(in != null, "assets/civilcraft/sounds.json is missing");
 			sounds = JsonParser.parseReader(new InputStreamReader(in, StandardCharsets.UTF_8)).getAsJsonObject();
 		}
 		try (InputStream in = MobSoundsTest.class.getResourceAsStream("/vanilla_sound_files.txt")) {
 			vanilla = new HashSet<>(List.of(new String(in.readAllBytes(), StandardCharsets.UTF_8).split("\\s+")));
-		}
-		if (System.getenv("DUMP_MOBS") != null) {
-			Files.write(Path.of("tools/mob_ids.tsv"), AllMobTypes.rows());
 		}
 	}
 
@@ -55,7 +50,7 @@ class MobSoundsTest {
 				}
 			}
 		}
-		assertTrue(missing.isEmpty(), "no sounds for (dump tools/mob_ids.tsv with DUMP_MOBS=1, then run tools/mob_sounds.py): " + missing);
+		assertTrue(missing.isEmpty(), "no sounds for " + missing);
 	}
 
 	@Test

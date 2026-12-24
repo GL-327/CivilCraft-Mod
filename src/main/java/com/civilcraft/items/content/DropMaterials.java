@@ -10,7 +10,7 @@ import net.minecraft.world.item.Items;
 /**
  * Materials that come from world systems: wild mobs, slayer families, bosses, incursions, sea and lava creatures,
  * event tokens and Underground Auction lots. These are items only; the systems that drop them are built elsewhere.
- * Every look is a flat icon from tools/flat.py; the base item is only what a client without the pack would see.
+ * Every look is a flat icon; the base item is only what a client without the pack would see.
  */
 final class DropMaterials {
 	private DropMaterials() {
