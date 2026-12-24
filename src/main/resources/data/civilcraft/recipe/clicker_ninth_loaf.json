@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:bread",
+    "minecraft:iron_nugget",
+    "civilcraft:raw_clicker_ninesilver"
+  ],
+  "result": {
+    "id": "civilcraft:clicker_ninth_loaf",
+    "count": 2
+  },
+  "show_notification": false
+}

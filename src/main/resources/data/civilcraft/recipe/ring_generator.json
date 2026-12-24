@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "civilcraft:enchanted_iron",
+    "civilcraft:enchanted_redstone",
+    "civilcraft:enchanted_coal",
+    "civilcraft:coolant_line"
+  ],
+  "result": {
+    "id": "civilcraft:ring_generator",
+    "count": 1
+  },
+  "show_notification": false
+}

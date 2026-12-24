@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "civilcraft:pure_lamplit_oilsilver",
+    "civilcraft:pure_lamplit_mothdust",
+    "civilcraft:lamplit_wing_scale"
+  ],
+  "result": {
+    "id": "civilcraft:lamplit_hand_lamp",
+    "count": 1
+  },
+  "show_notification": false
+}

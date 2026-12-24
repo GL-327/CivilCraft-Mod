@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ABC",
+    " D ",
+    " E "
+  ],
+  "key": {
+    "A": "civilcraft:pure_crossing_highpass_silver",
+    "B": "civilcraft:pure_crossing_cliffcopper",
+    "C": "civilcraft:pure_crossing_tuskstone",
+    "D": "civilcraft:crossing_bell_tongue",
+    "E": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:crossing_tower_bell",
+    "count": 1
+  },
+  "show_notification": false
+}

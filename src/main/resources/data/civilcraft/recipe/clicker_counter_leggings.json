@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "AAA",
+    "ABA",
+    "ACA"
+  ],
+  "key": {
+    "A": "civilcraft:pure_clicker_ninesilver",
+    "B": "civilcraft:pure_clicker_clickbrass",
+    "C": "civilcraft:pure_clicker_zeroth"
+  },
+  "result": {
+    "id": "civilcraft:clicker_counter_leggings",
+    "count": 1
+  },
+  "show_notification": false
+}

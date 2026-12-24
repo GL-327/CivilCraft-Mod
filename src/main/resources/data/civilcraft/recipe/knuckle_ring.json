@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "civilcraft:enchanted_iron",
+    "civilcraft:tainted_marrow"
+  ],
+  "result": {
+    "id": "civilcraft:knuckle_ring",
+    "count": 1
+  },
+  "show_notification": false
+}

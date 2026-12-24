@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "civilcraft:pure_underbed_slatiron",
+    "civilcraft:pure_underbed_lostling",
+    "civilcraft:underbed_lens"
+  ],
+  "result": {
+    "id": "civilcraft:underbed_plug",
+    "count": 1
+  },
+  "show_notification": false
+}

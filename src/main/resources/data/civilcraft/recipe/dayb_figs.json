@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:sweet_berries",
+    "minecraft:honey_bottle",
+    "civilcraft:raw_dayb_tesserite"
+  ],
+  "result": {
+    "id": "civilcraft:dayb_figs",
+    "count": 2
+  },
+  "show_notification": false
+}

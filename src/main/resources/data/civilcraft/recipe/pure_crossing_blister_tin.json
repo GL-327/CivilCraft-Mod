@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "civilcraft:raw_crossing_blister_tin",
+    "civilcraft:raw_crossing_blister_tin",
+    "civilcraft:raw_crossing_blister_tin",
+    "civilcraft:raw_crossing_blister_tin"
+  ],
+  "result": {
+    "id": "civilcraft:pure_crossing_blister_tin",
+    "count": 1
+  },
+  "show_notification": false
+}

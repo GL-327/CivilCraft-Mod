@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:feather",
+    "minecraft:red_dye"
+  ],
+  "result": {
+    "id": "civilcraft:bright_float",
+    "count": 1
+  },
+  "show_notification": false
+}

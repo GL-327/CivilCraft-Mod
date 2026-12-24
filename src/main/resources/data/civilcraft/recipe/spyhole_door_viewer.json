@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "civilcraft:pure_spyhole_rimsilver",
+    "civilcraft:pure_spyhole_chainbrass",
+    "civilcraft:spyhole_visitors_lens"
+  ],
+  "result": {
+    "id": "civilcraft:spyhole_door_viewer",
+    "count": 1
+  },
+  "show_notification": false
+}

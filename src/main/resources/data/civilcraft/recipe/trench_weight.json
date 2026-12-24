@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "civilcraft:lead_sinker",
+    "minecraft:copper_ingot",
+    "civilcraft:brine_scale"
+  ],
+  "result": {
+    "id": "civilcraft:trench_weight",
+    "count": 1
+  },
+  "show_notification": false
+}

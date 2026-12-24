@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:wheat",
+    "minecraft:sugar",
+    "civilcraft:raw_numbered_tallystone"
+  ],
+  "result": {
+    "id": "civilcraft:numbered_counted_biscuit",
+    "count": 2
+  },
+  "show_notification": false
+}

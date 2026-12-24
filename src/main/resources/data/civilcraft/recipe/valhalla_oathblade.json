@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " A ",
+    "BAC",
+    " D "
+  ],
+  "key": {
+    "A": "civilcraft:pure_valhalla_skaldsilver",
+    "B": "civilcraft:pure_valhalla_rimesteel",
+    "C": "civilcraft:pure_valhalla_hoardgold",
+    "D": "civilcraft:valhalla_host_horn"
+  },
+  "result": {
+    "id": "civilcraft:valhalla_oathblade",
+    "count": 1
+  },
+  "show_notification": false
+}

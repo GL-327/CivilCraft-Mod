@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " A ",
+    "BAC",
+    " D "
+  ],
+  "key": {
+    "A": "civilcraft:pure_insidebone_haemgold",
+    "B": "civilcraft:pure_insidebone_splintstone",
+    "C": "civilcraft:pure_insidebone_knitglass",
+    "D": "civilcraft:insidebone_callus_knot"
+  },
+  "result": {
+    "id": "civilcraft:insidebone_osteotome",
+    "count": 1
+  },
+  "show_notification": false
+}

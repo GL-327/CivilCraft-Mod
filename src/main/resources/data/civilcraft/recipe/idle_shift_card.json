@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "civilcraft:pure_idle_grease",
+    "civilcraft:pure_idle_brass",
+    "civilcraft:idle_handle"
+  ],
+  "result": {
+    "id": "civilcraft:idle_shift_card",
+    "count": 1
+  },
+  "show_notification": false
+}

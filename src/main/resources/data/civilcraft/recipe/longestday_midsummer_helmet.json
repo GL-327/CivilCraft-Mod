@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "AAA",
+    "ABA"
+  ],
+  "key": {
+    "A": "civilcraft:pure_longestday_sarsenite",
+    "B": "civilcraft:pure_longestday_meadowsilver"
+  },
+  "result": {
+    "id": "civilcraft:longestday_midsummer_helmet",
+    "count": 1
+  },
+  "show_notification": false
+}

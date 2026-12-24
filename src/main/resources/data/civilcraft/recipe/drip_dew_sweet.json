@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:sugar",
+    "minecraft:snowball",
+    "civilcraft:raw_drip_beadsilver"
+  ],
+  "result": {
+    "id": "civilcraft:drip_dew_sweet",
+    "count": 2
+  },
+  "show_notification": false
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ABC",
+    " D "
+  ],
+  "key": {
+    "A": "civilcraft:pure_tain",
+    "B": "civilcraft:pure_gleam",
+    "C": "civilcraft:pure_bevelite",
+    "D": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:glass_cutter",
+    "count": 1
+  },
+  "show_notification": false
+}

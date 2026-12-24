@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:bowl",
+    "minecraft:baked_potato",
+    "civilcraft:raw_closedown_dotsilver"
+  ],
+  "result": {
+    "id": "civilcraft:closedown_late_supper",
+    "count": 2
+  },
+  "show_notification": false
+}

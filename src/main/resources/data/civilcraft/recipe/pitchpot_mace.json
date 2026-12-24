@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ABB",
+    " C ",
+    " C "
+  ],
+  "key": {
+    "A": "civilcraft:tar_pitch",
+    "B": "minecraft:clay_ball",
+    "C": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:pitchpot_mace",
+    "count": 1
+  },
+  "show_notification": false
+}

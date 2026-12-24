@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " AB",
+    "CD ",
+    "D  "
+  ],
+  "key": {
+    "A": "civilcraft:pure_pair_copper",
+    "B": "civilcraft:pure_carbon_grain",
+    "C": "civilcraft:pure_bakelite",
+    "D": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:patch_lance",
+    "count": 1
+  },
+  "show_notification": false
+}

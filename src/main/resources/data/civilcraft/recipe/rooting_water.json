@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:glass_bottle",
+    "minecraft:bone_meal",
+    "civilcraft:raw_potsherd"
+  ],
+  "result": {
+    "id": "civilcraft:rooting_water",
+    "count": 2
+  },
+  "show_notification": false
+}

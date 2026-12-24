@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "civilcraft:raw_spyhole_bulgestone",
+    "civilcraft:raw_spyhole_bulgestone",
+    "civilcraft:raw_spyhole_bulgestone",
+    "civilcraft:raw_spyhole_bulgestone"
+  ],
+  "result": {
+    "id": "civilcraft:pure_spyhole_bulgestone",
+    "count": 1
+  },
+  "show_notification": false
+}

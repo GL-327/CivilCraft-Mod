@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "civilcraft:bright_float",
+    "minecraft:glow_ink_sac"
+  ],
+  "result": {
+    "id": "civilcraft:glow_float",
+    "count": 1
+  },
+  "show_notification": false
+}

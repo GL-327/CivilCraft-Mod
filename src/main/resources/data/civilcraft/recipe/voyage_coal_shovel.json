@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ABB",
+    " C ",
+    " C "
+  ],
+  "key": {
+    "A": "civilcraft:pure_voyage_portglass",
+    "B": "civilcraft:pure_voyage_rivetite",
+    "C": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:voyage_coal_shovel",
+    "count": 1
+  },
+  "show_notification": false
+}

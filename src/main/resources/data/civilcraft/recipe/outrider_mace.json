@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ABC",
+    " D ",
+    " E "
+  ],
+  "key": {
+    "A": "civilcraft:enchanted_iron",
+    "B": "minecraft:leather",
+    "C": "civilcraft:storm_core",
+    "D": "civilcraft:enchanted_oak",
+    "E": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:outrider_mace",
+    "count": 1
+  },
+  "show_notification": false
+}

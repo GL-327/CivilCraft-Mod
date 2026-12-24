@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "civilcraft:pure_longestday_lintel_iron",
+    "civilcraft:pure_longestday_solstice_gold"
+  ],
+  "result": {
+    "id": "civilcraft:longestday_harebell",
+    "count": 1
+  },
+  "show_notification": false
+}

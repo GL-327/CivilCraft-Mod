@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ABC",
+    " D ",
+    " E "
+  ],
+  "key": {
+    "A": "civilcraft:enchanted_oak",
+    "B": "civilcraft:hive_wax",
+    "C": "minecraft:honeycomb",
+    "D": "civilcraft:enchanted_string",
+    "E": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:hive_mace",
+    "count": 1
+  },
+  "show_notification": false
+}

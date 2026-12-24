@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ABA",
+    "AAA",
+    "AAC"
+  ],
+  "key": {
+    "A": "civilcraft:pure_repotted_sherdstone",
+    "B": "civilcraft:pure_repotted_rootbone",
+    "C": "civilcraft:pure_repotted_saucer_tin"
+  },
+  "result": {
+    "id": "civilcraft:repotted_cracked_chestplate",
+    "count": 1
+  },
+  "show_notification": false
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " A ",
+    "BAC",
+    " D "
+  ],
+  "key": {
+    "A": "civilcraft:pure_greenglaze",
+    "B": "civilcraft:pure_feedstone",
+    "C": "civilcraft:pure_limescale",
+    "D": "civilcraft:can_rose"
+  },
+  "result": {
+    "id": "civilcraft:trowel",
+    "count": 1
+  },
+  "show_notification": false
+}

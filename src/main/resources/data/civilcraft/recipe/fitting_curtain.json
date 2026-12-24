@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "civilcraft:pure_tain",
+    "civilcraft:pure_ghosting",
+    "civilcraft:second_edge"
+  ],
+  "result": {
+    "id": "civilcraft:fitting_curtain",
+    "count": 1
+  },
+  "show_notification": false
+}

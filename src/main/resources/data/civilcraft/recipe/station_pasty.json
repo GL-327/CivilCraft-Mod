@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:wheat",
+    "minecraft:potato",
+    "civilcraft:raw_roadstud"
+  ],
+  "result": {
+    "id": "civilcraft:station_pasty",
+    "count": 2
+  },
+  "show_notification": false
+}

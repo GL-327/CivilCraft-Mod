@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "civilcraft:ring_plating",
+    "civilcraft:enchanted_iron",
+    "minecraft:copper_block"
+  ],
+  "result": {
+    "id": "civilcraft:ring_segment",
+    "count": 1
+  },
+  "show_notification": false
+}

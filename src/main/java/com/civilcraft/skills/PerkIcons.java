@@ -1,0 +1,169 @@
+package com.civilcraft.skills;
+
+import java.util.HashMap;
+import java.util.Map;
+import net.minecraft.world.item.Item;
+import net.minecraft.world.item.Items;
+import org.jspecify.annotations.Nullable;
+
+/** What each perk is shown as on its skill's tree. A picture of what it does, so a page can be read without opening twenty tooltips. */
+final class PerkIcons {
+	private static final Map<String, Item> ICONS = new HashMap<>();
+
+	static {
+		// Combat
+		ICONS.put("second_breath", Items.GLISTERING_MELON_SLICE);
+		ICONS.put("scavenger", Items.GOLD_NUGGET);
+		ICONS.put("battle_sense", Items.SPYGLASS);
+		ICONS.put("steady_hands", Items.CLOCK);
+		ICONS.put("mercy_stroke", Items.SKELETON_SKULL);
+		ICONS.put("firm_footing", Items.IRON_BOOTS);
+		ICONS.put("bloodrush", Items.SUGAR);
+		ICONS.put("field_medic", Items.SPLASH_POTION);
+		ICONS.put("scholar_of_beasts", Items.BOOK);
+		ICONS.put("altar_patience", Items.SOUL_TORCH);
+		ICONS.put("iron_stomach", Items.COOKED_BEEF);
+		ICONS.put("trophy_hunter", Items.RABBIT_FOOT);
+		ICONS.put("duelist", Items.GOLDEN_SWORD);
+		ICONS.put("brawler", Items.DIAMOND_AXE);
+		ICONS.put("last_stand", Items.TOTEM_OF_UNDYING);
+		ICONS.put("momentum", Items.WIND_CHARGE);
+		ICONS.put("rally", Items.GOAT_HORN);
+		ICONS.put("veteran", Items.EXPERIENCE_BOTTLE);
+		ICONS.put("warborn", Items.NETHERITE_SWORD);
+		ICONS.put("unbowed", Items.SHIELD);
+		// Mining
+		ICONS.put("pocket_torch", Items.TORCH);
+		ICONS.put("ore_chime", Items.AMETHYST_SHARD);
+		ICONS.put("hard_hat", Items.IRON_HELMET);
+		ICONS.put("light_step", Items.FEATHER);
+		ICONS.put("deep_lungs", Items.TURTLE_HELMET);
+		ICONS.put("strike_spark", Items.FLINT_AND_STEEL);
+		ICONS.put("gem_sense", Items.EMERALD);
+		ICONS.put("obsidian_hands", Items.OBSIDIAN);
+		ICONS.put("seamfinder", Items.RAW_IRON);
+		ICONS.put("cave_legs", Items.LEATHER_BOOTS);
+		ICONS.put("magma_grip", Items.MAGMA_BLOCK);
+		ICONS.put("prospect", Items.BRUSH);
+		ICONS.put("rock_steady", Items.COBBLED_DEEPSLATE);
+		ICONS.put("lamp_eyes", Items.LANTERN);
+		ICONS.put("vein_echo", Items.ECHO_SHARD);
+		ICONS.put("quick_pick", Items.GOLDEN_PICKAXE);
+		ICONS.put("deep_delver", Items.DEEPSLATE_DIAMOND_ORE);
+		ICONS.put("hardened", Items.IRON_CHESTPLATE);
+		ICONS.put("master_miner", Items.DIAMOND_PICKAXE);
+		ICONS.put("geologist", Items.EXPERIENCE_BOTTLE);
+		// Farming
+		ICONS.put("soft_soil", Items.BONE_MEAL);
+		ICONS.put("seed_saver", Items.WHEAT_SEEDS);
+		ICONS.put("wheat_pockets", Items.HAY_BLOCK);
+		ICONS.put("green_stride", Items.SUGAR);
+		ICONS.put("rain_song", Items.WATER_BUCKET);
+		ICONS.put("sun_song", Items.SUNFLOWER);
+		ICONS.put("herdsman", Items.LEAD);
+		ICONS.put("pumpkin_patch", Items.PUMPKIN);
+		ICONS.put("plentiful", Items.WHEAT);
+		ICONS.put("market_eye", Items.EMERALD);
+		ICONS.put("steady_harvest", Items.CLOCK);
+		ICONS.put("scarecrow", Items.CARVED_PUMPKIN);
+		ICONS.put("night_shift", Items.LANTERN);
+		ICONS.put("harvest_song", Items.NOTE_BLOCK);
+		ICONS.put("bountiful_hands", Items.BREAD);
+		ICONS.put("cane_cutter", Items.SUGAR_CANE);
+		ICONS.put("seasoned_farmer", Items.BEETROOT);
+		ICONS.put("field_hand", Items.APPLE);
+		ICONS.put("master_farmer", Items.DIAMOND_HOE);
+		ICONS.put("agronomist", Items.EXPERIENCE_BOTTLE);
+		// Foraging
+		ICONS.put("sapling_sense", Items.OAK_SAPLING);
+		ICONS.put("bark_grip", Items.FEATHER);
+		ICONS.put("log_pockets", Items.OAK_LOG);
+		ICONS.put("leaf_walker", Items.OAK_LEAVES);
+		ICONS.put("clean_cut", Items.SHEARS);
+		ICONS.put("woodsong", Items.JUKEBOX);
+		ICONS.put("hardwood", Items.DARK_OAK_LOG);
+		ICONS.put("softwood", Items.BIRCH_LOG);
+		ICONS.put("timberwise", Items.STICK);
+		ICONS.put("sap_taster", Items.HONEY_BOTTLE);
+		ICONS.put("swing_strength", Items.IRON_AXE);
+		ICONS.put("lumber_legs", Items.LEATHER_BOOTS);
+		ICONS.put("rooted", Items.MANGROVE_ROOTS);
+		ICONS.put("canopy_eyes", Items.ENDER_EYE);
+		ICONS.put("double_ring", Items.STRIPPED_OAK_LOG);
+		ICONS.put("quick_axe", Items.GOLDEN_AXE);
+		ICONS.put("old_growth", Items.SPRUCE_LOG);
+		ICONS.put("woodsmans_grit", Items.BLAZE_POWDER);
+		ICONS.put("master_forester", Items.DIAMOND_AXE);
+		ICONS.put("arborist", Items.EXPERIENCE_BOTTLE);
+		// Fishing
+		ICONS.put("patient_cast", Items.CLOCK);
+		ICONS.put("bait_saver", Items.CHEST);
+		ICONS.put("fish_pockets", Items.COD);
+		ICONS.put("sea_legs", Items.TURTLE_SCUTE);
+		ICONS.put("rain_caller", Items.WATER_BUCKET);
+		ICONS.put("calm_waters", Items.LILY_PAD);
+		ICONS.put("hook_set", Items.TRIPWIRE_HOOK);
+		ICONS.put("treasure_nose", Items.NAUTILUS_SHELL);
+		ICONS.put("deep_caster", Items.INK_SAC);
+		ICONS.put("line_speed", Items.STRING);
+		ICONS.put("heat_haze", Items.LAVA_BUCKET);
+		ICONS.put("gill_tonic", Items.PUFFERFISH);
+		ICONS.put("harpooner", Items.TRIDENT);
+		ICONS.put("flamewalker", Items.BLAZE_POWDER);
+		ICONS.put("lucky_line", Items.SALMON);
+		ICONS.put("reel_back", Items.FISHING_ROD);
+		ICONS.put("leviathan_lore", Items.HEART_OF_THE_SEA);
+		ICONS.put("magma_lore", Items.MAGMA_CREAM);
+		ICONS.put("master_angler", Items.PRISMARINE_CRYSTALS);
+		ICONS.put("ichthyologist", Items.EXPERIENCE_BOTTLE);
+		// Alchemy
+		ICONS.put("quick_brew", Items.BREWING_STAND);
+		ICONS.put("careful_pour", Items.BLAZE_POWDER);
+		ICONS.put("ingredient_sense", Items.NETHER_WART);
+		ICONS.put("bottle_bandolier", Items.GLASS_BOTTLE);
+		ICONS.put("long_brew", Items.REDSTONE);
+		ICONS.put("strong_brew", Items.GLOWSTONE_DUST);
+		ICONS.put("splash_mastery", Items.SPLASH_POTION);
+		ICONS.put("lingering_mastery", Items.DRAGON_BREATH);
+		ICONS.put("mixer", Items.BOWL);
+		ICONS.put("field_kit", Items.BUNDLE);
+		ICONS.put("antidote", Items.MILK_BUCKET);
+		ICONS.put("fire_tonic", Items.MAGMA_CREAM);
+		ICONS.put("double_batch", Items.POTION);
+		ICONS.put("brewmasters_eye", Items.SPIDER_EYE);
+		ICONS.put("restorative", Items.GHAST_TEAR);
+		ICONS.put("volatile", Items.GUNPOWDER);
+		ICONS.put("elixir_lore", Items.BOOK);
+		ICONS.put("tonic_lore", Items.WRITABLE_BOOK);
+		ICONS.put("master_alchemist", Items.CAULDRON);
+		ICONS.put("apothecary", Items.EXPERIENCE_BOTTLE);
+		// Enchanting
+		ICONS.put("lapis_saver", Items.LAPIS_LAZULI);
+		ICONS.put("bookworm", Items.BOOK);
+		ICONS.put("discount_anvil", Items.ANVIL);
+		ICONS.put("shelf_sense", Items.BOOKSHELF);
+		ICONS.put("arcane_reserve", Items.AMETHYST_SHARD);
+		ICONS.put("arcane_flow", Items.PRISMARINE_CRYSTALS);
+		ICONS.put("grindstone_gains", Items.GRINDSTONE);
+		ICONS.put("book_binder", Items.LEATHER);
+		ICONS.put("spellwright", Items.WRITABLE_BOOK);
+		ICONS.put("runewise", Items.PAPER);
+		ICONS.put("steady_focus", Items.SPYGLASS);
+		ICONS.put("quick_sigil", Items.BLAZE_ROD);
+		ICONS.put("lore_keeper", Items.ENCHANTED_BOOK);
+		ICONS.put("reforgers_friend", Items.SMITHING_TABLE);
+		ICONS.put("mana_shell", Items.SHIELD);
+		ICONS.put("overflow", Items.NETHER_STAR);
+		ICONS.put("deep_study", Items.LECTERN);
+		ICONS.put("focused_mind", Items.ENDER_EYE);
+		ICONS.put("master_enchanter", Items.ENCHANTING_TABLE);
+		ICONS.put("archivist", Items.EXPERIENCE_BOTTLE);
+	}
+
+	private PerkIcons() {
+	}
+
+	static @Nullable Item of(Perk perk) {
+		return ICONS.get(perk.id);
+	}
+}

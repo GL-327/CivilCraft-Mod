@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "civilcraft:pure_clinker",
+    "civilcraft:pure_brick_bloom"
+  ],
+  "result": {
+    "id": "civilcraft:half_brick",
+    "count": 1
+  },
+  "show_notification": false
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "AB",
+    "CD",
+    " D"
+  ],
+  "key": {
+    "A": "civilcraft:pure_fallenoff_washerite",
+    "B": "civilcraft:pure_fallenoff_swarfstone",
+    "C": "civilcraft:pure_fallenoff_cottertin",
+    "D": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:fallenoff_flywheel_axe",
+    "count": 1
+  },
+  "show_notification": false
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "AB",
+    "AC",
+    " C"
+  ],
+  "key": {
+    "A": "civilcraft:pure_pyramid_rampstone",
+    "B": "civilcraft:pure_pyramid_casing_silver",
+    "C": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:pyramid_adze",
+    "count": 1
+  },
+  "show_notification": false
+}

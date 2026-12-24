@@ -1,0 +1,28 @@
+{
+	"replace": false,
+	"values": [
+		"civilcraft:colosseum_carmine",
+		"civilcraft:colosseum_hatch",
+		"civilcraft:colosseum_paper",
+		"civilcraft:doormat_turf",
+		"civilcraft:jetty_ash",
+		"civilcraft:launch_dune",
+		"civilcraft:launch_marl",
+		"civilcraft:lawn_print",
+		"civilcraft:leaflet_paper",
+		"civilcraft:leftover_turf",
+		"civilcraft:longestday_chalk",
+		"civilcraft:longestday_turf",
+		"civilcraft:lower_loam",
+		"civilcraft:mown_turf",
+		"civilcraft:ranks_loess",
+		"civilcraft:ranks_old_soil",
+		"civilcraft:ranks_rammed",
+		"civilcraft:seedloam",
+		"civilcraft:spongestone",
+		"civilcraft:spyhole_verge",
+		"civilcraft:sunbaked_loam",
+		"civilcraft:valhalla_ash",
+		"civilcraft:valhalla_turf"
+	]
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "civilcraft:pure_slaked_lime",
+    "civilcraft:pure_brick_bloom"
+  ],
+  "result": {
+    "id": "civilcraft:tea_tin",
+    "count": 1
+  },
+  "show_notification": false
+}

@@ -1,0 +1,132 @@
+package com.civilcraft.vfx;
+
+import eu.pb4.polymer.virtualentity.api.elements.BlockDisplayElement;
+import java.util.ArrayList;
+import java.util.List;
+import net.minecraft.core.BlockPos;
+import net.minecraft.core.particles.BlockParticleOption;
+import net.minecraft.core.particles.ParticleTypes;
+import net.minecraft.server.level.ServerLevel;
+import net.minecraft.util.RandomSource;
+import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.phys.Vec3;
+
+/**
+ * Expanding ring of the real ground blocks under it. The front runs fast and slows as it spreads, each block crouches a touch
+ * before it jumps, the lift and thickness vary round the ring, and dust drifts down behind the front once it has passed. A flat
+ * ring of dust rides on the front for everyone, Bedrock included.
+ */
+public final class Shockwave {
+	/** {@code jump} is the peak lift in blocks; {@code waveGap} the ticks between concentric waves. */
+	public record Options(int waves, double jump, int waveGap, double spacing) {
+		public static final Options DEFAULT = new Options(3, 0.8, 3, 1.15);
+	}
+
+	private static final int MAX_PER_WAVE = 96;
+	private static final int DUST = 0xD9D0BE;
+
+	/** Positions are relative to the scene origin, which is where the elements themselves sit. */
+	private record Piece(BlockDisplayElement element, double x, double y, double z, double dirX, double dirZ, double wobble) {
+	}
+
+	private Shockwave() {
+	}
+
+	public static Scene ring(ServerLevel level, Vec3 center, double radius, Options options) {
+		Scene scene = Scene.at(level, center).budget(SceneVfx.Kind.COSMETIC, options.waves() * 40);
+		RandomSource random = level.getRandom();
+		BlockPos.MutableBlockPos scratch = new BlockPos.MutableBlockPos();
+		int waves = Math.max(1, options.waves());
+		// The front covers the radius over this many ticks; each wave leaves when the front reaches its radius.
+		int run = Math.max(4, options.waveGap() * waves + 2);
+		int span = 0;
+
+		for (int w = 0; w < waves && !scene.isSkipped(); w++) {
+			double share = (w + 1.0) / waves;
+			double r = radius * share;
+			int delay = Math.max(1, Timing.frontDelay(share, run));
+			span = delay + 14;
+			List<Piece> pieces = sample(level, scene, center, r, Math.max(options.spacing(), 2 * Math.PI * r / MAX_PER_WAVE), scratch);
+			double lift = options.jump() * (1 - 0.2 * w);
+			// Pieces sit at rest exactly over the real blocks, crouch a tick, then spring up and lean out.
+			scene.at(delay, () -> {
+				for (int i = 0; i < pieces.size(); i += 4) {
+					Piece dust = pieces.get(i);
+					level.sendParticles(ParticleTypes.CLOUD, center.x + dust.x(), center.y + dust.y() + 1.1, center.z + dust.z(), 1, 0.2, 0.05, 0.2, 0.02);
+				}
+				for (int i = 0; i < pieces.size(); i += 3) {
+					Piece p = pieces.get(i);
+					level.sendParticles(new BlockParticleOption(ParticleTypes.BLOCK, p.element().getBlockState()), center.x + p.x(), center.y + p.y() + 1.0, center.z + p.z(), 3, 0.3, 0.1, 0.3, 0.05);
+				}
+				for (Piece p : pieces) {
+					scene.tween(p.element(), pose(p.x(), p.y(), p.z(), p.dirX(), p.dirZ(), -0.1, 0, 1.0f), 1);
+				}
+			});
+			scene.at(delay + 1, () -> {
+				for (Piece p : pieces) {
+					double h = lift * (0.55 + 0.45 * p.wobble() + random.nextDouble() * 0.35);
+					float tilt = 12 + 10 * (float) p.wobble() + random.nextFloat() * 10;
+					scene.tween(p.element(), pose(p.x(), p.y(), p.z(), p.dirX(), p.dirZ(), h, tilt, 1.05f + 0.5f * (float) p.wobble()), 3);
+				}
+			});
+			scene.at(delay + 5, () -> {
+				for (Piece p : pieces) {
+					scene.tween(p.element(), pose(p.x(), p.y(), p.z(), p.dirX(), p.dirZ(), 0, 0, 1.0f), 4);
+				}
+			});
+			// Dust that was thrown up comes down behind the front.
+			for (int k = 0; k < 2; k++) {
+				int first = k;
+				scene.at(delay + 6 + 2 * k, () -> {
+					for (int i = first; i < pieces.size(); i += 5) {
+						Piece p = pieces.get(i);
+						level.sendParticles(ParticleTypes.CLOUD, center.x + p.x(), center.y + p.y() + 1.3, center.z + p.z(), 1, 0.25, 0.1, 0.25, 0.005);
+					}
+				});
+			}
+			scene.at(delay + 11, () -> {
+				for (Piece p : pieces) {
+					scene.remove(p.element());
+				}
+			});
+		}
+		if (!scene.isSkipped()) {
+			Sfx.impactStack(level, center, (float) Math.min(2.0, radius / 6));
+			Wave.ring(level, center, radius, DUST, run + 4);
+		}
+		return scene.lifetime(span + 1).start();
+	}
+
+	private static List<Piece> sample(ServerLevel level, Scene scene, Vec3 center, double r, double spacing, BlockPos.MutableBlockPos scratch) {
+		int count = Geo.ringCount(r, spacing);
+		List<Piece> pieces = new ArrayList<>(count);
+		for (int i = 0; i < count; i++) {
+			double a = Geo.ringAngle(i, count);
+			double dx = Math.cos(a), dz = Math.sin(a);
+			double x = center.x + dx * r, z = center.z + dz * r;
+			// Search a few blocks around the centre height so slopes and ledges still find their ground.
+			BlockPos pos = Terrain.solid(level, x, z, center.y, 2, 4, scratch);
+			if (pos == null) {
+				continue;
+			}
+			BlockState state = level.getBlockState(pos);
+			if (!state.isCollisionShapeFullBlock(level, pos) || state.hasBlockEntity()) {
+				continue;
+			}
+			// Slightly oversized so the copy hides the real block's faces instead of z-fighting with them.
+			double bx = pos.getX() + 0.5 - center.x, by = pos.getY() - center.y, bz = pos.getZ() + 0.5 - center.z;
+			BlockDisplayElement e = scene.add(Displays.block(state, pose(bx, by, bz, dx, dz, 0, 0, 1.0f)));
+			// Smooth variation round the ring, the same every time for the same angle.
+			double wobble = 0.5 + 0.5 * Math.sin(3 * a + 0.8) * Math.cos(5 * a);
+			pieces.add(new Piece(e, bx, by, bz, dx, dz, wobble));
+		}
+		return pieces;
+	}
+
+	private static Xf pose(double x, double y, double z, double dirX, double dirZ, double lift, float tiltDegrees, float radial) {
+		Xf xf = Xf.at(x, y + lift + 0.5, z).scale(1.02f * radial, 1.02f, 1.02f).centered();
+		// Yaw so local +X points outward, then lean about Z so the outer edge rises.
+		xf.rotY((float) Math.toDegrees(Math.atan2(-dirZ, dirX)));
+		return xf.rotZ(tiltDegrees);
+	}
+}

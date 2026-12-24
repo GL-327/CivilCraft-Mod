@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ABC",
+    " D ",
+    " D "
+  ],
+  "key": {
+    "A": "civilcraft:pure_steamglass",
+    "B": "civilcraft:pure_kettle_tin",
+    "C": "civilcraft:pure_marmalade_amber",
+    "D": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:rolling_pin",
+    "count": 1
+  },
+  "show_notification": false
+}

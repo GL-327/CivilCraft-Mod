@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:glass_bottle",
+    "minecraft:sweet_berries",
+    "civilcraft:raw_carbon_grain"
+  ],
+  "result": {
+    "id": "civilcraft:paper_cup_tea",
+    "count": 2
+  },
+  "show_notification": false
+}

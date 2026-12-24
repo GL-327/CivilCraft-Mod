@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "civilcraft:pure_bent_staple",
+    "civilcraft:pure_gloss"
+  ],
+  "result": {
+    "id": "civilcraft:gold_star",
+    "count": 1
+  },
+  "show_notification": false
+}

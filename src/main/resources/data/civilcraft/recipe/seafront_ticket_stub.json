@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "civilcraft:pure_seafront_pierbrass",
+    "civilcraft:pure_seafront_rippleglass"
+  ],
+  "result": {
+    "id": "civilcraft:seafront_ticket_stub",
+    "count": 1
+  },
+  "show_notification": false
+}

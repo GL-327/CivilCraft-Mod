@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "civilcraft:pure_undersigned_fibrestone",
+    "civilcraft:pure_undersigned_endmark"
+  ],
+  "result": {
+    "id": "civilcraft:undersigned_witness_mark",
+    "count": 1
+  },
+  "show_notification": false
+}

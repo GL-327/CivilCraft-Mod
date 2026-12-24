@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "civilcraft:pure_closedown_burnstone",
+    "civilcraft:pure_closedown_tubeglass",
+    "civilcraft:closedown_standby_light"
+  ],
+  "result": {
+    "id": "civilcraft:closedown_vertical_hold",
+    "count": 1
+  },
+  "show_notification": false
+}

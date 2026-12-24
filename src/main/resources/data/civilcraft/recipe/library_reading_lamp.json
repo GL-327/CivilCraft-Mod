@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ABB",
+    "BCB",
+    "DB "
+  ],
+  "key": {
+    "A": "civilcraft:pure_library_tagsilver",
+    "B": "civilcraft:pure_library_papyrite",
+    "C": "civilcraft:pure_library_shelfiron",
+    "D": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:library_reading_lamp",
+    "count": 1
+  },
+  "show_notification": false
+}

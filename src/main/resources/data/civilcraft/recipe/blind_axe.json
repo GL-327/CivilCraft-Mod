@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "AB",
+    "AC",
+    " C"
+  ],
+  "key": {
+    "A": "civilcraft:pure_gleam",
+    "B": "civilcraft:pure_tain",
+    "C": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:blind_axe",
+    "count": 1
+  },
+  "show_notification": false
+}

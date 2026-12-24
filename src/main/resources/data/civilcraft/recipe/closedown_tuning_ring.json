@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "civilcraft:pure_closedown_burnstone",
+    "civilcraft:pure_closedown_tubeglass"
+  ],
+  "result": {
+    "id": "civilcraft:closedown_tuning_ring",
+    "count": 1
+  },
+  "show_notification": false
+}

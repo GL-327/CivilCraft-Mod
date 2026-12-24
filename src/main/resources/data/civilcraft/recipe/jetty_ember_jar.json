@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "civilcraft:pure_jetty_sparkgold",
+    "civilcraft:pure_jetty_timberglass"
+  ],
+  "result": {
+    "id": "civilcraft:jetty_ember_jar",
+    "count": 1
+  },
+  "show_notification": false
+}

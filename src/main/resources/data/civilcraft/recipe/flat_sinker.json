@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "civilcraft:lead_sinker",
+    "minecraft:flint"
+  ],
+  "result": {
+    "id": "civilcraft:flat_sinker",
+    "count": 1
+  },
+  "show_notification": false
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "civilcraft:pure_finalorder_tapegold",
+    "civilcraft:pure_finalorder_wrapglass",
+    "civilcraft:finalorder_flourish"
+  ],
+  "result": {
+    "id": "civilcraft:finalorder_spare_stamp",
+    "count": 1
+  },
+  "show_notification": false
+}

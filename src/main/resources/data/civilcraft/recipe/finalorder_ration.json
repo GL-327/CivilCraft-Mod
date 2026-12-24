@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:bread",
+    "minecraft:paper",
+    "civilcraft:raw_finalorder_stampite"
+  ],
+  "result": {
+    "id": "civilcraft:finalorder_ration",
+    "count": 2
+  },
+  "show_notification": false
+}

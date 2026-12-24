@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ABC",
+    " D "
+  ],
+  "key": {
+    "A": "civilcraft:pure_lamplit_oilsilver",
+    "B": "civilcraft:pure_lamplit_wickstone",
+    "C": "civilcraft:pure_lamplit_mantleglass",
+    "D": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:lamplit_wick_knife",
+    "count": 1
+  },
+  "show_notification": false
+}

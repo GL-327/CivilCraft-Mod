@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ABC",
+    " D ",
+    " E "
+  ],
+  "key": {
+    "A": "civilcraft:lode_core",
+    "B": "civilcraft:spectral_dust",
+    "C": "civilcraft:enchanted_iron",
+    "D": "minecraft:amethyst_shard",
+    "E": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:lodestone_mace",
+    "count": 1
+  },
+  "show_notification": false
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " A ",
+    "BAC",
+    " D "
+  ],
+  "key": {
+    "A": "civilcraft:pure_drip_skinstone",
+    "B": "civilcraft:pure_drip_splashcrown",
+    "C": "civilcraft:pure_drip_fallwater",
+    "D": "civilcraft:drip_meniscus"
+  },
+  "result": {
+    "id": "civilcraft:drip_terminal",
+    "count": 1
+  },
+  "show_notification": false
+}

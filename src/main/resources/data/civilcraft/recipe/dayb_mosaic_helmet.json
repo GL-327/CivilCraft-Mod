@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "AAA",
+    "ABC"
+  ],
+  "key": {
+    "A": "civilcraft:pure_dayb_tesserite",
+    "B": "civilcraft:pure_dayb_grout_silver",
+    "C": "civilcraft:pure_dayb_glazeline_copper"
+  },
+  "result": {
+    "id": "civilcraft:dayb_mosaic_helmet",
+    "count": 1
+  },
+  "show_notification": false
+}

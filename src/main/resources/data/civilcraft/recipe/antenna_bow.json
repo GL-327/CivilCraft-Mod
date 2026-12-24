@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " AB",
+    "C D",
+    " AE"
+  ],
+  "key": {
+    "A": "civilcraft:pure_carbon_grain",
+    "B": "civilcraft:pure_bakelite",
+    "C": "civilcraft:pure_pair_copper",
+    "D": "minecraft:string",
+    "E": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:antenna_bow",
+    "count": 1
+  },
+  "show_notification": false
+}

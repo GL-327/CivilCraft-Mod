@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "AB",
+    "AC",
+    " C"
+  ],
+  "key": {
+    "A": "civilcraft:pure_potsherd",
+    "B": "civilcraft:pure_greenglaze",
+    "C": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:lopper",
+    "count": 1
+  },
+  "show_notification": false
+}

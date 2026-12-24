@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "civilcraft:pure_unlit_ringback",
+    "civilcraft:pure_unlit_hushgold"
+  ],
+  "result": {
+    "id": "civilcraft:unlit_dial_tone",
+    "count": 1
+  },
+  "show_notification": false
+}

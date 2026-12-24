@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "civilcraft:pure_launch_tankfrost",
+    "civilcraft:pure_launch_crawlerstone",
+    "civilcraft:launch_clock_face"
+  ],
+  "result": {
+    "id": "civilcraft:launch_checklist",
+    "count": 1
+  },
+  "show_notification": false
+}

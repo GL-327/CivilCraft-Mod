@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:apple",
+    "civilcraft:raw_jetty_ovenstone"
+  ],
+  "result": {
+    "id": "civilcraft:jetty_quenched_cider",
+    "count": 2
+  },
+  "show_notification": false
+}

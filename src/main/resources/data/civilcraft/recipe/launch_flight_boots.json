@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ABA",
+    "A A"
+  ],
+  "key": {
+    "A": "civilcraft:pure_launch_gantrite",
+    "B": "civilcraft:pure_launch_tankfrost"
+  },
+  "result": {
+    "id": "civilcraft:launch_flight_boots",
+    "count": 1
+  },
+  "show_notification": false
+}

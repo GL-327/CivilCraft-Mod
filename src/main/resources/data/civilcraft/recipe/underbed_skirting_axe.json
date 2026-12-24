@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "AB",
+    "AC",
+    " C"
+  ],
+  "key": {
+    "A": "civilcraft:pure_underbed_dustlode",
+    "B": "civilcraft:pure_underbed_slatiron",
+    "C": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:underbed_skirting_axe",
+    "count": 1
+  },
+  "show_notification": false
+}

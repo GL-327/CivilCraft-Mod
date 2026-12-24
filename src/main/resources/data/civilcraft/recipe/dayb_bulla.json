@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "civilcraft:pure_dayb_glazeline_copper",
+    "civilcraft:pure_dayb_noon_gold"
+  ],
+  "result": {
+    "id": "civilcraft:dayb_bulla",
+    "count": 1
+  },
+  "show_notification": false
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ABB",
+    " C ",
+    " C "
+  ],
+  "key": {
+    "A": "civilcraft:pure_valhalla_skaldsilver",
+    "B": "civilcraft:pure_valhalla_bogiron",
+    "C": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:valhalla_turf_spade",
+    "count": 1
+  },
+  "show_notification": false
+}

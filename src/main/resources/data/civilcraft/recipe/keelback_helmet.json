@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "AAA",
+    "ABA"
+  ],
+  "key": {
+    "A": "civilcraft:pure_shellite",
+    "B": "civilcraft:pure_kelpglass"
+  },
+  "result": {
+    "id": "civilcraft:keelback_helmet",
+    "count": 1
+  },
+  "show_notification": false
+}

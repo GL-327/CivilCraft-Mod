@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:honeycomb",
+    "minecraft:string",
+    "civilcraft:raw_nightlight_nightglass"
+  ],
+  "result": {
+    "id": "civilcraft:nightlight_candle_end",
+    "count": 2
+  },
+  "show_notification": false
+}

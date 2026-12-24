@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "civilcraft:pure_finalorder_tapegold",
+    "civilcraft:pure_finalorder_wrapglass"
+  ],
+  "result": {
+    "id": "civilcraft:finalorder_spare_roll",
+    "count": 1
+  },
+  "show_notification": false
+}

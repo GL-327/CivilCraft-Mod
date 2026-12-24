@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "AAA",
+    "ABA",
+    "ACA"
+  ],
+  "key": {
+    "A": "civilcraft:pure_spyhole_bulgestone",
+    "B": "civilcraft:pure_spyhole_rimsilver",
+    "C": "civilcraft:pure_spyhole_peepglass"
+  },
+  "result": {
+    "id": "civilcraft:spyhole_fisheye_leggings",
+    "count": 1
+  },
+  "show_notification": false
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "civilcraft:pure_clicker_zeroth",
+    "civilcraft:pure_clicker_carry_stone"
+  ],
+  "result": {
+    "id": "civilcraft:clicker_spare_nine",
+    "count": 1
+  },
+  "show_notification": false
+}

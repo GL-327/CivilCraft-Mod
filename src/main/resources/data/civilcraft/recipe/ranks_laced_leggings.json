@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "AAA",
+    "ABA",
+    "ACA"
+  ],
+  "key": {
+    "A": "civilcraft:pure_ranks_loessite",
+    "B": "civilcraft:pure_ranks_rankstone",
+    "C": "civilcraft:pure_ranks_feltsilver"
+  },
+  "result": {
+    "id": "civilcraft:ranks_laced_leggings",
+    "count": 1
+  },
+  "show_notification": false
+}

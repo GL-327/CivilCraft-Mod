@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "civilcraft:reed_trap",
+    "civilcraft:enchanted_iron",
+    "minecraft:string"
+  ],
+  "result": {
+    "id": "civilcraft:wire_trap",
+    "count": 1
+  },
+  "show_notification": false
+}

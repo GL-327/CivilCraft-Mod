@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:glass_bottle",
+    "minecraft:sugar",
+    "civilcraft:raw_clicker_ninesilver"
+  ],
+  "result": {
+    "id": "civilcraft:clicker_oil_tea",
+    "count": 2
+  },
+  "show_notification": false
+}

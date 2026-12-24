@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ABB",
+    " C ",
+    " C "
+  ],
+  "key": {
+    "A": "civilcraft:pure_underbed_slatiron",
+    "B": "civilcraft:pure_underbed_dustlode",
+    "C": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:underbed_dustpan",
+    "count": 1
+  },
+  "show_notification": false
+}

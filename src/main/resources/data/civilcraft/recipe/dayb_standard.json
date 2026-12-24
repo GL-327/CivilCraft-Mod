@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ABB",
+    "BCB",
+    "DB "
+  ],
+  "key": {
+    "A": "civilcraft:pure_dayb_glazeline_copper",
+    "B": "civilcraft:pure_dayb_tesserite",
+    "C": "civilcraft:pure_dayb_grout_silver",
+    "D": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:dayb_standard",
+    "count": 1
+  },
+  "show_notification": false
+}

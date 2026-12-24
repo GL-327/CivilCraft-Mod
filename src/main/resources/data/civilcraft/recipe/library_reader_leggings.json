@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "AAA",
+    "ABA",
+    "ACA"
+  ],
+  "key": {
+    "A": "civilcraft:pure_library_papyrite",
+    "B": "civilcraft:pure_library_shelfiron",
+    "C": "civilcraft:pure_library_tagsilver"
+  },
+  "result": {
+    "id": "civilcraft:library_reader_leggings",
+    "count": 1
+  },
+  "show_notification": false
+}

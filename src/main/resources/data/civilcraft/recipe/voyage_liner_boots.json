@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ABA",
+    "A A"
+  ],
+  "key": {
+    "A": "civilcraft:pure_voyage_rivetite",
+    "B": "civilcraft:pure_voyage_portglass"
+  },
+  "result": {
+    "id": "civilcraft:voyage_liner_boots",
+    "count": 1
+  },
+  "show_notification": false
+}

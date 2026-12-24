@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ABB",
+    " C ",
+    " C "
+  ],
+  "key": {
+    "A": "civilcraft:pure_kelpglass",
+    "B": "civilcraft:pure_shellite",
+    "C": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:sand_spade",
+    "count": 1
+  },
+  "show_notification": false
+}

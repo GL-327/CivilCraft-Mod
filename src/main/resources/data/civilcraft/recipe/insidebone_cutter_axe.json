@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "AB",
+    "AC",
+    " C"
+  ],
+  "key": {
+    "A": "civilcraft:pure_insidebone_trabecite",
+    "B": "civilcraft:pure_insidebone_haemgold",
+    "C": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:insidebone_cutter_axe",
+    "count": 1
+  },
+  "show_notification": false
+}

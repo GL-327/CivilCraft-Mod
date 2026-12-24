@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "civilcraft:raw_pencil_lead",
+    "civilcraft:raw_pencil_lead",
+    "civilcraft:raw_pencil_lead",
+    "civilcraft:raw_pencil_lead"
+  ],
+  "result": {
+    "id": "civilcraft:pure_pencil_lead",
+    "count": 1
+  },
+  "show_notification": false
+}

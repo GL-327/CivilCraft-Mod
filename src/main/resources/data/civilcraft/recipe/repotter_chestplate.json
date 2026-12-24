@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ABA",
+    "AAA",
+    "AAC"
+  ],
+  "key": {
+    "A": "civilcraft:pure_potsherd",
+    "B": "civilcraft:pure_greenglaze",
+    "C": "civilcraft:pure_feedstone"
+  },
+  "result": {
+    "id": "civilcraft:repotter_chestplate",
+    "count": 1
+  },
+  "show_notification": false
+}

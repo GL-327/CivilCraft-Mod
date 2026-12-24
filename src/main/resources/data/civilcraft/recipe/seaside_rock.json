@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:sugar",
+    "minecraft:sweet_berries",
+    "civilcraft:raw_sunbleach"
+  ],
+  "result": {
+    "id": "civilcraft:seaside_rock",
+    "count": 2
+  },
+  "show_notification": false
+}

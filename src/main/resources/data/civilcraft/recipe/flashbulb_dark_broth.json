@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:glass_bottle",
+    "minecraft:ink_sac",
+    "civilcraft:raw_flashbulb_popglass"
+  ],
+  "result": {
+    "id": "civilcraft:flashbulb_dark_broth",
+    "count": 2
+  },
+  "show_notification": false
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "civilcraft:pure_pyramid_casing_silver",
+    "civilcraft:pure_pyramid_capstone_gold"
+  ],
+  "result": {
+    "id": "civilcraft:pyramid_paint_pot",
+    "count": 1
+  },
+  "show_notification": false
+}

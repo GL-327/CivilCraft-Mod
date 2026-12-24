@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:clay_ball",
+    "minecraft:sweet_berries",
+    "civilcraft:raw_colosseum_perforite"
+  ],
+  "result": {
+    "id": "civilcraft:colosseum_posca_cup",
+    "count": 2
+  },
+  "show_notification": false
+}

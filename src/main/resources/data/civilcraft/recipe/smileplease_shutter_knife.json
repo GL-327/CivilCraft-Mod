@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ABC",
+    " D "
+  ],
+  "key": {
+    "A": "civilcraft:pure_smileplease_smilestone",
+    "B": "civilcraft:pure_smileplease_shutterbrass",
+    "C": "civilcraft:pure_smileplease_posegold",
+    "D": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:smileplease_shutter_knife",
+    "count": 1
+  },
+  "show_notification": false
+}

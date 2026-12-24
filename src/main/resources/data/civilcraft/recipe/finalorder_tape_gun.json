@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ABB",
+    "BCB",
+    "DB "
+  ],
+  "key": {
+    "A": "civilcraft:pure_finalorder_sandbag_clay",
+    "B": "civilcraft:pure_finalorder_stampite",
+    "C": "civilcraft:pure_finalorder_tapegold",
+    "D": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:finalorder_tape_gun",
+    "count": 1
+  },
+  "show_notification": false
+}

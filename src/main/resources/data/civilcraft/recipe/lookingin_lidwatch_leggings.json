@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "AAA",
+    "ABA",
+    "ACA"
+  ],
+  "key": {
+    "A": "civilcraft:pure_lookingin_iriscopper",
+    "B": "civilcraft:pure_lookingin_tearsalt",
+    "C": "civilcraft:pure_lookingin_lashcoal"
+  },
+  "result": {
+    "id": "civilcraft:lookingin_lidwatch_leggings",
+    "count": 1
+  },
+  "show_notification": false
+}

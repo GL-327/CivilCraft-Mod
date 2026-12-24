@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "civilcraft:pure_jetty_sparkgold",
+    "civilcraft:pure_jetty_timberglass",
+    "civilcraft:jetty_cleared_plot"
+  ],
+  "result": {
+    "id": "civilcraft:jetty_fire_hook",
+    "count": 1
+  },
+  "show_notification": false
+}

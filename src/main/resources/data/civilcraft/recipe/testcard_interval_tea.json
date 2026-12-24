@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:glass_bottle",
+    "minecraft:sugar",
+    "civilcraft:raw_testcard_magentine"
+  ],
+  "result": {
+    "id": "civilcraft:testcard_interval_tea",
+    "count": 2
+  },
+  "show_notification": false
+}

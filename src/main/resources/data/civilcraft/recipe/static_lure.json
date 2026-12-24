@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "civilcraft:static_trout",
+    "minecraft:copper_ingot"
+  ],
+  "result": {
+    "id": "civilcraft:static_lure",
+    "count": 6
+  },
+  "show_notification": false
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "civilcraft:pure_numbered_notchiron",
+    "civilcraft:pure_numbered_ordinal_tin",
+    "civilcraft:numbered_spare_one"
+  ],
+  "result": {
+    "id": "civilcraft:numbered_hand_counter",
+    "count": 1
+  },
+  "show_notification": false
+}

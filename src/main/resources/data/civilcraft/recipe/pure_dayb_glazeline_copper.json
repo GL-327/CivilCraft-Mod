@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "civilcraft:raw_dayb_glazeline_copper",
+    "civilcraft:raw_dayb_glazeline_copper",
+    "civilcraft:raw_dayb_glazeline_copper",
+    "civilcraft:raw_dayb_glazeline_copper"
+  ],
+  "result": {
+    "id": "civilcraft:pure_dayb_glazeline_copper",
+    "count": 1
+  },
+  "show_notification": false
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:bowl",
+    "minecraft:carrot",
+    "civilcraft:raw_voyage_rivetite"
+  ],
+  "result": {
+    "id": "civilcraft:voyage_consomme",
+    "count": 2
+  },
+  "show_notification": false
+}

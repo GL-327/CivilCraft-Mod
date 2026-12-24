@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:bowl",
+    "minecraft:carrot",
+    "civilcraft:raw_testcard_magentine"
+  ],
+  "result": {
+    "id": "civilcraft:testcard_set_supper",
+    "count": 2
+  },
+  "show_notification": false
+}

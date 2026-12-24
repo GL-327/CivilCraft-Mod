@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "civilcraft:pure_selvage",
+    "civilcraft:pure_goldwork",
+    "civilcraft:last_square"
+  ],
+  "result": {
+    "id": "civilcraft:tape_measure",
+    "count": 1
+  },
+  "show_notification": false
+}

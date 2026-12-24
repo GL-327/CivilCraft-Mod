@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " A ",
+    "BAC",
+    " D "
+  ],
+  "key": {
+    "A": "civilcraft:pure_closedown_burnstone",
+    "B": "civilcraft:pure_closedown_humcopper",
+    "C": "civilcraft:pure_closedown_tubeglass",
+    "D": "civilcraft:closedown_standby_light"
+  },
+  "result": {
+    "id": "civilcraft:closedown_off_switch",
+    "count": 1
+  },
+  "show_notification": false
+}

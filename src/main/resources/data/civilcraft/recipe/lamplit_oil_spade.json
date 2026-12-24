@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ABB",
+    " C ",
+    " C "
+  ],
+  "key": {
+    "A": "civilcraft:pure_lamplit_oilsilver",
+    "B": "civilcraft:pure_lamplit_wickstone",
+    "C": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:lamplit_oil_spade",
+    "count": 1
+  },
+  "show_notification": false
+}

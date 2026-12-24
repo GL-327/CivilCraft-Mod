@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "AB",
+    "AC",
+    " C"
+  ],
+  "key": {
+    "A": "civilcraft:pure_graphite",
+    "B": "civilcraft:pure_bent_staple",
+    "C": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:craft_knife",
+    "count": 1
+  },
+  "show_notification": false
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " AB",
+    "CD ",
+    "D  "
+  ],
+  "key": {
+    "A": "civilcraft:pure_flashbulb_shadowslate",
+    "B": "civilcraft:pure_flashbulb_popglass",
+    "C": "civilcraft:pure_flashbulb_glaresilver",
+    "D": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:flashbulb_tripod",
+    "count": 1
+  },
+  "show_notification": false
+}

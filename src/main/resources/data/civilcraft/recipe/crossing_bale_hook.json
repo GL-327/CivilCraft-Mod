@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "AB",
+    " C",
+    " C"
+  ],
+  "key": {
+    "A": "civilcraft:pure_crossing_blister_tin",
+    "B": "civilcraft:pure_crossing_cliffcopper",
+    "C": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:crossing_bale_hook",
+    "count": 1
+  },
+  "show_notification": false
+}

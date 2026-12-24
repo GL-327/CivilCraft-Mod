@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:bread",
+    "minecraft:short_grass",
+    "civilcraft:raw_potsherd"
+  ],
+  "result": {
+    "id": "civilcraft:cress_wrap",
+    "count": 2
+  },
+  "show_notification": false
+}

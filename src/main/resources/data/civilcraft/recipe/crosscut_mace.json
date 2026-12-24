@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ABC",
+    " D ",
+    " E "
+  ],
+  "key": {
+    "A": "civilcraft:enchanted_iron",
+    "B": "minecraft:copper_ingot",
+    "C": "civilcraft:enchanted_oak",
+    "D": "civilcraft:enchanted_coal",
+    "E": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:crosscut_mace",
+    "count": 1
+  },
+  "show_notification": false
+}

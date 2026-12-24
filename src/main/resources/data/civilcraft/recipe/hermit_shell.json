@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "civilcraft:pure_kelpglass",
+    "civilcraft:pure_lowlight",
+    "civilcraft:slack_clapper"
+  ],
+  "result": {
+    "id": "civilcraft:hermit_shell",
+    "count": 1
+  },
+  "show_notification": false
+}

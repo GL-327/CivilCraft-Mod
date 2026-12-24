@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "civilcraft:pure_fallenoff_cottertin",
+    "civilcraft:pure_fallenoff_stripgold"
+  ],
+  "result": {
+    "id": "civilcraft:fallenoff_spare_nut",
+    "count": 1
+  },
+  "show_notification": false
+}

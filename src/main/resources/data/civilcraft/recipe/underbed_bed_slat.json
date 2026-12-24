@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " A ",
+    "BAC",
+    " D "
+  ],
+  "key": {
+    "A": "civilcraft:pure_underbed_slatiron",
+    "B": "civilcraft:pure_underbed_bedspring",
+    "C": "civilcraft:pure_underbed_lostling",
+    "D": "civilcraft:underbed_lens"
+  },
+  "result": {
+    "id": "civilcraft:underbed_bed_slat",
+    "count": 1
+  },
+  "show_notification": false
+}

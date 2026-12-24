@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ABA",
+    "A A"
+  ],
+  "key": {
+    "A": "civilcraft:pure_roadstud",
+    "B": "civilcraft:pure_fare_brass"
+  },
+  "result": {
+    "id": "civilcraft:fingerpost_boots",
+    "count": 1
+  },
+  "show_notification": false
+}

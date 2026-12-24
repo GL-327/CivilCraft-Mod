@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "civilcraft:raw_underbed_lostling",
+    "civilcraft:raw_underbed_lostling",
+    "civilcraft:raw_underbed_lostling",
+    "civilcraft:raw_underbed_lostling"
+  ],
+  "result": {
+    "id": "civilcraft:pure_underbed_lostling",
+    "count": 1
+  },
+  "show_notification": false
+}

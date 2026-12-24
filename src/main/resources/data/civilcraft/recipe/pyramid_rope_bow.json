@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " AB",
+    "C D",
+    " AE"
+  ],
+  "key": {
+    "A": "civilcraft:pure_pyramid_rampstone",
+    "B": "civilcraft:pure_pyramid_haulcopper",
+    "C": "civilcraft:pure_pyramid_casing_silver",
+    "D": "minecraft:string",
+    "E": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:pyramid_rope_bow",
+    "count": 1
+  },
+  "show_notification": false
+}

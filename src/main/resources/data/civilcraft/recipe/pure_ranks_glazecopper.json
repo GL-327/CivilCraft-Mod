@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "civilcraft:raw_ranks_glazecopper",
+    "civilcraft:raw_ranks_glazecopper",
+    "civilcraft:raw_ranks_glazecopper",
+    "civilcraft:raw_ranks_glazecopper"
+  ],
+  "result": {
+    "id": "civilcraft:pure_ranks_glazecopper",
+    "count": 1
+  },
+  "show_notification": false
+}

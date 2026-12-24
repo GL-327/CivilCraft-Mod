@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ABA",
+    "AAA",
+    "AAC"
+  ],
+  "key": {
+    "A": "civilcraft:pure_spyhole_bulgestone",
+    "B": "civilcraft:pure_spyhole_rimsilver",
+    "C": "civilcraft:pure_spyhole_peepglass"
+  },
+  "result": {
+    "id": "civilcraft:spyhole_fisheye_chestplate",
+    "count": 1
+  },
+  "show_notification": false
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "AAA",
+    "ABA",
+    "ACA"
+  ],
+  "key": {
+    "A": "civilcraft:pure_nightlight_nightglass",
+    "B": "civilcraft:pure_nightlight_shapestone",
+    "C": "civilcraft:pure_nightlight_hookbrass"
+  },
+  "result": {
+    "id": "civilcraft:nightlight_longcoat_leggings",
+    "count": 1
+  },
+  "show_notification": false
+}

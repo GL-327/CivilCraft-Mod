@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:glass_bottle",
+    "minecraft:cocoa_beans",
+    "civilcraft:raw_closedown_dotsilver"
+  ],
+  "result": {
+    "id": "civilcraft:closedown_cold_cocoa",
+    "count": 2
+  },
+  "show_notification": false
+}

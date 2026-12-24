@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ABC",
+    "CDC",
+    "EC "
+  ],
+  "key": {
+    "A": "civilcraft:enchanted_oak",
+    "B": "minecraft:candle",
+    "C": "minecraft:honeycomb",
+    "D": "civilcraft:lode_core",
+    "E": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:wick_staff",
+    "count": 1
+  },
+  "show_notification": false
+}

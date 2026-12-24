@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "civilcraft:raw_fireclay",
+    "civilcraft:raw_fireclay",
+    "civilcraft:raw_fireclay",
+    "civilcraft:raw_fireclay"
+  ],
+  "result": {
+    "id": "civilcraft:pure_fireclay",
+    "count": 1
+  },
+  "show_notification": false
+}

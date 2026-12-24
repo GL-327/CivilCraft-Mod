@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:glass_bottle",
+    "minecraft:sugar",
+    "civilcraft:raw_fireclay"
+  ],
+  "result": {
+    "id": "civilcraft:builders_tea",
+    "count": 2
+  },
+  "show_notification": false
+}

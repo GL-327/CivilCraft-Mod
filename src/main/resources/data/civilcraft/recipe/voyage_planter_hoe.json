@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "AB",
+    " C",
+    " C"
+  ],
+  "key": {
+    "A": "civilcraft:pure_voyage_rivetite",
+    "B": "civilcraft:pure_voyage_portglass",
+    "C": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:voyage_planter_hoe",
+    "count": 1
+  },
+  "show_notification": false
+}

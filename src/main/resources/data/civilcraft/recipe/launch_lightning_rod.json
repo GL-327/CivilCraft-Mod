@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " AB",
+    "CD ",
+    "D  "
+  ],
+  "key": {
+    "A": "civilcraft:pure_launch_tankfrost",
+    "B": "civilcraft:pure_launch_gantrite",
+    "C": "civilcraft:pure_launch_marshgold",
+    "D": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:launch_lightning_rod",
+    "count": 1
+  },
+  "show_notification": false
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "AB",
+    "CD",
+    " D"
+  ],
+  "key": {
+    "A": "civilcraft:pure_testcard_magentine",
+    "B": "civilcraft:pure_testcard_greyscale_iron",
+    "C": "civilcraft:pure_testcard_toneglass",
+    "D": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:testcard_clapperboard",
+    "count": 1
+  },
+  "show_notification": false
+}

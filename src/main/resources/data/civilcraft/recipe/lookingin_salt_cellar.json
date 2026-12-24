@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "civilcraft:pure_lookingin_tearsalt",
+    "civilcraft:pure_lookingin_pupilblack"
+  ],
+  "result": {
+    "id": "civilcraft:lookingin_salt_cellar",
+    "count": 1
+  },
+  "show_notification": false
+}

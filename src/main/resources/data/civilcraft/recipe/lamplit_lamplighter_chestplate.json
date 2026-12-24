@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ABA",
+    "AAA",
+    "AAC"
+  ],
+  "key": {
+    "A": "civilcraft:pure_lamplit_wickstone",
+    "B": "civilcraft:pure_lamplit_oilsilver",
+    "C": "civilcraft:pure_lamplit_mantleglass"
+  },
+  "result": {
+    "id": "civilcraft:lamplit_lamplighter_chestplate",
+    "count": 1
+  },
+  "show_notification": false
+}

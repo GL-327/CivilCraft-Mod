@@ -1,0 +1,25 @@
+{
+  "format_version": "1.8.0",
+  "render_controllers": {
+    "controller.render.civilcraft_wings": {
+      "arrays": {
+        "materials": {
+          "Array.wings_materials": [
+            "Material.wings",
+            "Material.wings_enchanted"
+          ]
+        }
+      },
+      "geometry": "Geometry.wings",
+      "materials": [
+        {
+          "*": "Array.wings_materials[query.is_enchanted]"
+        }
+      ],
+      "textures": [
+        "Texture.wings",
+        "Texture.enchanted"
+      ]
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "AAA",
+    "ABA"
+  ],
+  "key": {
+    "A": "civilcraft:pure_colosseum_perforite",
+    "B": "civilcraft:pure_colosseum_frankiron"
+  },
+  "result": {
+    "id": "civilcraft:colosseum_perforate_helmet",
+    "count": 1
+  },
+  "show_notification": false
+}

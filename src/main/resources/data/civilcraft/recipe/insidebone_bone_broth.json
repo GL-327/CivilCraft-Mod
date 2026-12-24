@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:bowl",
+    "minecraft:bone",
+    "civilcraft:raw_insidebone_trabecite"
+  ],
+  "result": {
+    "id": "civilcraft:insidebone_bone_broth",
+    "count": 2
+  },
+  "show_notification": false
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:wheat",
+    "minecraft:sugar",
+    "civilcraft:raw_crossing_blister_tin"
+  ],
+  "result": {
+    "id": "civilcraft:crossing_hot_tankard",
+    "count": 2
+  },
+  "show_notification": false
+}

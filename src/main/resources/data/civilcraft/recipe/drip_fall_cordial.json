@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:glass_bottle",
+    "minecraft:prismarine_crystals",
+    "civilcraft:raw_drip_beadsilver"
+  ],
+  "result": {
+    "id": "civilcraft:drip_fall_cordial",
+    "count": 2
+  },
+  "show_notification": false
+}

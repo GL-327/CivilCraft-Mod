@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "civilcraft:pure_voyage_portglass",
+    "civilcraft:pure_voyage_keelstone",
+    "civilcraft:voyage_key_ring"
+  ],
+  "result": {
+    "id": "civilcraft:voyage_deck_plan",
+    "count": 1
+  },
+  "show_notification": false
+}

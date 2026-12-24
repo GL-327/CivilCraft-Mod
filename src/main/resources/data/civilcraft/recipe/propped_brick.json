@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "civilcraft:pure_slaked_lime",
+    "civilcraft:pure_brick_bloom",
+    "civilcraft:gaffers_plumb"
+  ],
+  "result": {
+    "id": "civilcraft:propped_brick",
+    "count": 1
+  },
+  "show_notification": false
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "civilcraft:pure_clicker_clickbrass",
+    "civilcraft:pure_clicker_carry_stone"
+  ],
+  "result": {
+    "id": "civilcraft:clicker_stuck_key",
+    "count": 1
+  },
+  "show_notification": false
+}

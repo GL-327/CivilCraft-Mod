@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:bread",
+    "minecraft:sweet_berries",
+    "civilcraft:raw_library_papyrite"
+  ],
+  "result": {
+    "id": "civilcraft:library_fig_roll",
+    "count": 2
+  },
+  "show_notification": false
+}

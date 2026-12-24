@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "civilcraft:raw_testcard_gridsilver",
+    "civilcraft:raw_testcard_gridsilver",
+    "civilcraft:raw_testcard_gridsilver",
+    "civilcraft:raw_testcard_gridsilver"
+  ],
+  "result": {
+    "id": "civilcraft:pure_testcard_gridsilver",
+    "count": 1
+  },
+  "show_notification": false
+}

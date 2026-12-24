@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "civilcraft:pure_highlight",
+    "civilcraft:pure_gloss"
+  ],
+  "result": {
+    "id": "civilcraft:sticky_note",
+    "count": 1
+  },
+  "show_notification": false
+}

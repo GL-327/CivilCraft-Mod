@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:paper",
+    "minecraft:baked_potato",
+    "civilcraft:raw_colosseum_perforite"
+  ],
+  "result": {
+    "id": "civilcraft:colosseum_chestnut_cone",
+    "count": 2
+  },
+  "show_notification": false
+}

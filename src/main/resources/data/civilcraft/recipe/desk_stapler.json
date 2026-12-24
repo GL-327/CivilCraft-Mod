@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ABC",
+    " D ",
+    " D "
+  ],
+  "key": {
+    "A": "civilcraft:pure_bent_staple",
+    "B": "civilcraft:pure_graphite",
+    "C": "civilcraft:pure_highlight",
+    "D": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:desk_stapler",
+    "count": 1
+  },
+  "show_notification": false
+}

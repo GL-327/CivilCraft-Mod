@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "civilcraft:pure_repotted_rootbone",
+    "civilcraft:pure_repotted_pithpearl",
+    "civilcraft:repotted_core"
+  ],
+  "result": {
+    "id": "civilcraft:repotted_grow_bag",
+    "count": 1
+  },
+  "show_notification": false
+}

@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "civilcraft:raw_flashbulb_glaresilver",
+    "civilcraft:raw_flashbulb_glaresilver",
+    "civilcraft:raw_flashbulb_glaresilver",
+    "civilcraft:raw_flashbulb_glaresilver"
+  ],
+  "result": {
+    "id": "civilcraft:pure_flashbulb_glaresilver",
+    "count": 1
+  },
+  "show_notification": false
+}

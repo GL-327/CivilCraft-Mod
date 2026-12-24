@@ -1,0 +1,6248 @@
+{
+ "name": "gate_plain",
+ "copy": "gate",
+ "note": "the works that hold a doorway open from this side: MFLUX built one at every end and never came back to switch any of them off",
+ "size": [
+  29,
+  17,
+  17
+ ],
+ "palette": {
+  "deepslate_tiles": "minecraft:deepslate_tiles",
+  "cracked_deepslate_tiles": "minecraft:cracked_deepslate_tiles",
+  "polished_deepslate": "minecraft:polished_deepslate",
+  "waxed_copper_grate": "minecraft:waxed_copper_grate",
+  "yellow_concrete": "minecraft:yellow_concrete",
+  "black_concrete": "minecraft:black_concrete",
+  "crying_obsidian": "minecraft:crying_obsidian",
+  "waxed_exposed_copper": "minecraft:waxed_exposed_copper",
+  "waxed_copper_bulb_lit_true": "minecraft:waxed_copper_bulb[lit=true]",
+  "polished_deepslate_stairs_facing_west_half_top": "minecraft:polished_deepslate_stairs[facing=west,half=top]",
+  "polished_deepslate_stairs_facing_east_half_top": "minecraft:polished_deepslate_stairs[facing=east,half=top]",
+  "sea_lantern": "minecraft:sea_lantern",
+  "polished_deepslate_slab_type_bottom": "minecraft:polished_deepslate_slab[type=bottom]",
+  "waxed_exposed_cut_copper": "minecraft:waxed_exposed_cut_copper",
+  "iron_bars": "minecraft:iron_bars",
+  "redstone_lamp_lit_true": "minecraft:redstone_lamp[lit=true]",
+  "piston_facing_east_extended_false": "minecraft:piston[facing=east,extended=false]",
+  "heavy_core": "minecraft:heavy_core",
+  "polished_deepslate_stairs_facing_south": "minecraft:polished_deepslate_stairs[facing=south]",
+  "polished_deepslate_stairs_facing_north": "minecraft:polished_deepslate_stairs[facing=north]",
+  "polished_deepslate_stairs_facing_east": "minecraft:polished_deepslate_stairs[facing=east]",
+  "polished_deepslate_stairs_facing_west": "minecraft:polished_deepslate_stairs[facing=west]",
+  "blue_ice": "minecraft:blue_ice",
+  "light_blue_stained_glass": "minecraft:light_blue_stained_glass",
+  "lightning_rod_facing_up": "minecraft:lightning_rod[facing=up]",
+  "piston_facing_west_extended_false": "minecraft:piston[facing=west,extended=false]",
+  "iron_chain_axis_y": "minecraft:iron_chain[axis=y]",
+  "polished_deepslate_stairs_facing_south_half_top": "minecraft:polished_deepslate_stairs[facing=south,half=top]",
+  "stone_button_face_floor_facing_north": "minecraft:stone_button[face=floor,facing=north]",
+  "lever_face_floor_facing_north_powered_true": "minecraft:lever[face=floor,facing=north,powered=true]",
+  "black_stained_glass": "minecraft:black_stained_glass",
+  "heavy_weighted_pressure_plate": "minecraft:heavy_weighted_pressure_plate",
+  "lever_face_floor_facing_north_powered_false": "minecraft:lever[face=floor,facing=north,powered=false]",
+  "polished_deepslate_stairs_facing_north_half_top": "minecraft:polished_deepslate_stairs[facing=north,half=top]",
+  "stone_button_face_floor_facing_south": "minecraft:stone_button[face=floor,facing=south]",
+  "lever_face_floor_facing_south_powered_true": "minecraft:lever[face=floor,facing=south,powered=true]",
+  "lever_face_floor_facing_south_powered_false": "minecraft:lever[face=floor,facing=south,powered=false]",
+  "polished_deepslate_wall": "minecraft:polished_deepslate_wall",
+  "barrel_facing_up": "minecraft:barrel[facing=up]",
+  "lantern": "minecraft:lantern",
+  "barrel_facing_east": "minecraft:barrel[facing=east]",
+  "crafting_table": "minecraft:crafting_table"
+ },
+ "ops": [
+  {
+   "op": "set",
+   "pos": [
+    0,
+    0,
+    2
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    0,
+    0,
+    3,
+    0,
+    0,
+    13
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "fill",
+   "box": [
+    1,
+    0,
+    2,
+    3,
+    0,
+    2
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "set",
+   "pos": [
+    1,
+    0,
+    3
+   ],
+   "block": "cracked_deepslate_tiles"
+  },
+  {
+   "op": "set",
+   "pos": [
+    1,
+    0,
+    4
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "fill",
+   "box": [
+    1,
+    0,
+    5,
+    2,
+    0,
+    5
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    1,
+    0,
+    6,
+    4,
+    0,
+    11
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "set",
+   "pos": [
+    1,
+    0,
+    12
+   ],
+   "block": "cracked_deepslate_tiles"
+  },
+  {
+   "op": "fill",
+   "box": [
+    1,
+    0,
+    13,
+    3,
+    0,
+    13
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "set",
+   "pos": [
+    2,
+    0,
+    1
+   ],
+   "block": "cracked_deepslate_tiles"
+  },
+  {
+   "op": "fill",
+   "box": [
+    2,
+    0,
+    3,
+    2,
+    0,
+    4
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "set",
+   "pos": [
+    2,
+    0,
+    12
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "fill",
+   "box": [
+    2,
+    0,
+    14,
+    5,
+    0,
+    15
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "set",
+   "pos": [
+    3,
+    0,
+    1
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "fill",
+   "box": [
+    3,
+    0,
+    3,
+    4,
+    0,
+    3
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "set",
+   "pos": [
+    3,
+    0,
+    4
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    3,
+    0,
+    5,
+    6,
+    0,
+    5
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "set",
+   "pos": [
+    3,
+    0,
+    12
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    4,
+    0,
+    0,
+    5,
+    0,
+    0
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "set",
+   "pos": [
+    4,
+    0,
+    1
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    4,
+    0,
+    2,
+    5,
+    0,
+    2
+   ],
+   "block": "cracked_deepslate_tiles"
+  },
+  {
+   "op": "fill",
+   "box": [
+    4,
+    0,
+    4,
+    11,
+    0,
+    4
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "set",
+   "pos": [
+    4,
+    0,
+    12
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "set",
+   "pos": [
+    4,
+    0,
+    13
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "set",
+   "pos": [
+    4,
+    0,
+    16
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    5,
+    0,
+    1,
+    6,
+    0,
+    1
+   ],
+   "block": "cracked_deepslate_tiles"
+  },
+  {
+   "op": "fill",
+   "box": [
+    5,
+    0,
+    3,
+    9,
+    0,
+    3
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    5,
+    0,
+    6,
+    6,
+    1,
+    7
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "set",
+   "pos": [
+    5,
+    0,
+    8
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "set",
+   "pos": [
+    5,
+    0,
+    9
+   ],
+   "block": "cracked_deepslate_tiles"
+  },
+  {
+   "op": "fill",
+   "box": [
+    5,
+    0,
+    10,
+    5,
+    0,
+    11
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "fill",
+   "box": [
+    5,
+    0,
+    12,
+    6,
+    0,
+    12
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "set",
+   "pos": [
+    5,
+    0,
+    13
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "set",
+   "pos": [
+    5,
+    0,
+    16
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "set",
+   "pos": [
+    6,
+    0,
+    0
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "set",
+   "pos": [
+    6,
+    0,
+    2
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    6,
+    0,
+    8,
+    6,
+    1,
+    10
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "set",
+   "pos": [
+    6,
+    0,
+    11
+   ],
+   "block": "cracked_deepslate_tiles"
+  },
+  {
+   "op": "set",
+   "pos": [
+    6,
+    0,
+    13
+   ],
+   "block": "cracked_deepslate_tiles"
+  },
+  {
+   "op": "set",
+   "pos": [
+    6,
+    0,
+    14
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    6,
+    0,
+    15,
+    7,
+    0,
+    15
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "set",
+   "pos": [
+    6,
+    0,
+    16
+   ],
+   "block": "cracked_deepslate_tiles"
+  },
+  {
+   "op": "fill",
+   "box": [
+    7,
+    0,
+    0,
+    7,
+    0,
+    2
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "fill",
+   "box": [
+    7,
+    0,
+    5,
+    9,
+    0,
+    5
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    7,
+    0,
+    6,
+    10,
+    1,
+    6
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "set",
+   "pos": [
+    7,
+    0,
+    7
+   ],
+   "block": "cracked_deepslate_tiles"
+  },
+  {
+   "op": "fill",
+   "box": [
+    7,
+    0,
+    8,
+    9,
+    1,
+    8
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "set",
+   "pos": [
+    7,
+    0,
+    9
+   ],
+   "block": "cracked_deepslate_tiles"
+  },
+  {
+   "op": "fill",
+   "box": [
+    7,
+    0,
+    10,
+    7,
+    1,
+    10
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "fill",
+   "box": [
+    7,
+    0,
+    11,
+    7,
+    1,
+    11
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "set",
+   "pos": [
+    7,
+    0,
+    12
+   ],
+   "block": "cracked_deepslate_tiles"
+  },
+  {
+   "op": "set",
+   "pos": [
+    7,
+    0,
+    13
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "set",
+   "pos": [
+    7,
+    0,
+    14
+   ],
+   "block": "cracked_deepslate_tiles"
+  },
+  {
+   "op": "set",
+   "pos": [
+    7,
+    0,
+    16
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "set",
+   "pos": [
+    8,
+    0,
+    0
+   ],
+   "block": "cracked_deepslate_tiles"
+  },
+  {
+   "op": "fill",
+   "box": [
+    8,
+    0,
+    1,
+    8,
+    0,
+    2
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    8,
+    0,
+    7,
+    9,
+    1,
+    7
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "fill",
+   "box": [
+    8,
+    0,
+    9,
+    10,
+    1,
+    9
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "set",
+   "pos": [
+    8,
+    0,
+    10
+   ],
+   "block": "cracked_deepslate_tiles"
+  },
+  {
+   "op": "set",
+   "pos": [
+    8,
+    0,
+    11
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "set",
+   "pos": [
+    8,
+    0,
+    12
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "set",
+   "pos": [
+    8,
+    0,
+    13
+   ],
+   "block": "cracked_deepslate_tiles"
+  },
+  {
+   "op": "fill",
+   "box": [
+    8,
+    0,
+    14,
+    11,
+    0,
+    14
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "set",
+   "pos": [
+    8,
+    0,
+    15
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "set",
+   "pos": [
+    8,
+    0,
+    16
+   ],
+   "block": "cracked_deepslate_tiles"
+  },
+  {
+   "op": "set",
+   "pos": [
+    9,
+    0,
+    0
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "set",
+   "pos": [
+    9,
+    0,
+    1
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    9,
+    0,
+    2,
+    11,
+    0,
+    2
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "fill",
+   "box": [
+    9,
+    0,
+    10,
+    9,
+    1,
+    10
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "fill",
+   "box": [
+    9,
+    0,
+    11,
+    10,
+    0,
+    11
+   ],
+   "block": "waxed_copper_grate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    9,
+    0,
+    12,
+    9,
+    0,
+    13
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "fill",
+   "box": [
+    9,
+    0,
+    15,
+    11,
+    0,
+    15
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "set",
+   "pos": [
+    9,
+    0,
+    16
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "set",
+   "pos": [
+    10,
+    0,
+    0
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "set",
+   "pos": [
+    10,
+    0,
+    1
+   ],
+   "block": "cracked_deepslate_tiles"
+  },
+  {
+   "op": "set",
+   "pos": [
+    10,
+    0,
+    3
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "fill",
+   "box": [
+    10,
+    0,
+    5,
+    11,
+    0,
+    5
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "set",
+   "pos": [
+    10,
+    0,
+    7
+   ],
+   "block": "cracked_deepslate_tiles"
+  },
+  {
+   "op": "set",
+   "pos": [
+    10,
+    0,
+    8
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "set",
+   "pos": [
+    10,
+    0,
+    10
+   ],
+   "block": "waxed_copper_grate"
+  },
+  {
+   "op": "set",
+   "pos": [
+    10,
+    0,
+    12
+   ],
+   "block": "cracked_deepslate_tiles"
+  },
+  {
+   "op": "set",
+   "pos": [
+    10,
+    0,
+    13
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "fill",
+   "box": [
+    10,
+    0,
+    16,
+    11,
+    0,
+    16
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "set",
+   "pos": [
+    11,
+    0,
+    0
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "fill",
+   "box": [
+    11,
+    0,
+    1,
+    12,
+    0,
+    1
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "set",
+   "pos": [
+    11,
+    0,
+    3
+   ],
+   "block": "cracked_deepslate_tiles"
+  },
+  {
+   "op": "set",
+   "pos": [
+    11,
+    0,
+    6
+   ],
+   "block": "yellow_concrete"
+  },
+  {
+   "op": "set",
+   "pos": [
+    11,
+    0,
+    7
+   ],
+   "block": "black_concrete"
+  },
+  {
+   "op": "fill",
+   "box": [
+    11,
+    0,
+    8,
+    17,
+    0,
+    8
+   ],
+   "block": "crying_obsidian"
+  },
+  {
+   "op": "set",
+   "pos": [
+    11,
+    0,
+    9
+   ],
+   "block": "black_concrete"
+  },
+  {
+   "op": "set",
+   "pos": [
+    11,
+    0,
+    10
+   ],
+   "block": "yellow_concrete"
+  },
+  {
+   "op": "fill",
+   "box": [
+    11,
+    0,
+    11,
+    11,
+    0,
+    12
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "fill",
+   "box": [
+    11,
+    0,
+    13,
+    12,
+    0,
+    13
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    12,
+    0,
+    2,
+    12,
+    0,
+    5
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "set",
+   "pos": [
+    12,
+    0,
+    6
+   ],
+   "block": "black_concrete"
+  },
+  {
+   "op": "set",
+   "pos": [
+    12,
+    0,
+    7
+   ],
+   "block": "yellow_concrete"
+  },
+  {
+   "op": "set",
+   "pos": [
+    12,
+    0,
+    9
+   ],
+   "block": "yellow_concrete"
+  },
+  {
+   "op": "set",
+   "pos": [
+    12,
+    0,
+    10
+   ],
+   "block": "black_concrete"
+  },
+  {
+   "op": "fill",
+   "box": [
+    12,
+    0,
+    11,
+    12,
+    0,
+    12
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    12,
+    0,
+    14,
+    12,
+    0,
+    15
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    13,
+    0,
+    0,
+    15,
+    0,
+    5
+   ],
+   "block": "waxed_copper_grate"
+  },
+  {
+   "op": "set",
+   "pos": [
+    13,
+    0,
+    6
+   ],
+   "block": "yellow_concrete"
+  },
+  {
+   "op": "set",
+   "pos": [
+    13,
+    0,
+    7
+   ],
+   "block": "black_concrete"
+  },
+  {
+   "op": "set",
+   "pos": [
+    13,
+    0,
+    9
+   ],
+   "block": "black_concrete"
+  },
+  {
+   "op": "set",
+   "pos": [
+    13,
+    0,
+    10
+   ],
+   "block": "yellow_concrete"
+  },
+  {
+   "op": "fill",
+   "box": [
+    13,
+    0,
+    11,
+    15,
+    0,
+    16
+   ],
+   "block": "waxed_copper_grate"
+  },
+  {
+   "op": "set",
+   "pos": [
+    14,
+    0,
+    6
+   ],
+   "block": "black_concrete"
+  },
+  {
+   "op": "set",
+   "pos": [
+    14,
+    0,
+    7
+   ],
+   "block": "yellow_concrete"
+  },
+  {
+   "op": "set",
+   "pos": [
+    14,
+    0,
+    9
+   ],
+   "block": "yellow_concrete"
+  },
+  {
+   "op": "set",
+   "pos": [
+    14,
+    0,
+    10
+   ],
+   "block": "black_concrete"
+  },
+  {
+   "op": "set",
+   "pos": [
+    15,
+    0,
+    6
+   ],
+   "block": "yellow_concrete"
+  },
+  {
+   "op": "set",
+   "pos": [
+    15,
+    0,
+    7
+   ],
+   "block": "black_concrete"
+  },
+  {
+   "op": "set",
+   "pos": [
+    15,
+    0,
+    9
+   ],
+   "block": "black_concrete"
+  },
+  {
+   "op": "set",
+   "pos": [
+    15,
+    0,
+    10
+   ],
+   "block": "yellow_concrete"
+  },
+  {
+   "op": "fill",
+   "box": [
+    16,
+    0,
+    1,
+    16,
+    0,
+    5
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "set",
+   "pos": [
+    16,
+    0,
+    6
+   ],
+   "block": "black_concrete"
+  },
+  {
+   "op": "set",
+   "pos": [
+    16,
+    0,
+    7
+   ],
+   "block": "yellow_concrete"
+  },
+  {
+   "op": "set",
+   "pos": [
+    16,
+    0,
+    9
+   ],
+   "block": "yellow_concrete"
+  },
+  {
+   "op": "set",
+   "pos": [
+    16,
+    0,
+    10
+   ],
+   "block": "black_concrete"
+  },
+  {
+   "op": "fill",
+   "box": [
+    16,
+    0,
+    11,
+    16,
+    0,
+    15
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    17,
+    0,
+    0,
+    18,
+    0,
+    0
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "fill",
+   "box": [
+    17,
+    0,
+    1,
+    17,
+    0,
+    2
+   ],
+   "block": "cracked_deepslate_tiles"
+  },
+  {
+   "op": "fill",
+   "box": [
+    17,
+    0,
+    3,
+    18,
+    0,
+    4
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "set",
+   "pos": [
+    17,
+    0,
+    5
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "set",
+   "pos": [
+    17,
+    0,
+    6
+   ],
+   "block": "yellow_concrete"
+  },
+  {
+   "op": "set",
+   "pos": [
+    17,
+    0,
+    7
+   ],
+   "block": "black_concrete"
+  },
+  {
+   "op": "set",
+   "pos": [
+    17,
+    0,
+    9
+   ],
+   "block": "black_concrete"
+  },
+  {
+   "op": "set",
+   "pos": [
+    17,
+    0,
+    10
+   ],
+   "block": "yellow_concrete"
+  },
+  {
+   "op": "fill",
+   "box": [
+    17,
+    0,
+    11,
+    17,
+    0,
+    15
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "set",
+   "pos": [
+    17,
+    0,
+    16
+   ],
+   "block": "cracked_deepslate_tiles"
+  },
+  {
+   "op": "fill",
+   "box": [
+    18,
+    0,
+    1,
+    18,
+    0,
+    2
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "fill",
+   "box": [
+    18,
+    0,
+    5,
+    18,
+    0,
+    6
+   ],
+   "block": "waxed_copper_grate"
+  },
+  {
+   "op": "set",
+   "pos": [
+    18,
+    0,
+    7
+   ],
+   "block": "cracked_deepslate_tiles"
+  },
+  {
+   "op": "fill",
+   "box": [
+    18,
+    0,
+    8,
+    18,
+    0,
+    11
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "set",
+   "pos": [
+    18,
+    0,
+    12
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "set",
+   "pos": [
+    18,
+    0,
+    13
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "set",
+   "pos": [
+    18,
+    0,
+    14
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    18,
+    0,
+    15,
+    18,
+    0,
+    16
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "fill",
+   "box": [
+    19,
+    0,
+    0,
+    20,
+    0,
+    0
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "set",
+   "pos": [
+    19,
+    0,
+    1
+   ],
+   "block": "cracked_deepslate_tiles"
+  },
+  {
+   "op": "fill",
+   "box": [
+    19,
+    0,
+    2,
+    20,
+    0,
+    2
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "set",
+   "pos": [
+    19,
+    0,
+    3
+   ],
+   "block": "cracked_deepslate_tiles"
+  },
+  {
+   "op": "set",
+   "pos": [
+    19,
+    0,
+    4
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "set",
+   "pos": [
+    19,
+    0,
+    5
+   ],
+   "block": "waxed_copper_grate"
+  },
+  {
+   "op": "set",
+   "pos": [
+    19,
+    0,
+    6
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    19,
+    0,
+    7,
+    28,
+    0,
+    7
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "set",
+   "pos": [
+    19,
+    0,
+    8
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    19,
+    0,
+    9,
+    19,
+    0,
+    12
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "set",
+   "pos": [
+    19,
+    0,
+    13
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    19,
+    0,
+    14,
+    21,
+    0,
+    14
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "set",
+   "pos": [
+    19,
+    0,
+    15
+   ],
+   "block": "cracked_deepslate_tiles"
+  },
+  {
+   "op": "fill",
+   "box": [
+    19,
+    0,
+    16,
+    20,
+    0,
+    16
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "fill",
+   "box": [
+    20,
+    0,
+    1,
+    21,
+    0,
+    1
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    20,
+    0,
+    3,
+    20,
+    0,
+    4
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    20,
+    0,
+    5,
+    20,
+    0,
+    6
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "fill",
+   "box": [
+    20,
+    0,
+    8,
+    20,
+    0,
+    11
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "set",
+   "pos": [
+    20,
+    0,
+    12
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    20,
+    0,
+    13,
+    23,
+    0,
+    13
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "fill",
+   "box": [
+    20,
+    0,
+    15,
+    24,
+    0,
+    15
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "set",
+   "pos": [
+    21,
+    0,
+    0
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "fill",
+   "box": [
+    21,
+    0,
+    2,
+    21,
+    0,
+    3
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "fill",
+   "box": [
+    21,
+    0,
+    4,
+    21,
+    0,
+    6
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "set",
+   "pos": [
+    21,
+    0,
+    8
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    21,
+    0,
+    9,
+    22,
+    1,
+    9
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "set",
+   "pos": [
+    21,
+    0,
+    10
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    21,
+    0,
+    11,
+    21,
+    0,
+    12
+   ],
+   "block": "cracked_deepslate_tiles"
+  },
+  {
+   "op": "set",
+   "pos": [
+    21,
+    0,
+    16
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    22,
+    0,
+    0,
+    22,
+    0,
+    1
+   ],
+   "block": "cracked_deepslate_tiles"
+  },
+  {
+   "op": "fill",
+   "box": [
+    22,
+    0,
+    2,
+    22,
+    0,
+    3
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "set",
+   "pos": [
+    22,
+    0,
+    4
+   ],
+   "block": "cracked_deepslate_tiles"
+  },
+  {
+   "op": "fill",
+   "box": [
+    22,
+    0,
+    5,
+    28,
+    0,
+    5
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "set",
+   "pos": [
+    22,
+    0,
+    6
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    22,
+    0,
+    8,
+    22,
+    1,
+    8
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "fill",
+   "box": [
+    22,
+    0,
+    10,
+    23,
+    0,
+    12
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "set",
+   "pos": [
+    22,
+    0,
+    14
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    22,
+    0,
+    16,
+    23,
+    0,
+    16
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "fill",
+   "box": [
+    23,
+    0,
+    0,
+    23,
+    0,
+    4
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "fill",
+   "box": [
+    23,
+    0,
+    6,
+    23,
+    1,
+    6
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "fill",
+   "box": [
+    23,
+    0,
+    8,
+    23,
+    0,
+    9
+   ],
+   "block": "cracked_deepslate_tiles"
+  },
+  {
+   "op": "fill",
+   "box": [
+    23,
+    0,
+    14,
+    26,
+    0,
+    14
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "set",
+   "pos": [
+    24,
+    0,
+    0
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    24,
+    0,
+    1,
+    25,
+    0,
+    1
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "fill",
+   "box": [
+    24,
+    0,
+    2,
+    24,
+    0,
+    3
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    24,
+    0,
+    4,
+    26,
+    0,
+    4
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "set",
+   "pos": [
+    24,
+    0,
+    6
+   ],
+   "block": "cracked_deepslate_tiles"
+  },
+  {
+   "op": "fill",
+   "box": [
+    24,
+    0,
+    8,
+    25,
+    0,
+    11
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "set",
+   "pos": [
+    24,
+    0,
+    12
+   ],
+   "block": "cracked_deepslate_tiles"
+  },
+  {
+   "op": "set",
+   "pos": [
+    24,
+    0,
+    13
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "set",
+   "pos": [
+    24,
+    0,
+    16
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "set",
+   "pos": [
+    25,
+    0,
+    2
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    25,
+    0,
+    3,
+    26,
+    0,
+    3
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "fill",
+   "box": [
+    25,
+    0,
+    6,
+    27,
+    0,
+    6
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "fill",
+   "box": [
+    25,
+    0,
+    12,
+    28,
+    0,
+    13
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "set",
+   "pos": [
+    25,
+    0,
+    15
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    26,
+    0,
+    2,
+    27,
+    0,
+    2
+   ],
+   "block": "cracked_deepslate_tiles"
+  },
+  {
+   "op": "fill",
+   "box": [
+    26,
+    0,
+    8,
+    28,
+    0,
+    10
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "set",
+   "pos": [
+    26,
+    0,
+    11
+   ],
+   "block": "cracked_deepslate_tiles"
+  },
+  {
+   "op": "fill",
+   "box": [
+    27,
+    0,
+    3,
+    28,
+    0,
+    3
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "set",
+   "pos": [
+    27,
+    0,
+    4
+   ],
+   "block": "cracked_deepslate_tiles"
+  },
+  {
+   "op": "fill",
+   "box": [
+    27,
+    0,
+    11,
+    28,
+    0,
+    11
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "set",
+   "pos": [
+    28,
+    0,
+    2
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "set",
+   "pos": [
+    28,
+    0,
+    4
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "set",
+   "pos": [
+    28,
+    0,
+    6
+   ],
+   "block": "cracked_deepslate_tiles"
+  },
+  {
+   "op": "set",
+   "pos": [
+    28,
+    0,
+    14
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "fill",
+   "box": [
+    0,
+    1,
+    7,
+    0,
+    1,
+    9
+   ],
+   "block": "waxed_exposed_cut_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    1,
+    1,
+    6,
+    1,
+    1,
+    7
+   ],
+   "block": "waxed_exposed_cut_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    1,
+    1,
+    8,
+    3,
+    7,
+    8
+   ],
+   "block": "blue_ice"
+  },
+  {
+   "op": "fill",
+   "box": [
+    1,
+    1,
+    9,
+    1,
+    1,
+    10
+   ],
+   "block": "waxed_exposed_cut_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    2,
+    1,
+    6,
+    3,
+    1,
+    6
+   ],
+   "block": "waxed_exposed_cut_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    2,
+    1,
+    7,
+    2,
+    7,
+    7
+   ],
+   "block": "blue_ice"
+  },
+  {
+   "op": "fill",
+   "box": [
+    2,
+    1,
+    9,
+    2,
+    7,
+    9
+   ],
+   "block": "blue_ice"
+  },
+  {
+   "op": "fill",
+   "box": [
+    2,
+    1,
+    10,
+    3,
+    1,
+    10
+   ],
+   "block": "waxed_exposed_cut_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    3,
+    1,
+    7,
+    4,
+    1,
+    7
+   ],
+   "block": "waxed_exposed_cut_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    3,
+    1,
+    9,
+    4,
+    1,
+    9
+   ],
+   "block": "waxed_exposed_cut_copper"
+  },
+  {
+   "op": "set",
+   "pos": [
+    4,
+    1,
+    8
+   ],
+   "block": "waxed_exposed_cut_copper"
+  },
+  {
+   "op": "set",
+   "pos": [
+    4,
+    1,
+    12
+   ],
+   "block": "barrel_facing_east"
+  },
+  {
+   "op": "fill",
+   "box": [
+    5,
+    1,
+    8,
+    5,
+    1,
+    10
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "set",
+   "pos": [
+    5,
+    1,
+    13
+   ],
+   "block": "crafting_table"
+  },
+  {
+   "op": "set",
+   "pos": [
+    6,
+    1,
+    2
+   ],
+   "block": "polished_deepslate_wall"
+  },
+  {
+   "op": "set",
+   "pos": [
+    6,
+    1,
+    14
+   ],
+   "block": "polished_deepslate_wall"
+  },
+  {
+   "op": "set",
+   "pos": [
+    7,
+    1,
+    7
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "set",
+   "pos": [
+    7,
+    1,
+    9
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "fill",
+   "box": [
+    7,
+    1,
+    12,
+    10,
+    1,
+    12
+   ],
+   "block": "polished_deepslate_stairs_facing_north_half_top"
+  },
+  {
+   "op": "set",
+   "pos": [
+    8,
+    1,
+    10
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "fill",
+   "box": [
+    8,
+    1,
+    11,
+    10,
+    1,
+    11
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    10,
+    1,
+    7,
+    10,
+    1,
+    8
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "set",
+   "pos": [
+    10,
+    1,
+    10
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "set",
+   "pos": [
+    11,
+    1,
+    7
+   ],
+   "block": "waxed_exposed_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    11,
+    1,
+    8,
+    11,
+    7,
+    8
+   ],
+   "block": "crying_obsidian"
+  },
+  {
+   "op": "set",
+   "pos": [
+    11,
+    1,
+    9
+   ],
+   "block": "waxed_exposed_copper"
+  },
+  {
+   "op": "set",
+   "pos": [
+    17,
+    1,
+    7
+   ],
+   "block": "waxed_exposed_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    17,
+    1,
+    8,
+    17,
+    7,
+    8
+   ],
+   "block": "crying_obsidian"
+  },
+  {
+   "op": "set",
+   "pos": [
+    17,
+    1,
+    9
+   ],
+   "block": "waxed_exposed_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    18,
+    1,
+    4,
+    21,
+    1,
+    4
+   ],
+   "block": "polished_deepslate_stairs_facing_south_half_top"
+  },
+  {
+   "op": "fill",
+   "box": [
+    18,
+    1,
+    5,
+    21,
+    1,
+    5
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    18,
+    1,
+    6,
+    20,
+    1,
+    10
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "fill",
+   "box": [
+    21,
+    1,
+    6,
+    21,
+    1,
+    8
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "fill",
+   "box": [
+    21,
+    1,
+    10,
+    23,
+    1,
+    10
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "set",
+   "pos": [
+    22,
+    1,
+    2
+   ],
+   "block": "polished_deepslate_wall"
+  },
+  {
+   "op": "fill",
+   "box": [
+    22,
+    1,
+    6,
+    22,
+    1,
+    7
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "set",
+   "pos": [
+    22,
+    1,
+    14
+   ],
+   "block": "polished_deepslate_wall"
+  },
+  {
+   "op": "fill",
+   "box": [
+    23,
+    1,
+    7,
+    23,
+    1,
+    9
+   ],
+   "block": "deepslate_tiles"
+  },
+  {
+   "op": "set",
+   "pos": [
+    24,
+    1,
+    4
+   ],
+   "block": "barrel_facing_up"
+  },
+  {
+   "op": "fill",
+   "box": [
+    24,
+    1,
+    7,
+    24,
+    1,
+    9
+   ],
+   "block": "waxed_exposed_cut_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    25,
+    1,
+    6,
+    25,
+    1,
+    7
+   ],
+   "block": "waxed_exposed_cut_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    25,
+    1,
+    8,
+    27,
+    7,
+    8
+   ],
+   "block": "blue_ice"
+  },
+  {
+   "op": "fill",
+   "box": [
+    25,
+    1,
+    9,
+    25,
+    1,
+    10
+   ],
+   "block": "waxed_exposed_cut_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    26,
+    1,
+    6,
+    27,
+    1,
+    6
+   ],
+   "block": "waxed_exposed_cut_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    26,
+    1,
+    7,
+    26,
+    7,
+    7
+   ],
+   "block": "blue_ice"
+  },
+  {
+   "op": "fill",
+   "box": [
+    26,
+    1,
+    9,
+    26,
+    7,
+    9
+   ],
+   "block": "blue_ice"
+  },
+  {
+   "op": "fill",
+   "box": [
+    26,
+    1,
+    10,
+    27,
+    1,
+    10
+   ],
+   "block": "waxed_exposed_cut_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    27,
+    1,
+    7,
+    28,
+    1,
+    7
+   ],
+   "block": "waxed_exposed_cut_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    27,
+    1,
+    9,
+    28,
+    1,
+    9
+   ],
+   "block": "waxed_exposed_cut_copper"
+  },
+  {
+   "op": "set",
+   "pos": [
+    28,
+    1,
+    8
+   ],
+   "block": "waxed_exposed_cut_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    0,
+    2,
+    7,
+    0,
+    3,
+    9
+   ],
+   "block": "light_blue_stained_glass"
+  },
+  {
+   "op": "fill",
+   "box": [
+    1,
+    2,
+    6,
+    1,
+    3,
+    7
+   ],
+   "block": "light_blue_stained_glass"
+  },
+  {
+   "op": "fill",
+   "box": [
+    1,
+    2,
+    9,
+    1,
+    3,
+    10
+   ],
+   "block": "light_blue_stained_glass"
+  },
+  {
+   "op": "fill",
+   "box": [
+    2,
+    2,
+    6,
+    3,
+    3,
+    6
+   ],
+   "block": "light_blue_stained_glass"
+  },
+  {
+   "op": "fill",
+   "box": [
+    2,
+    2,
+    10,
+    3,
+    3,
+    10
+   ],
+   "block": "light_blue_stained_glass"
+  },
+  {
+   "op": "fill",
+   "box": [
+    3,
+    2,
+    7,
+    4,
+    3,
+    7
+   ],
+   "block": "light_blue_stained_glass"
+  },
+  {
+   "op": "fill",
+   "box": [
+    3,
+    2,
+    9,
+    4,
+    3,
+    9
+   ],
+   "block": "light_blue_stained_glass"
+  },
+  {
+   "op": "set",
+   "pos": [
+    4,
+    2,
+    8
+   ],
+   "block": "waxed_exposed_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    5,
+    2,
+    6,
+    5,
+    7,
+    6
+   ],
+   "block": "waxed_exposed_cut_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    5,
+    2,
+    7,
+    8,
+    2,
+    9
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    5,
+    2,
+    10,
+    5,
+    7,
+    10
+   ],
+   "block": "waxed_exposed_cut_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    6,
+    2,
+    2,
+    6,
+    7,
+    2
+   ],
+   "block": "iron_bars"
+  },
+  {
+   "op": "set",
+   "pos": [
+    6,
+    2,
+    6
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "set",
+   "pos": [
+    6,
+    2,
+    10
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    6,
+    2,
+    14,
+    6,
+    7,
+    14
+   ],
+   "block": "iron_bars"
+  },
+  {
+   "op": "fill",
+   "box": [
+    7,
+    2,
+    6,
+    7,
+    7,
+    6
+   ],
+   "block": "waxed_exposed_cut_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    7,
+    2,
+    10,
+    7,
+    7,
+    10
+   ],
+   "block": "waxed_exposed_cut_copper"
+  },
+  {
+   "op": "set",
+   "pos": [
+    7,
+    2,
+    11
+   ],
+   "block": "redstone_lamp_lit_true"
+  },
+  {
+   "op": "set",
+   "pos": [
+    7,
+    2,
+    12
+   ],
+   "block": "stone_button_face_floor_facing_south"
+  },
+  {
+   "op": "set",
+   "pos": [
+    8,
+    2,
+    6
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "set",
+   "pos": [
+    8,
+    2,
+    10
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "set",
+   "pos": [
+    8,
+    2,
+    11
+   ],
+   "block": "black_stained_glass"
+  },
+  {
+   "op": "set",
+   "pos": [
+    8,
+    2,
+    12
+   ],
+   "block": "lever_face_floor_facing_south_powered_true"
+  },
+  {
+   "op": "fill",
+   "box": [
+    9,
+    2,
+    6,
+    9,
+    7,
+    6
+   ],
+   "block": "waxed_exposed_cut_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    9,
+    2,
+    7,
+    9,
+    2,
+    9
+   ],
+   "block": "waxed_exposed_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    9,
+    2,
+    10,
+    9,
+    7,
+    10
+   ],
+   "block": "waxed_exposed_cut_copper"
+  },
+  {
+   "op": "set",
+   "pos": [
+    9,
+    2,
+    11
+   ],
+   "block": "sea_lantern"
+  },
+  {
+   "op": "set",
+   "pos": [
+    9,
+    2,
+    12
+   ],
+   "block": "heavy_weighted_pressure_plate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    10,
+    2,
+    7,
+    10,
+    2,
+    9
+   ],
+   "block": "piston_facing_east_extended_false"
+  },
+  {
+   "op": "set",
+   "pos": [
+    10,
+    2,
+    11
+   ],
+   "block": "black_stained_glass"
+  },
+  {
+   "op": "set",
+   "pos": [
+    10,
+    2,
+    12
+   ],
+   "block": "lever_face_floor_facing_south_powered_false"
+  },
+  {
+   "op": "fill",
+   "box": [
+    11,
+    2,
+    7,
+    11,
+    3,
+    7
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    11,
+    2,
+    9,
+    11,
+    3,
+    9
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    17,
+    2,
+    7,
+    17,
+    3,
+    7
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    17,
+    2,
+    9,
+    17,
+    3,
+    9
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "set",
+   "pos": [
+    18,
+    2,
+    4
+   ],
+   "block": "lever_face_floor_facing_north_powered_false"
+  },
+  {
+   "op": "set",
+   "pos": [
+    18,
+    2,
+    5
+   ],
+   "block": "black_stained_glass"
+  },
+  {
+   "op": "fill",
+   "box": [
+    18,
+    2,
+    7,
+    18,
+    2,
+    9
+   ],
+   "block": "piston_facing_west_extended_false"
+  },
+  {
+   "op": "set",
+   "pos": [
+    19,
+    2,
+    4
+   ],
+   "block": "heavy_weighted_pressure_plate"
+  },
+  {
+   "op": "set",
+   "pos": [
+    19,
+    2,
+    5
+   ],
+   "block": "sea_lantern"
+  },
+  {
+   "op": "fill",
+   "box": [
+    19,
+    2,
+    6,
+    19,
+    7,
+    6
+   ],
+   "block": "waxed_exposed_cut_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    19,
+    2,
+    7,
+    19,
+    2,
+    9
+   ],
+   "block": "waxed_exposed_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    19,
+    2,
+    10,
+    19,
+    7,
+    10
+   ],
+   "block": "waxed_exposed_cut_copper"
+  },
+  {
+   "op": "set",
+   "pos": [
+    20,
+    2,
+    4
+   ],
+   "block": "lever_face_floor_facing_north_powered_true"
+  },
+  {
+   "op": "set",
+   "pos": [
+    20,
+    2,
+    5
+   ],
+   "block": "black_stained_glass"
+  },
+  {
+   "op": "fill",
+   "box": [
+    20,
+    2,
+    6,
+    20,
+    2,
+    10
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "set",
+   "pos": [
+    21,
+    2,
+    4
+   ],
+   "block": "stone_button_face_floor_facing_north"
+  },
+  {
+   "op": "set",
+   "pos": [
+    21,
+    2,
+    5
+   ],
+   "block": "redstone_lamp_lit_true"
+  },
+  {
+   "op": "fill",
+   "box": [
+    21,
+    2,
+    6,
+    21,
+    7,
+    6
+   ],
+   "block": "waxed_exposed_cut_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    21,
+    2,
+    7,
+    23,
+    2,
+    9
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    21,
+    2,
+    10,
+    21,
+    7,
+    10
+   ],
+   "block": "waxed_exposed_cut_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    22,
+    2,
+    2,
+    22,
+    7,
+    2
+   ],
+   "block": "iron_bars"
+  },
+  {
+   "op": "set",
+   "pos": [
+    22,
+    2,
+    6
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "set",
+   "pos": [
+    22,
+    2,
+    10
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    22,
+    2,
+    14,
+    22,
+    7,
+    14
+   ],
+   "block": "iron_bars"
+  },
+  {
+   "op": "fill",
+   "box": [
+    23,
+    2,
+    6,
+    23,
+    7,
+    6
+   ],
+   "block": "waxed_exposed_cut_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    23,
+    2,
+    10,
+    23,
+    7,
+    10
+   ],
+   "block": "waxed_exposed_cut_copper"
+  },
+  {
+   "op": "set",
+   "pos": [
+    24,
+    2,
+    4
+   ],
+   "block": "lantern"
+  },
+  {
+   "op": "fill",
+   "box": [
+    24,
+    2,
+    7,
+    25,
+    3,
+    7
+   ],
+   "block": "light_blue_stained_glass"
+  },
+  {
+   "op": "set",
+   "pos": [
+    24,
+    2,
+    8
+   ],
+   "block": "waxed_exposed_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    24,
+    2,
+    9,
+    25,
+    3,
+    9
+   ],
+   "block": "light_blue_stained_glass"
+  },
+  {
+   "op": "fill",
+   "box": [
+    25,
+    2,
+    6,
+    27,
+    3,
+    6
+   ],
+   "block": "light_blue_stained_glass"
+  },
+  {
+   "op": "fill",
+   "box": [
+    25,
+    2,
+    10,
+    27,
+    3,
+    10
+   ],
+   "block": "light_blue_stained_glass"
+  },
+  {
+   "op": "fill",
+   "box": [
+    27,
+    2,
+    7,
+    28,
+    3,
+    7
+   ],
+   "block": "light_blue_stained_glass"
+  },
+  {
+   "op": "fill",
+   "box": [
+    27,
+    2,
+    9,
+    28,
+    3,
+    9
+   ],
+   "block": "light_blue_stained_glass"
+  },
+  {
+   "op": "fill",
+   "box": [
+    28,
+    2,
+    8,
+    28,
+    3,
+    8
+   ],
+   "block": "light_blue_stained_glass"
+  },
+  {
+   "op": "set",
+   "pos": [
+    4,
+    3,
+    8
+   ],
+   "block": "light_blue_stained_glass"
+  },
+  {
+   "op": "fill",
+   "box": [
+    5,
+    3,
+    7,
+    5,
+    5,
+    9
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    6,
+    3,
+    6,
+    6,
+    6,
+    6
+   ],
+   "block": "iron_bars"
+  },
+  {
+   "op": "set",
+   "pos": [
+    6,
+    3,
+    7
+   ],
+   "block": "black_concrete"
+  },
+  {
+   "op": "fill",
+   "box": [
+    6,
+    3,
+    8,
+    9,
+    5,
+    8
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "set",
+   "pos": [
+    6,
+    3,
+    9
+   ],
+   "block": "black_concrete"
+  },
+  {
+   "op": "fill",
+   "box": [
+    6,
+    3,
+    10,
+    6,
+    6,
+    10
+   ],
+   "block": "iron_bars"
+  },
+  {
+   "op": "fill",
+   "box": [
+    7,
+    3,
+    7,
+    7,
+    9,
+    7
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    7,
+    3,
+    9,
+    7,
+    9,
+    9
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    7,
+    3,
+    11,
+    10,
+    3,
+    11
+   ],
+   "block": "polished_deepslate_slab_type_bottom"
+  },
+  {
+   "op": "fill",
+   "box": [
+    8,
+    3,
+    6,
+    8,
+    6,
+    6
+   ],
+   "block": "iron_bars"
+  },
+  {
+   "op": "fill",
+   "box": [
+    8,
+    3,
+    7,
+    8,
+    4,
+    7
+   ],
+   "block": "black_concrete"
+  },
+  {
+   "op": "fill",
+   "box": [
+    8,
+    3,
+    9,
+    8,
+    4,
+    9
+   ],
+   "block": "black_concrete"
+  },
+  {
+   "op": "fill",
+   "box": [
+    8,
+    3,
+    10,
+    8,
+    6,
+    10
+   ],
+   "block": "iron_bars"
+  },
+  {
+   "op": "fill",
+   "box": [
+    9,
+    3,
+    7,
+    9,
+    5,
+    7
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    9,
+    3,
+    9,
+    9,
+    5,
+    9
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    10,
+    3,
+    7,
+    10,
+    5,
+    7
+   ],
+   "block": "iron_bars"
+  },
+  {
+   "op": "set",
+   "pos": [
+    10,
+    3,
+    8
+   ],
+   "block": "waxed_exposed_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    10,
+    3,
+    9,
+    10,
+    5,
+    9
+   ],
+   "block": "iron_bars"
+  },
+  {
+   "op": "fill",
+   "box": [
+    18,
+    3,
+    5,
+    21,
+    3,
+    5
+   ],
+   "block": "polished_deepslate_slab_type_bottom"
+  },
+  {
+   "op": "fill",
+   "box": [
+    18,
+    3,
+    7,
+    18,
+    5,
+    7
+   ],
+   "block": "iron_bars"
+  },
+  {
+   "op": "set",
+   "pos": [
+    18,
+    3,
+    8
+   ],
+   "block": "waxed_exposed_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    18,
+    3,
+    9,
+    18,
+    5,
+    9
+   ],
+   "block": "iron_bars"
+  },
+  {
+   "op": "fill",
+   "box": [
+    19,
+    3,
+    7,
+    19,
+    5,
+    9
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    20,
+    3,
+    6,
+    20,
+    6,
+    6
+   ],
+   "block": "iron_bars"
+  },
+  {
+   "op": "fill",
+   "box": [
+    20,
+    3,
+    7,
+    20,
+    4,
+    7
+   ],
+   "block": "black_concrete"
+  },
+  {
+   "op": "fill",
+   "box": [
+    20,
+    3,
+    8,
+    23,
+    5,
+    8
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    20,
+    3,
+    9,
+    20,
+    4,
+    9
+   ],
+   "block": "black_concrete"
+  },
+  {
+   "op": "fill",
+   "box": [
+    20,
+    3,
+    10,
+    20,
+    6,
+    10
+   ],
+   "block": "iron_bars"
+  },
+  {
+   "op": "fill",
+   "box": [
+    21,
+    3,
+    7,
+    21,
+    9,
+    7
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    21,
+    3,
+    9,
+    21,
+    9,
+    9
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    22,
+    3,
+    6,
+    22,
+    6,
+    6
+   ],
+   "block": "iron_bars"
+  },
+  {
+   "op": "set",
+   "pos": [
+    22,
+    3,
+    7
+   ],
+   "block": "black_concrete"
+  },
+  {
+   "op": "set",
+   "pos": [
+    22,
+    3,
+    9
+   ],
+   "block": "black_concrete"
+  },
+  {
+   "op": "fill",
+   "box": [
+    22,
+    3,
+    10,
+    22,
+    6,
+    10
+   ],
+   "block": "iron_bars"
+  },
+  {
+   "op": "fill",
+   "box": [
+    23,
+    3,
+    7,
+    23,
+    8,
+    7
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    23,
+    3,
+    9,
+    23,
+    8,
+    9
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "set",
+   "pos": [
+    24,
+    3,
+    8
+   ],
+   "block": "light_blue_stained_glass"
+  },
+  {
+   "op": "fill",
+   "box": [
+    0,
+    4,
+    7,
+    0,
+    4,
+    9
+   ],
+   "block": "waxed_exposed_cut_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    1,
+    4,
+    6,
+    1,
+    4,
+    7
+   ],
+   "block": "waxed_exposed_cut_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    1,
+    4,
+    9,
+    1,
+    4,
+    10
+   ],
+   "block": "waxed_exposed_cut_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    2,
+    4,
+    6,
+    3,
+    4,
+    6
+   ],
+   "block": "waxed_exposed_cut_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    2,
+    4,
+    10,
+    3,
+    4,
+    10
+   ],
+   "block": "waxed_exposed_cut_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    3,
+    4,
+    7,
+    4,
+    4,
+    7
+   ],
+   "block": "waxed_exposed_cut_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    3,
+    4,
+    9,
+    4,
+    4,
+    9
+   ],
+   "block": "waxed_exposed_cut_copper"
+  },
+  {
+   "op": "set",
+   "pos": [
+    4,
+    4,
+    8
+   ],
+   "block": "waxed_exposed_cut_copper"
+  },
+  {
+   "op": "set",
+   "pos": [
+    6,
+    4,
+    7
+   ],
+   "block": "sea_lantern"
+  },
+  {
+   "op": "set",
+   "pos": [
+    6,
+    4,
+    9
+   ],
+   "block": "sea_lantern"
+  },
+  {
+   "op": "set",
+   "pos": [
+    10,
+    4,
+    8
+   ],
+   "block": "heavy_core"
+  },
+  {
+   "op": "set",
+   "pos": [
+    11,
+    4,
+    7
+   ],
+   "block": "waxed_copper_bulb_lit_true"
+  },
+  {
+   "op": "set",
+   "pos": [
+    11,
+    4,
+    9
+   ],
+   "block": "waxed_copper_bulb_lit_true"
+  },
+  {
+   "op": "set",
+   "pos": [
+    17,
+    4,
+    7
+   ],
+   "block": "waxed_copper_bulb_lit_true"
+  },
+  {
+   "op": "set",
+   "pos": [
+    17,
+    4,
+    9
+   ],
+   "block": "waxed_copper_bulb_lit_true"
+  },
+  {
+   "op": "set",
+   "pos": [
+    18,
+    4,
+    8
+   ],
+   "block": "heavy_core"
+  },
+  {
+   "op": "set",
+   "pos": [
+    22,
+    4,
+    7
+   ],
+   "block": "sea_lantern"
+  },
+  {
+   "op": "set",
+   "pos": [
+    22,
+    4,
+    9
+   ],
+   "block": "sea_lantern"
+  },
+  {
+   "op": "fill",
+   "box": [
+    24,
+    4,
+    7,
+    24,
+    4,
+    9
+   ],
+   "block": "waxed_exposed_cut_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    25,
+    4,
+    6,
+    25,
+    4,
+    7
+   ],
+   "block": "waxed_exposed_cut_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    25,
+    4,
+    9,
+    25,
+    4,
+    10
+   ],
+   "block": "waxed_exposed_cut_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    26,
+    4,
+    6,
+    27,
+    4,
+    6
+   ],
+   "block": "waxed_exposed_cut_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    26,
+    4,
+    10,
+    27,
+    4,
+    10
+   ],
+   "block": "waxed_exposed_cut_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    27,
+    4,
+    7,
+    28,
+    4,
+    7
+   ],
+   "block": "waxed_exposed_cut_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    27,
+    4,
+    9,
+    28,
+    4,
+    9
+   ],
+   "block": "waxed_exposed_cut_copper"
+  },
+  {
+   "op": "set",
+   "pos": [
+    28,
+    4,
+    8
+   ],
+   "block": "waxed_exposed_cut_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    0,
+    5,
+    7,
+    0,
+    7,
+    9
+   ],
+   "block": "light_blue_stained_glass"
+  },
+  {
+   "op": "fill",
+   "box": [
+    1,
+    5,
+    6,
+    1,
+    7,
+    7
+   ],
+   "block": "light_blue_stained_glass"
+  },
+  {
+   "op": "fill",
+   "box": [
+    1,
+    5,
+    9,
+    1,
+    7,
+    10
+   ],
+   "block": "light_blue_stained_glass"
+  },
+  {
+   "op": "fill",
+   "box": [
+    2,
+    5,
+    6,
+    3,
+    7,
+    6
+   ],
+   "block": "light_blue_stained_glass"
+  },
+  {
+   "op": "fill",
+   "box": [
+    2,
+    5,
+    10,
+    3,
+    7,
+    10
+   ],
+   "block": "light_blue_stained_glass"
+  },
+  {
+   "op": "fill",
+   "box": [
+    3,
+    5,
+    7,
+    4,
+    7,
+    7
+   ],
+   "block": "light_blue_stained_glass"
+  },
+  {
+   "op": "fill",
+   "box": [
+    3,
+    5,
+    9,
+    4,
+    7,
+    9
+   ],
+   "block": "light_blue_stained_glass"
+  },
+  {
+   "op": "set",
+   "pos": [
+    4,
+    5,
+    8
+   ],
+   "block": "light_blue_stained_glass"
+  },
+  {
+   "op": "fill",
+   "box": [
+    6,
+    5,
+    7,
+    6,
+    6,
+    7
+   ],
+   "block": "black_concrete"
+  },
+  {
+   "op": "fill",
+   "box": [
+    6,
+    5,
+    9,
+    6,
+    6,
+    9
+   ],
+   "block": "black_concrete"
+  },
+  {
+   "op": "set",
+   "pos": [
+    8,
+    5,
+    7
+   ],
+   "block": "redstone_lamp_lit_true"
+  },
+  {
+   "op": "set",
+   "pos": [
+    8,
+    5,
+    9
+   ],
+   "block": "redstone_lamp_lit_true"
+  },
+  {
+   "op": "set",
+   "pos": [
+    10,
+    5,
+    8
+   ],
+   "block": "waxed_exposed_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    11,
+    5,
+    7,
+    11,
+    6,
+    7
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    11,
+    5,
+    9,
+    11,
+    6,
+    9
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    17,
+    5,
+    7,
+    17,
+    6,
+    7
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    17,
+    5,
+    9,
+    17,
+    6,
+    9
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "set",
+   "pos": [
+    18,
+    5,
+    8
+   ],
+   "block": "waxed_exposed_copper"
+  },
+  {
+   "op": "set",
+   "pos": [
+    20,
+    5,
+    7
+   ],
+   "block": "redstone_lamp_lit_true"
+  },
+  {
+   "op": "set",
+   "pos": [
+    20,
+    5,
+    9
+   ],
+   "block": "redstone_lamp_lit_true"
+  },
+  {
+   "op": "fill",
+   "box": [
+    22,
+    5,
+    7,
+    22,
+    6,
+    7
+   ],
+   "block": "black_concrete"
+  },
+  {
+   "op": "fill",
+   "box": [
+    22,
+    5,
+    9,
+    22,
+    6,
+    9
+   ],
+   "block": "black_concrete"
+  },
+  {
+   "op": "fill",
+   "box": [
+    24,
+    5,
+    7,
+    24,
+    5,
+    9
+   ],
+   "block": "light_blue_stained_glass"
+  },
+  {
+   "op": "fill",
+   "box": [
+    25,
+    5,
+    6,
+    25,
+    7,
+    7
+   ],
+   "block": "light_blue_stained_glass"
+  },
+  {
+   "op": "fill",
+   "box": [
+    25,
+    5,
+    9,
+    25,
+    7,
+    10
+   ],
+   "block": "light_blue_stained_glass"
+  },
+  {
+   "op": "fill",
+   "box": [
+    26,
+    5,
+    6,
+    27,
+    7,
+    6
+   ],
+   "block": "light_blue_stained_glass"
+  },
+  {
+   "op": "fill",
+   "box": [
+    26,
+    5,
+    10,
+    27,
+    7,
+    10
+   ],
+   "block": "light_blue_stained_glass"
+  },
+  {
+   "op": "fill",
+   "box": [
+    27,
+    5,
+    7,
+    28,
+    7,
+    7
+   ],
+   "block": "light_blue_stained_glass"
+  },
+  {
+   "op": "fill",
+   "box": [
+    27,
+    5,
+    9,
+    28,
+    7,
+    9
+   ],
+   "block": "light_blue_stained_glass"
+  },
+  {
+   "op": "fill",
+   "box": [
+    28,
+    5,
+    8,
+    28,
+    7,
+    8
+   ],
+   "block": "light_blue_stained_glass"
+  },
+  {
+   "op": "set",
+   "pos": [
+    4,
+    6,
+    8
+   ],
+   "block": "waxed_exposed_cut_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    5,
+    6,
+    7,
+    5,
+    8,
+    7
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "set",
+   "pos": [
+    5,
+    6,
+    8
+   ],
+   "block": "waxed_exposed_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    5,
+    6,
+    9,
+    5,
+    8,
+    9
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    6,
+    6,
+    8,
+    8,
+    9,
+    8
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "set",
+   "pos": [
+    8,
+    6,
+    7
+   ],
+   "block": "black_concrete"
+  },
+  {
+   "op": "set",
+   "pos": [
+    8,
+    6,
+    9
+   ],
+   "block": "black_concrete"
+  },
+  {
+   "op": "fill",
+   "box": [
+    9,
+    6,
+    7,
+    9,
+    6,
+    9
+   ],
+   "block": "waxed_exposed_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    10,
+    6,
+    7,
+    10,
+    6,
+    9
+   ],
+   "block": "piston_facing_east_extended_false"
+  },
+  {
+   "op": "set",
+   "pos": [
+    12,
+    6,
+    7
+   ],
+   "block": "polished_deepslate_stairs_facing_west_half_top"
+  },
+  {
+   "op": "set",
+   "pos": [
+    12,
+    6,
+    9
+   ],
+   "block": "polished_deepslate_stairs_facing_west_half_top"
+  },
+  {
+   "op": "set",
+   "pos": [
+    16,
+    6,
+    7
+   ],
+   "block": "polished_deepslate_stairs_facing_east_half_top"
+  },
+  {
+   "op": "set",
+   "pos": [
+    16,
+    6,
+    9
+   ],
+   "block": "polished_deepslate_stairs_facing_east_half_top"
+  },
+  {
+   "op": "fill",
+   "box": [
+    18,
+    6,
+    7,
+    18,
+    6,
+    9
+   ],
+   "block": "piston_facing_west_extended_false"
+  },
+  {
+   "op": "fill",
+   "box": [
+    19,
+    6,
+    7,
+    19,
+    6,
+    9
+   ],
+   "block": "waxed_exposed_copper"
+  },
+  {
+   "op": "set",
+   "pos": [
+    20,
+    6,
+    7
+   ],
+   "block": "black_concrete"
+  },
+  {
+   "op": "fill",
+   "box": [
+    20,
+    6,
+    8,
+    22,
+    9,
+    8
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "set",
+   "pos": [
+    20,
+    6,
+    9
+   ],
+   "block": "black_concrete"
+  },
+  {
+   "op": "set",
+   "pos": [
+    23,
+    6,
+    8
+   ],
+   "block": "waxed_exposed_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    24,
+    6,
+    7,
+    24,
+    7,
+    7
+   ],
+   "block": "light_blue_stained_glass"
+  },
+  {
+   "op": "set",
+   "pos": [
+    24,
+    6,
+    8
+   ],
+   "block": "waxed_exposed_cut_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    24,
+    6,
+    9,
+    24,
+    7,
+    9
+   ],
+   "block": "light_blue_stained_glass"
+  },
+  {
+   "op": "set",
+   "pos": [
+    4,
+    7,
+    8
+   ],
+   "block": "light_blue_stained_glass"
+  },
+  {
+   "op": "fill",
+   "box": [
+    5,
+    7,
+    8,
+    5,
+    8,
+    8
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    6,
+    7,
+    6,
+    6,
+    7,
+    7
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    6,
+    7,
+    9,
+    6,
+    7,
+    10
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    8,
+    7,
+    6,
+    8,
+    7,
+    7
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    8,
+    7,
+    9,
+    8,
+    7,
+    10
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    9,
+    7,
+    7,
+    9,
+    8,
+    9
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "set",
+   "pos": [
+    11,
+    7,
+    7
+   ],
+   "block": "waxed_exposed_copper"
+  },
+  {
+   "op": "set",
+   "pos": [
+    11,
+    7,
+    9
+   ],
+   "block": "waxed_exposed_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    12,
+    7,
+    7,
+    13,
+    7,
+    7
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    12,
+    7,
+    8,
+    16,
+    7,
+    8
+   ],
+   "block": "crying_obsidian"
+  },
+  {
+   "op": "fill",
+   "box": [
+    12,
+    7,
+    9,
+    13,
+    7,
+    9
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "set",
+   "pos": [
+    14,
+    7,
+    7
+   ],
+   "block": "sea_lantern"
+  },
+  {
+   "op": "set",
+   "pos": [
+    14,
+    7,
+    9
+   ],
+   "block": "sea_lantern"
+  },
+  {
+   "op": "fill",
+   "box": [
+    15,
+    7,
+    7,
+    16,
+    7,
+    7
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    15,
+    7,
+    9,
+    16,
+    7,
+    9
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "set",
+   "pos": [
+    17,
+    7,
+    7
+   ],
+   "block": "waxed_exposed_copper"
+  },
+  {
+   "op": "set",
+   "pos": [
+    17,
+    7,
+    9
+   ],
+   "block": "waxed_exposed_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    19,
+    7,
+    7,
+    19,
+    8,
+    9
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    20,
+    7,
+    6,
+    20,
+    7,
+    7
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    20,
+    7,
+    9,
+    20,
+    7,
+    10
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    22,
+    7,
+    6,
+    22,
+    7,
+    7
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    22,
+    7,
+    9,
+    22,
+    7,
+    10
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    23,
+    7,
+    8,
+    23,
+    8,
+    8
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "set",
+   "pos": [
+    24,
+    7,
+    8
+   ],
+   "block": "light_blue_stained_glass"
+  },
+  {
+   "op": "fill",
+   "box": [
+    0,
+    8,
+    7,
+    0,
+    8,
+    9
+   ],
+   "block": "waxed_exposed_cut_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    1,
+    8,
+    6,
+    1,
+    8,
+    7
+   ],
+   "block": "waxed_exposed_cut_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    1,
+    8,
+    8,
+    3,
+    8,
+    8
+   ],
+   "block": "light_blue_stained_glass"
+  },
+  {
+   "op": "fill",
+   "box": [
+    1,
+    8,
+    9,
+    1,
+    8,
+    10
+   ],
+   "block": "waxed_exposed_cut_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    2,
+    8,
+    6,
+    3,
+    8,
+    6
+   ],
+   "block": "waxed_exposed_cut_copper"
+  },
+  {
+   "op": "set",
+   "pos": [
+    2,
+    8,
+    7
+   ],
+   "block": "light_blue_stained_glass"
+  },
+  {
+   "op": "set",
+   "pos": [
+    2,
+    8,
+    9
+   ],
+   "block": "light_blue_stained_glass"
+  },
+  {
+   "op": "fill",
+   "box": [
+    2,
+    8,
+    10,
+    3,
+    8,
+    10
+   ],
+   "block": "waxed_exposed_cut_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    3,
+    8,
+    7,
+    4,
+    8,
+    7
+   ],
+   "block": "waxed_exposed_cut_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    3,
+    8,
+    9,
+    4,
+    8,
+    9
+   ],
+   "block": "waxed_exposed_cut_copper"
+  },
+  {
+   "op": "set",
+   "pos": [
+    4,
+    8,
+    8
+   ],
+   "block": "waxed_exposed_cut_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    5,
+    8,
+    6,
+    9,
+    8,
+    6
+   ],
+   "block": "polished_deepslate_stairs_facing_south"
+  },
+  {
+   "op": "fill",
+   "box": [
+    5,
+    8,
+    10,
+    9,
+    8,
+    10
+   ],
+   "block": "polished_deepslate_stairs_facing_north"
+  },
+  {
+   "op": "set",
+   "pos": [
+    6,
+    8,
+    2
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "set",
+   "pos": [
+    6,
+    8,
+    3
+   ],
+   "block": "sea_lantern"
+  },
+  {
+   "op": "fill",
+   "box": [
+    6,
+    8,
+    7,
+    6,
+    9,
+    7
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    6,
+    8,
+    9,
+    6,
+    9,
+    9
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "set",
+   "pos": [
+    6,
+    8,
+    13
+   ],
+   "block": "sea_lantern"
+  },
+  {
+   "op": "set",
+   "pos": [
+    6,
+    8,
+    14
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    8,
+    8,
+    7,
+    8,
+    9,
+    7
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    8,
+    8,
+    9,
+    8,
+    9,
+    9
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    10,
+    8,
+    8,
+    10,
+    10,
+    8
+   ],
+   "block": "iron_chain_axis_y"
+  },
+  {
+   "op": "fill",
+   "box": [
+    12,
+    8,
+    7,
+    16,
+    8,
+    7
+   ],
+   "block": "polished_deepslate_slab_type_bottom"
+  },
+  {
+   "op": "fill",
+   "box": [
+    12,
+    8,
+    9,
+    16,
+    8,
+    9
+   ],
+   "block": "polished_deepslate_slab_type_bottom"
+  },
+  {
+   "op": "set",
+   "pos": [
+    14,
+    8,
+    8
+   ],
+   "block": "waxed_exposed_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    18,
+    8,
+    8,
+    18,
+    10,
+    8
+   ],
+   "block": "iron_chain_axis_y"
+  },
+  {
+   "op": "fill",
+   "box": [
+    19,
+    8,
+    6,
+    23,
+    8,
+    6
+   ],
+   "block": "polished_deepslate_stairs_facing_south"
+  },
+  {
+   "op": "fill",
+   "box": [
+    19,
+    8,
+    10,
+    23,
+    8,
+    10
+   ],
+   "block": "polished_deepslate_stairs_facing_north"
+  },
+  {
+   "op": "fill",
+   "box": [
+    20,
+    8,
+    7,
+    20,
+    9,
+    7
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    20,
+    8,
+    9,
+    20,
+    9,
+    9
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "set",
+   "pos": [
+    22,
+    8,
+    2
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "set",
+   "pos": [
+    22,
+    8,
+    3
+   ],
+   "block": "sea_lantern"
+  },
+  {
+   "op": "fill",
+   "box": [
+    22,
+    8,
+    7,
+    22,
+    9,
+    7
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    22,
+    8,
+    9,
+    22,
+    9,
+    9
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "set",
+   "pos": [
+    22,
+    8,
+    13
+   ],
+   "block": "sea_lantern"
+  },
+  {
+   "op": "set",
+   "pos": [
+    22,
+    8,
+    14
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    24,
+    8,
+    7,
+    24,
+    8,
+    9
+   ],
+   "block": "waxed_exposed_cut_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    25,
+    8,
+    6,
+    25,
+    8,
+    7
+   ],
+   "block": "waxed_exposed_cut_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    25,
+    8,
+    8,
+    27,
+    8,
+    8
+   ],
+   "block": "light_blue_stained_glass"
+  },
+  {
+   "op": "fill",
+   "box": [
+    25,
+    8,
+    9,
+    25,
+    8,
+    10
+   ],
+   "block": "waxed_exposed_cut_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    26,
+    8,
+    6,
+    27,
+    8,
+    6
+   ],
+   "block": "waxed_exposed_cut_copper"
+  },
+  {
+   "op": "set",
+   "pos": [
+    26,
+    8,
+    7
+   ],
+   "block": "light_blue_stained_glass"
+  },
+  {
+   "op": "set",
+   "pos": [
+    26,
+    8,
+    9
+   ],
+   "block": "light_blue_stained_glass"
+  },
+  {
+   "op": "fill",
+   "box": [
+    26,
+    8,
+    10,
+    27,
+    8,
+    10
+   ],
+   "block": "waxed_exposed_cut_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    27,
+    8,
+    7,
+    28,
+    8,
+    7
+   ],
+   "block": "waxed_exposed_cut_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    27,
+    8,
+    9,
+    28,
+    8,
+    9
+   ],
+   "block": "waxed_exposed_cut_copper"
+  },
+  {
+   "op": "set",
+   "pos": [
+    28,
+    8,
+    8
+   ],
+   "block": "waxed_exposed_cut_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    1,
+    9,
+    7,
+    3,
+    9,
+    9
+   ],
+   "block": "waxed_exposed_copper"
+  },
+  {
+   "op": "set",
+   "pos": [
+    5,
+    9,
+    7
+   ],
+   "block": "polished_deepslate_stairs_facing_east"
+  },
+  {
+   "op": "set",
+   "pos": [
+    5,
+    9,
+    9
+   ],
+   "block": "polished_deepslate_stairs_facing_east"
+  },
+  {
+   "op": "fill",
+   "box": [
+    6,
+    9,
+    2,
+    6,
+    9,
+    3
+   ],
+   "block": "polished_deepslate_slab_type_bottom"
+  },
+  {
+   "op": "fill",
+   "box": [
+    6,
+    9,
+    13,
+    6,
+    9,
+    14
+   ],
+   "block": "polished_deepslate_slab_type_bottom"
+  },
+  {
+   "op": "set",
+   "pos": [
+    9,
+    9,
+    7
+   ],
+   "block": "polished_deepslate_stairs_facing_west"
+  },
+  {
+   "op": "set",
+   "pos": [
+    9,
+    9,
+    9
+   ],
+   "block": "polished_deepslate_stairs_facing_west"
+  },
+  {
+   "op": "fill",
+   "box": [
+    13,
+    9,
+    7,
+    13,
+    10,
+    9
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "set",
+   "pos": [
+    14,
+    9,
+    7
+   ],
+   "block": "sea_lantern"
+  },
+  {
+   "op": "fill",
+   "box": [
+    14,
+    9,
+    8,
+    15,
+    10,
+    8
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "set",
+   "pos": [
+    14,
+    9,
+    9
+   ],
+   "block": "sea_lantern"
+  },
+  {
+   "op": "fill",
+   "box": [
+    15,
+    9,
+    7,
+    15,
+    10,
+    7
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    15,
+    9,
+    9,
+    15,
+    10,
+    9
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "set",
+   "pos": [
+    19,
+    9,
+    7
+   ],
+   "block": "polished_deepslate_stairs_facing_east"
+  },
+  {
+   "op": "set",
+   "pos": [
+    19,
+    9,
+    9
+   ],
+   "block": "polished_deepslate_stairs_facing_east"
+  },
+  {
+   "op": "fill",
+   "box": [
+    22,
+    9,
+    2,
+    22,
+    9,
+    3
+   ],
+   "block": "polished_deepslate_slab_type_bottom"
+  },
+  {
+   "op": "fill",
+   "box": [
+    22,
+    9,
+    13,
+    22,
+    9,
+    14
+   ],
+   "block": "polished_deepslate_slab_type_bottom"
+  },
+  {
+   "op": "set",
+   "pos": [
+    23,
+    9,
+    7
+   ],
+   "block": "polished_deepslate_stairs_facing_west"
+  },
+  {
+   "op": "set",
+   "pos": [
+    23,
+    9,
+    9
+   ],
+   "block": "polished_deepslate_stairs_facing_west"
+  },
+  {
+   "op": "fill",
+   "box": [
+    25,
+    9,
+    7,
+    27,
+    9,
+    9
+   ],
+   "block": "waxed_exposed_copper"
+  },
+  {
+   "op": "set",
+   "pos": [
+    2,
+    10,
+    8
+   ],
+   "block": "waxed_exposed_cut_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    3,
+    10,
+    8,
+    4,
+    10,
+    8
+   ],
+   "block": "iron_bars"
+  },
+  {
+   "op": "fill",
+   "box": [
+    6,
+    10,
+    8,
+    6,
+    11,
+    8
+   ],
+   "block": "waxed_exposed_cut_copper"
+  },
+  {
+   "op": "set",
+   "pos": [
+    8,
+    10,
+    8
+   ],
+   "block": "waxed_copper_bulb_lit_true"
+  },
+  {
+   "op": "fill",
+   "box": [
+    9,
+    10,
+    7,
+    9,
+    10,
+    9
+   ],
+   "block": "waxed_exposed_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    12,
+    10,
+    7,
+    12,
+    10,
+    9
+   ],
+   "block": "waxed_exposed_copper"
+  },
+  {
+   "op": "set",
+   "pos": [
+    14,
+    10,
+    7
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "set",
+   "pos": [
+    14,
+    10,
+    9
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    16,
+    10,
+    7,
+    16,
+    10,
+    9
+   ],
+   "block": "waxed_exposed_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    19,
+    10,
+    7,
+    19,
+    10,
+    9
+   ],
+   "block": "waxed_exposed_copper"
+  },
+  {
+   "op": "set",
+   "pos": [
+    20,
+    10,
+    8
+   ],
+   "block": "waxed_copper_bulb_lit_true"
+  },
+  {
+   "op": "fill",
+   "box": [
+    22,
+    10,
+    8,
+    22,
+    11,
+    8
+   ],
+   "block": "waxed_exposed_cut_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    24,
+    10,
+    8,
+    25,
+    10,
+    8
+   ],
+   "block": "iron_bars"
+  },
+  {
+   "op": "set",
+   "pos": [
+    26,
+    10,
+    8
+   ],
+   "block": "waxed_exposed_cut_copper"
+  },
+  {
+   "op": "set",
+   "pos": [
+    2,
+    11,
+    8
+   ],
+   "block": "iron_bars"
+  },
+  {
+   "op": "fill",
+   "box": [
+    4,
+    11,
+    8,
+    5,
+    11,
+    8
+   ],
+   "block": "iron_bars"
+  },
+  {
+   "op": "fill",
+   "box": [
+    7,
+    11,
+    8,
+    12,
+    11,
+    8
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    9,
+    11,
+    7,
+    9,
+    12,
+    7
+   ],
+   "block": "waxed_exposed_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    9,
+    11,
+    9,
+    9,
+    12,
+    9
+   ],
+   "block": "waxed_exposed_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    12,
+    11,
+    7,
+    12,
+    12,
+    7
+   ],
+   "block": "waxed_exposed_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    12,
+    11,
+    9,
+    12,
+    12,
+    9
+   ],
+   "block": "waxed_exposed_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    13,
+    11,
+    7,
+    15,
+    11,
+    9
+   ],
+   "block": "waxed_exposed_cut_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    16,
+    11,
+    7,
+    16,
+    12,
+    7
+   ],
+   "block": "waxed_exposed_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    16,
+    11,
+    8,
+    21,
+    11,
+    8
+   ],
+   "block": "polished_deepslate"
+  },
+  {
+   "op": "fill",
+   "box": [
+    16,
+    11,
+    9,
+    16,
+    12,
+    9
+   ],
+   "block": "waxed_exposed_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    19,
+    11,
+    7,
+    19,
+    12,
+    7
+   ],
+   "block": "waxed_exposed_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    19,
+    11,
+    9,
+    19,
+    12,
+    9
+   ],
+   "block": "waxed_exposed_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    23,
+    11,
+    8,
+    24,
+    11,
+    8
+   ],
+   "block": "iron_bars"
+  },
+  {
+   "op": "set",
+   "pos": [
+    26,
+    11,
+    8
+   ],
+   "block": "iron_bars"
+  },
+  {
+   "op": "fill",
+   "box": [
+    6,
+    12,
+    8,
+    6,
+    13,
+    8
+   ],
+   "block": "iron_bars"
+  },
+  {
+   "op": "fill",
+   "box": [
+    7,
+    12,
+    8,
+    8,
+    12,
+    8
+   ],
+   "block": "polished_deepslate_slab_type_bottom"
+  },
+  {
+   "op": "set",
+   "pos": [
+    9,
+    12,
+    8
+   ],
+   "block": "waxed_exposed_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    10,
+    12,
+    8,
+    11,
+    12,
+    8
+   ],
+   "block": "polished_deepslate_slab_type_bottom"
+  },
+  {
+   "op": "set",
+   "pos": [
+    12,
+    12,
+    8
+   ],
+   "block": "waxed_exposed_copper"
+  },
+  {
+   "op": "set",
+   "pos": [
+    13,
+    12,
+    8
+   ],
+   "block": "polished_deepslate_slab_type_bottom"
+  },
+  {
+   "op": "fill",
+   "box": [
+    14,
+    12,
+    8,
+    14,
+    13,
+    8
+   ],
+   "block": "waxed_exposed_cut_copper"
+  },
+  {
+   "op": "set",
+   "pos": [
+    15,
+    12,
+    8
+   ],
+   "block": "polished_deepslate_slab_type_bottom"
+  },
+  {
+   "op": "set",
+   "pos": [
+    16,
+    12,
+    8
+   ],
+   "block": "waxed_exposed_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    17,
+    12,
+    8,
+    18,
+    12,
+    8
+   ],
+   "block": "polished_deepslate_slab_type_bottom"
+  },
+  {
+   "op": "set",
+   "pos": [
+    19,
+    12,
+    8
+   ],
+   "block": "waxed_exposed_copper"
+  },
+  {
+   "op": "fill",
+   "box": [
+    20,
+    12,
+    8,
+    21,
+    12,
+    8
+   ],
+   "block": "polished_deepslate_slab_type_bottom"
+  },
+  {
+   "op": "fill",
+   "box": [
+    22,
+    12,
+    8,
+    22,
+    13,
+    8
+   ],
+   "block": "iron_bars"
+  },
+  {
+   "op": "set",
+   "pos": [
+    12,
+    13,
+    8
+   ],
+   "block": "lightning_rod_facing_up"
+  },
+  {
+   "op": "set",
+   "pos": [
+    16,
+    13,
+    8
+   ],
+   "block": "lightning_rod_facing_up"
+  },
+  {
+   "op": "set",
+   "pos": [
+    14,
+    14,
+    8
+   ],
+   "block": "lightning_rod_facing_up"
+  }
+ ],
+ "zones": {
+  "desk_north": {
+   "box": [
+    18,
+    1,
+    4,
+    21,
+    2,
+    4
+   ]
+  },
+  "desk_south": {
+   "box": [
+    7,
+    1,
+    12,
+    10,
+    2,
+    12
+   ]
+  },
+  "film": {
+   "box": [
+    12,
+    1,
+    8,
+    16,
+    6,
+    8
+   ]
+  },
+  "step": {
+   "box": [
+    14,
+    1,
+    6,
+    14,
+    1,
+    6
+   ]
+  }
+ },
+ "loot": [],
+ "notes": [],
+ "stands": []
+}

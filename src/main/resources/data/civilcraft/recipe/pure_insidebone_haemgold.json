@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "civilcraft:raw_insidebone_haemgold",
+    "civilcraft:raw_insidebone_haemgold",
+    "civilcraft:raw_insidebone_haemgold",
+    "civilcraft:raw_insidebone_haemgold"
+  ],
+  "result": {
+    "id": "civilcraft:pure_insidebone_haemgold",
+    "count": 1
+  },
+  "show_notification": false
+}

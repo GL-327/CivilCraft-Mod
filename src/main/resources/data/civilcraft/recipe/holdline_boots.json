@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ABA",
+    "A A"
+  ],
+  "key": {
+    "A": "civilcraft:pure_carbon_grain",
+    "B": "civilcraft:pure_pair_copper"
+  },
+  "result": {
+    "id": "civilcraft:holdline_boots",
+    "count": 1
+  },
+  "show_notification": false
+}

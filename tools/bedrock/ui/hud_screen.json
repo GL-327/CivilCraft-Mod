@@ -1,0 +1,53 @@
+{
+  "namespace": "hud",
+  "heart_renderer": {
+    "ignored": true
+  },
+  "hunger_renderer": {
+    "ignored": true
+  },
+  "armor_renderer": {
+    "ignored": true
+  },
+  "hud_actionbar_text": {
+    "texture": "textures/ui/cc_transparent",
+    "offset": [
+      0,
+      "50%-41px"
+    ],
+    "size": [
+      "100%c + 4px",
+      "100%c + 2px"
+    ]
+  },
+  "hud_actionbar_text/actionbar_message": {
+    "shadow": true
+  },
+  "survival_item_name_text": {
+    "offset": [
+      0,
+      -56
+    ],
+    "anchor_from": "bottom_middle",
+    "anchor_to": "bottom_middle"
+  },
+  "boss_health_panel": {
+    "bindings": [
+      {
+        "binding_name": "#bar_visible",
+        "binding_type": "collection",
+        "binding_collection_name": "boss_bars"
+      },
+      {
+        "binding_name": "#bossName",
+        "binding_type": "collection",
+        "binding_collection_name": "boss_bars"
+      },
+      {
+        "binding_type": "view",
+        "source_property_name": "(#bar_visible and ((#bossName - '\ue000') = #bossName) and ((#bossName - '\ue001') = #bossName) and ((#bossName - '\ue04f') = #bossName) and ((#bossName - 'Survey chart') = #bossName))",
+        "target_property_name": "#visible"
+      }
+    ]
+  }
+}

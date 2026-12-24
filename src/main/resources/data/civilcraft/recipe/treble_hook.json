@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "civilcraft:barbed_hook",
+    "civilcraft:enchanted_string"
+  ],
+  "result": {
+    "id": "civilcraft:treble_hook",
+    "count": 1
+  },
+  "show_notification": false
+}

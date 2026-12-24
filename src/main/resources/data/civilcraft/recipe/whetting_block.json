@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:sand",
+    "minecraft:flint",
+    "minecraft:clay_ball"
+  ],
+  "result": {
+    "id": "civilcraft:whetting_block",
+    "count": 1
+  },
+  "show_notification": false
+}

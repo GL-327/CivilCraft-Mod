@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "AB",
+    "AC",
+    " C"
+  ],
+  "key": {
+    "A": "civilcraft:pure_crossing_blister_tin",
+    "B": "civilcraft:pure_crossing_cliffcopper",
+    "C": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:crossing_stake_axe",
+    "count": 1
+  },
+  "show_notification": false
+}

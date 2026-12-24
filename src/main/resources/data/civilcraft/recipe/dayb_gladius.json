@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " A ",
+    "BAC",
+    " D "
+  ],
+  "key": {
+    "A": "civilcraft:pure_dayb_grout_silver",
+    "B": "civilcraft:pure_dayb_glazeline_copper",
+    "C": "civilcraft:pure_dayb_noon_gold",
+    "D": "civilcraft:dayb_noon_tile"
+  },
+  "result": {
+    "id": "civilcraft:dayb_gladius",
+    "count": 1
+  },
+  "show_notification": false
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ABA",
+    "AAA",
+    "AAC"
+  ],
+  "key": {
+    "A": "civilcraft:pure_shellite",
+    "B": "civilcraft:pure_kelpglass",
+    "C": "civilcraft:pure_ambergris"
+  },
+  "result": {
+    "id": "civilcraft:keelback_chestplate",
+    "count": 1
+  },
+  "show_notification": false
+}

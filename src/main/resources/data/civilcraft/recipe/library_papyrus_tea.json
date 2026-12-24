@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:sugar_cane",
+    "minecraft:honey_bottle",
+    "civilcraft:raw_library_papyrite"
+  ],
+  "result": {
+    "id": "civilcraft:library_papyrus_tea",
+    "count": 2
+  },
+  "show_notification": false
+}

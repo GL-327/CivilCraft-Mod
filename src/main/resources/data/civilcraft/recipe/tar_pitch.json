@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:coal",
+    "minecraft:slime_ball",
+    "minecraft:spruce_log"
+  ],
+  "result": {
+    "id": "civilcraft:tar_pitch",
+    "count": 4
+  },
+  "show_notification": false
+}

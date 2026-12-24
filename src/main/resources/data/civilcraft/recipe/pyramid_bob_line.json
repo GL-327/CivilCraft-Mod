@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ABC",
+    " D ",
+    " E "
+  ],
+  "key": {
+    "A": "civilcraft:pure_pyramid_haulcopper",
+    "B": "civilcraft:pure_pyramid_casing_silver",
+    "C": "civilcraft:pure_pyramid_capstone_gold",
+    "D": "civilcraft:pyramid_bob_point",
+    "E": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:pyramid_bob_line",
+    "count": 1
+  },
+  "show_notification": false
+}

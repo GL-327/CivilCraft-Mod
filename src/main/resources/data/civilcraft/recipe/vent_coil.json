@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "civilcraft:bus_cabling",
+    "civilcraft:enchanted_redstone",
+    "minecraft:copper_ingot"
+  ],
+  "result": {
+    "id": "civilcraft:vent_coil",
+    "count": 1
+  },
+  "show_notification": false
+}

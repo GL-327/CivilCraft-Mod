@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "civilcraft:pure_dayb_grout_silver",
+    "civilcraft:pure_dayb_noon_gold",
+    "civilcraft:dayb_noon_tile"
+  ],
+  "result": {
+    "id": "civilcraft:dayb_oil_lamp",
+    "count": 1
+  },
+  "show_notification": false
+}

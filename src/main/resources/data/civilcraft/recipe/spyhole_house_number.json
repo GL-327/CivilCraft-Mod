@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "civilcraft:pure_spyhole_peepglass",
+    "civilcraft:pure_spyhole_chainbrass"
+  ],
+  "result": {
+    "id": "civilcraft:spyhole_house_number",
+    "count": 1
+  },
+  "show_notification": false
+}

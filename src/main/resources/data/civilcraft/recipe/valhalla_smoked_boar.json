@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:cooked_porkchop",
+    "minecraft:sweet_berries",
+    "civilcraft:raw_valhalla_bogiron"
+  ],
+  "result": {
+    "id": "civilcraft:valhalla_smoked_boar",
+    "count": 2
+  },
+  "show_notification": false
+}

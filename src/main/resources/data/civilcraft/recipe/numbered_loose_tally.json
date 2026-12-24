@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "civilcraft:pure_numbered_notchiron",
+    "civilcraft:pure_numbered_ordinal_tin"
+  ],
+  "result": {
+    "id": "civilcraft:numbered_loose_tally",
+    "count": 1
+  },
+  "show_notification": false
+}

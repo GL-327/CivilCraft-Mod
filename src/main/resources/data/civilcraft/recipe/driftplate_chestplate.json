@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ABA",
+    "AAA",
+    "AAC"
+  ],
+  "key": {
+    "A": "civilcraft:pure_lodestar",
+    "B": "civilcraft:pure_blacksand_iron",
+    "C": "civilcraft:pure_polarite"
+  },
+  "result": {
+    "id": "civilcraft:driftplate_chestplate",
+    "count": 1
+  },
+  "show_notification": false
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ABC",
+    " D ",
+    " D "
+  ],
+  "key": {
+    "A": "civilcraft:pure_pair_copper",
+    "B": "civilcraft:pure_carbon_grain",
+    "C": "civilcraft:pure_bakelite",
+    "D": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:handset_club",
+    "count": 1
+  },
+  "show_notification": false
+}

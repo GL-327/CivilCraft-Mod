@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:wheat",
+    "civilcraft:raw_ranks_loessite"
+  ],
+  "result": {
+    "id": "civilcraft:ranks_millet_cake",
+    "count": 2
+  },
+  "show_notification": false
+}

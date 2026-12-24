@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "AB",
+    " C",
+    " C"
+  ],
+  "key": {
+    "A": "civilcraft:pure_roadstud",
+    "B": "civilcraft:pure_fare_brass",
+    "C": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:verge_scythe",
+    "count": 1
+  },
+  "show_notification": false
+}

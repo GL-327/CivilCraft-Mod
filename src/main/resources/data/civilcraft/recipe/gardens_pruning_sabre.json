@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " A ",
+    "BAC",
+    " D "
+  ],
+  "key": {
+    "A": "civilcraft:pure_gardens_mistsilver",
+    "B": "civilcraft:pure_gardens_flatstone",
+    "C": "civilcraft:pure_gardens_cascade_copper",
+    "D": "civilcraft:gardens_cue_sheet"
+  },
+  "result": {
+    "id": "civilcraft:gardens_pruning_sabre",
+    "count": 1
+  },
+  "show_notification": false
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ABA",
+    "AAA",
+    "AAC"
+  ],
+  "key": {
+    "A": "civilcraft:pure_carbon_grain",
+    "B": "civilcraft:pure_pair_copper",
+    "C": "civilcraft:pure_bakelite"
+  },
+  "result": {
+    "id": "civilcraft:holdline_chestplate",
+    "count": 1
+  },
+  "show_notification": false
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "civilcraft:pure_ranks_rankstone",
+    "civilcraft:pure_ranks_glazecopper",
+    "civilcraft:ranks_trigger"
+  ],
+  "result": {
+    "id": "civilcraft:ranks_felt_square",
+    "count": 1
+  },
+  "show_notification": false
+}

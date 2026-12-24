@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ABB",
+    " C ",
+    " C "
+  ],
+  "key": {
+    "A": "civilcraft:pure_insidebone_haemgold",
+    "B": "civilcraft:pure_insidebone_trabecite",
+    "C": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:insidebone_curette",
+    "count": 1
+  },
+  "show_notification": false
+}

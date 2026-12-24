@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "  A",
+    " AB",
+    "C D"
+  ],
+  "key": {
+    "A": "civilcraft:pure_repotted_sherdstone",
+    "B": "minecraft:stick",
+    "C": "civilcraft:pure_repotted_rootbone",
+    "D": "minecraft:string"
+  },
+  "result": {
+    "id": "civilcraft:repotted_sap_rod",
+    "count": 1
+  },
+  "show_notification": false
+}

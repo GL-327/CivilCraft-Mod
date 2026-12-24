@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:bread",
+    "minecraft:bone_meal",
+    "civilcraft:raw_insidebone_trabecite"
+  ],
+  "result": {
+    "id": "civilcraft:insidebone_marrow_toast",
+    "count": 2
+  },
+  "show_notification": false
+}

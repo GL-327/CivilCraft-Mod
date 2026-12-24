@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:dried_kelp",
+    "minecraft:glass_bottle",
+    "civilcraft:raw_kettle_tin"
+  ],
+  "result": {
+    "id": "civilcraft:pot_of_tea",
+    "count": 2
+  },
+  "show_notification": false
+}

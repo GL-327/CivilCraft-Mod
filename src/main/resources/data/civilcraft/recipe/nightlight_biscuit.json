@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:wheat",
+    "minecraft:cocoa_beans",
+    "civilcraft:raw_nightlight_nightglass"
+  ],
+  "result": {
+    "id": "civilcraft:nightlight_biscuit",
+    "count": 2
+  },
+  "show_notification": false
+}

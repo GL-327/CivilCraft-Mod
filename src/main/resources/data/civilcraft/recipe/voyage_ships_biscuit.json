@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:wheat",
+    "minecraft:sugar",
+    "civilcraft:raw_voyage_rivetite"
+  ],
+  "result": {
+    "id": "civilcraft:voyage_ships_biscuit",
+    "count": 2
+  },
+  "show_notification": false
+}

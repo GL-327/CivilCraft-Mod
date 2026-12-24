@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "civilcraft:pure_finalorder_sandbag_clay",
+    "civilcraft:pure_finalorder_wrapglass"
+  ],
+  "result": {
+    "id": "civilcraft:finalorder_receipt",
+    "count": 1
+  },
+  "show_notification": false
+}

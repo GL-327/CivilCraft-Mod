@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "AB",
+    "AC",
+    " C"
+  ],
+  "key": {
+    "A": "civilcraft:pure_carbon_grain",
+    "B": "civilcraft:pure_pair_copper",
+    "C": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:cord_axe",
+    "count": 1
+  },
+  "show_notification": false
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "AAA",
+    "ABC"
+  ],
+  "key": {
+    "A": "civilcraft:pure_pyramid_rampstone",
+    "B": "civilcraft:pure_pyramid_casing_silver",
+    "C": "civilcraft:pure_pyramid_haulcopper"
+  },
+  "result": {
+    "id": "civilcraft:pyramid_cased_helmet",
+    "count": 1
+  },
+  "show_notification": false
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "AB",
+    " C",
+    " C"
+  ],
+  "key": {
+    "A": "civilcraft:pure_closedown_dotsilver",
+    "B": "civilcraft:pure_closedown_burnstone",
+    "C": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:closedown_raster_rake",
+    "count": 1
+  },
+  "show_notification": false
+}

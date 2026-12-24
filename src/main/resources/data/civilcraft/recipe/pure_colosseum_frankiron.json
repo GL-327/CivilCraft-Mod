@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "civilcraft:raw_colosseum_frankiron",
+    "civilcraft:raw_colosseum_frankiron",
+    "civilcraft:raw_colosseum_frankiron",
+    "civilcraft:raw_colosseum_frankiron"
+  ],
+  "result": {
+    "id": "civilcraft:pure_colosseum_frankiron",
+    "count": 1
+  },
+  "show_notification": false
+}

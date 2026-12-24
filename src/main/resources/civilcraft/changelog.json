@@ -1,0 +1,72 @@
+[
+  {
+    "id": "2.0.0",
+    "lines": [
+      "The Capitol is a city now, with a monorail, a hall full of shops and a tutorial you walk through.",
+      "Doorways show the world behind them and you walk straight in. There are more than seventy copies, from A1 to The Bottom.",
+      "Factions replace teams, everybody stands for election and miners get a licence.",
+      "Skill XP was cut to match the lower XP of simple work. Every level lost was paid back at 2,500 coins."
+    ],
+    "topics": [
+      {"item": "minecraft:bell", "title": "The new Capitol", "command": "capital", "lines": [
+        "A whole city inside a round wall: a hall with every shop and giver, gardens, a maze and more than twenty houses to look into. Nobody can hurt you there.",
+        "/capital or /spawn takes you in and /back takes you out to where you were."]},
+      {"item": "minecraft:minecart", "title": "The monorail", "command": "where", "lines": [
+        "Four trains run round the whole city. {Click} one while it stands at a stop to get on.",
+        "The map table and /where draw a line of lights to anything you are looking for."]},
+      {"item": "minecraft:paper", "title": "The City Pass", "command": "citypass", "lines": [
+        "Every stop and every house stamps your card the first time you walk in.",
+        "The houses sell things you find nowhere else and a full card is worth the Key to the City."]},
+      {"item": "minecraft:lectern", "title": "A tutorial you walk through", "command": "tutorial", "lines": [
+        "It takes you round the Capitol one small step at a time and knows whether you play on a computer, a phone or a console.",
+        "/guide looks anything up afterwards."]},
+      {"item": "minecraft:ender_eye", "title": "Wrecked labs and lab cities", "command": "guide labs", "lines": [
+        "MFLUX left its labs behind out in the world. A Lab Finder flies towards the nearest one.",
+        "Mend the ring, give it power and start it from the desk.",
+        "Far out stand whole lab cities with a gate, an avenue and large buildings to go through. One in three still has its ring and each building keeps a tool found nowhere else."]},
+      {"item": "minecraft:lodestone", "title": "Doorways you look through", "command": "guide doorways", "lines": [
+        "The next copy shows in the ring before you step in. There is nothing to press. You walk through.",
+        "The desk chooses where it leads and the way home stays open behind you."]},
+      {"item": "minecraft:filled_map", "title": "More than seventy copies", "command": "guide copies", "lines": [
+        "They go by a letter and a line now, from A1 down to The Bottom. More than forty are new.",
+        "Each has its own land, ores, creatures and gear and a keeper that wakes in a place of its own."]},
+      {"item": "minecraft:scaffolding", "title": "Old places built again", "command": "", "lines": [
+        "The ruins and wrecks out in the world and in the copies were drawn again from nothing and stand far larger than before.",
+        "Go back to one you know. Most have a way up now and something worth the climb. New ones turn up out in the world about twice as often.",
+        "Each kind of old place in the world keeps one thing in its chests that lies nowhere else, like a strap that lifts a chest with everything in it. There are sixteen and no store sells one."]},
+      {"item": "minecraft:zombie_head", "title": "Creatures and pets", "command": "pets", "lines": [
+        "Every creature was painted again and many have a shape of their own. So do all of your pets.",
+        "What a boss is about to do is marked on the floor before it lands."]},
+      {"item": "minecraft:iron_pickaxe", "title": "The Mining Licence", "command": "guide licence", "lines": [
+        "It grows with every block you mine and opens one help after another: ore straight to your pack, ore that comes out smelted, torches and whole veins at once.",
+        "Find it in /cc."]},
+      {"item": "minecraft:shield", "title": "Factions", "command": "f", "lines": [
+        "They take the place of teams. Three people to start with, shared research and perks that come as you all rise.",
+        "Type /f to found one or to see all of them."]},
+      {"item": "minecraft:golden_helmet", "title": "Elections", "command": "vote", "lines": [
+        "Everybody stands for Chair and for Judge unless they stand down. A few people from the site run as well.",
+        "/vote opens the ballot whenever there is one."]},
+      {"item": "minecraft:iron_sword", "title": "Bounties from the menu", "command": "bounty", "lines": [
+        "Sign one with /bounty wherever you are. You no longer have to walk to an altar for it."]},
+      {"item": "minecraft:trident", "title": "Old legends", "command": "", "lines": [
+        "Poseidon's Trident, Mjolnir and The Songbird's Requiem are out there for people who go far enough.",
+        "There are maces, late armour that takes netherite and well over a hundred things to eat too."]},
+      {"item": "minecraft:fishing_rod", "title": "Fishing", "command": "fishlog", "lines": [
+        "Many more fish, rods and bait. /fishlog keeps your best of every one."]},
+      {"item": "minecraft:name_tag", "title": "Finding each other", "command": "guide friends", "lines": [
+        "/tpa and a name asks to travel to somebody.",
+        "The File Tracer finds a person and flies a short way towards them."]},
+      {"item": "minecraft:painting", "title": "How things look", "command": "cc", "lines": [
+        "Things have a picture in the game's own style in your pack and a solid shape in your hand. The ground looks a little fresher as well.",
+        "Turn off Fresh look under Settings in /cc if you would rather have the game as you know it."]},
+      {"item": "minecraft:skeleton_skull", "title": "Dying in a copy", "command": "guide death", "lines": [
+        "You wake at the way in, not back at home. What you leave waits six hours in a grave that only you can open."]},
+      {"item": "minecraft:experience_bottle", "title": "Skills count again", "command": "skills", "lines": [
+        "Simple work gives about half the skill XP it did, so a level means something.",
+        "Every level you lost by that was paid back at 2,500 coins."]},
+      {"item": "minecraft:clock", "title": "On a phone or a console", "command": "bedrock", "lines": [
+        "/bedrock aim helps your swings and arrows land and /bedrock compass puts the nearest places in the sidebar.",
+        "Doorways, menus and the choice after a death work on every device."]}
+    ]
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "civilcraft:pure_unlit_hearsilver",
+    "civilcraft:pure_unlit_hushgold"
+  ],
+  "result": {
+    "id": "civilcraft:unlit_wax_plug",
+    "count": 1
+  },
+  "show_notification": false
+}

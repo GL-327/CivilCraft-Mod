@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "civilcraft:raw_gardens_flatstone",
+    "civilcraft:raw_gardens_flatstone",
+    "civilcraft:raw_gardens_flatstone",
+    "civilcraft:raw_gardens_flatstone"
+  ],
+  "result": {
+    "id": "civilcraft:pure_gardens_flatstone",
+    "count": 1
+  },
+  "show_notification": false
+}

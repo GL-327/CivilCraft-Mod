@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "civilcraft:pure_lamplit_mantleglass",
+    "civilcraft:pure_lamplit_mothdust"
+  ],
+  "result": {
+    "id": "civilcraft:lamplit_spare_wick",
+    "count": 1
+  },
+  "show_notification": false
+}

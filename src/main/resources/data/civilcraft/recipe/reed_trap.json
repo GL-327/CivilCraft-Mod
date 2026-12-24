@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "minecraft:bamboo",
+    "minecraft:string"
+  ],
+  "result": {
+    "id": "civilcraft:reed_trap",
+    "count": 1
+  },
+  "show_notification": false
+}

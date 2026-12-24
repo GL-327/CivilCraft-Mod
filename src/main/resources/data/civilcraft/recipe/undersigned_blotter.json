@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ABB",
+    "BCB",
+    "DB "
+  ],
+  "key": {
+    "A": "civilcraft:pure_undersigned_loopgold",
+    "B": "civilcraft:pure_undersigned_inkrun",
+    "C": "civilcraft:pure_undersigned_fibrestone",
+    "D": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:undersigned_blotter",
+    "count": 1
+  },
+  "show_notification": false
+}

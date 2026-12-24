@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "civilcraft:pure_longestday_meadowsilver",
+    "civilcraft:pure_longestday_solstice_gold",
+    "civilcraft:longestday_gnomon"
+  ],
+  "result": {
+    "id": "civilcraft:longestday_folding_chair",
+    "count": 1
+  },
+  "show_notification": false
+}

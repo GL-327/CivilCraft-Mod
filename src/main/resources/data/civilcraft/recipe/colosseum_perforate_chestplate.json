@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ABA",
+    "AAA",
+    "AAC"
+  ],
+  "key": {
+    "A": "civilcraft:pure_colosseum_perforite",
+    "B": "civilcraft:pure_colosseum_frankiron",
+    "C": "civilcraft:pure_colosseum_gum_amber"
+  },
+  "result": {
+    "id": "civilcraft:colosseum_perforate_chestplate",
+    "count": 1
+  },
+  "show_notification": false
+}

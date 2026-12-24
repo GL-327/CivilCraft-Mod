@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "civilcraft:pure_bakelite",
+    "civilcraft:pure_dial_tone"
+  ],
+  "result": {
+    "id": "civilcraft:hold_wristband",
+    "count": 1
+  },
+  "show_notification": false
+}

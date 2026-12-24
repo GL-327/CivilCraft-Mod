@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " AB",
+    "C D",
+    " AE"
+  ],
+  "key": {
+    "A": "civilcraft:enchanted_string",
+    "B": "civilcraft:chitin_plate",
+    "C": "civilcraft:enchanted_oak",
+    "D": "minecraft:string",
+    "E": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:scatterbow",
+    "count": 1
+  },
+  "show_notification": false
+}

@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "civilcraft:raw_flight_liftcopper",
+    "civilcraft:raw_flight_liftcopper",
+    "civilcraft:raw_flight_liftcopper",
+    "civilcraft:raw_flight_liftcopper"
+  ],
+  "result": {
+    "id": "civilcraft:pure_flight_liftcopper",
+    "count": 1
+  },
+  "show_notification": false
+}

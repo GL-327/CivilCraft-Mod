@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ABB",
+    "BCB",
+    "DB "
+  ],
+  "key": {
+    "A": "civilcraft:pure_longestday_lintel_iron",
+    "B": "civilcraft:pure_longestday_sarsenite",
+    "C": "civilcraft:pure_longestday_meadowsilver",
+    "D": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:longestday_dew_lens",
+    "count": 1
+  },
+  "show_notification": false
+}

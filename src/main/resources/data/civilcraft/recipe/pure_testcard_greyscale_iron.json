@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "civilcraft:raw_testcard_greyscale_iron",
+    "civilcraft:raw_testcard_greyscale_iron",
+    "civilcraft:raw_testcard_greyscale_iron",
+    "civilcraft:raw_testcard_greyscale_iron"
+  ],
+  "result": {
+    "id": "civilcraft:pure_testcard_greyscale_iron",
+    "count": 1
+  },
+  "show_notification": false
+}

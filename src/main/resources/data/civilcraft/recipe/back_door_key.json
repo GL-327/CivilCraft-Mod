@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "civilcraft:pure_marmalade_amber",
+    "civilcraft:pure_dewsilver"
+  ],
+  "result": {
+    "id": "civilcraft:back_door_key",
+    "count": 1
+  },
+  "show_notification": false
+}

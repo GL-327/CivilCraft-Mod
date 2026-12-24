@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ABB",
+    " C ",
+    " C "
+  ],
+  "key": {
+    "A": "civilcraft:pure_closedown_burnstone",
+    "B": "civilcraft:pure_closedown_dotsilver",
+    "C": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:closedown_ash_scoop",
+    "count": 1
+  },
+  "show_notification": false
+}

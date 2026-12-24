@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ABB",
+    " C ",
+    " C "
+  ],
+  "key": {
+    "A": "civilcraft:pure_smileplease_smilestone",
+    "B": "civilcraft:pure_smileplease_shutterbrass",
+    "C": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:smileplease_bucket_spade",
+    "count": 1
+  },
+  "show_notification": false
+}

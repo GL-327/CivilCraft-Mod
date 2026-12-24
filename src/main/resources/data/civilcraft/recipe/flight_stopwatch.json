@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "civilcraft:pure_flight_quillstone",
+    "civilcraft:pure_flight_spar_gold",
+    "civilcraft:flight_held_breath"
+  ],
+  "result": {
+    "id": "civilcraft:flight_stopwatch",
+    "count": 1
+  },
+  "show_notification": false
+}

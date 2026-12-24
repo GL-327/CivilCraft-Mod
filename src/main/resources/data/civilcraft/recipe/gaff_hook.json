@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "civilcraft:long_shank_hook",
+    "civilcraft:enchanted_iron",
+    "civilcraft:brine_scale"
+  ],
+  "result": {
+    "id": "civilcraft:gaff_hook",
+    "count": 1
+  },
+  "show_notification": false
+}

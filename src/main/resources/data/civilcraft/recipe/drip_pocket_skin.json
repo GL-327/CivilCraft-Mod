@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "civilcraft:pure_drip_skinstone",
+    "civilcraft:pure_drip_fallwater",
+    "civilcraft:drip_meniscus"
+  ],
+  "result": {
+    "id": "civilcraft:drip_pocket_skin",
+    "count": 1
+  },
+  "show_notification": false
+}

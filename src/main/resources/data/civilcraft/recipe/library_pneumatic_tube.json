@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " AB",
+    "C D",
+    " AE"
+  ],
+  "key": {
+    "A": "civilcraft:pure_library_papyrite",
+    "B": "civilcraft:pure_library_tagsilver",
+    "C": "civilcraft:pure_library_shelfiron",
+    "D": "minecraft:string",
+    "E": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:library_pneumatic_tube",
+    "count": 1
+  },
+  "show_notification": false
+}

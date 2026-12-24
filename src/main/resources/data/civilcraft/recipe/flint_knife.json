@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "A",
+    "B"
+  ],
+  "key": {
+    "A": "minecraft:flint",
+    "B": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:flint_knife",
+    "count": 1
+  },
+  "show_notification": false
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "civilcraft:pure_lookingin_tearsalt",
+    "civilcraft:pure_lookingin_pupilblack",
+    "civilcraft:lookingin_lid_edge"
+  ],
+  "result": {
+    "id": "civilcraft:lookingin_wink",
+    "count": 1
+  },
+  "show_notification": false
+}

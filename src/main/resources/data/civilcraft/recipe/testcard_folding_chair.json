@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "civilcraft:pure_testcard_greyscale_iron",
+    "civilcraft:pure_testcard_gridsilver"
+  ],
+  "result": {
+    "id": "civilcraft:testcard_folding_chair",
+    "count": 1
+  },
+  "show_notification": false
+}

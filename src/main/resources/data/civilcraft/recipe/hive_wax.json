@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:honeycomb",
+    "minecraft:sugar"
+  ],
+  "result": {
+    "id": "civilcraft:hive_wax",
+    "count": 2
+  },
+  "show_notification": false
+}

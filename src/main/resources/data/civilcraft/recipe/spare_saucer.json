@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "civilcraft:pure_greenglaze",
+    "civilcraft:pure_limescale"
+  ],
+  "result": {
+    "id": "civilcraft:spare_saucer",
+    "count": 1
+  },
+  "show_notification": false
+}

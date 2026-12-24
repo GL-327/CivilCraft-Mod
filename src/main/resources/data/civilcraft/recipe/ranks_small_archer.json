@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "civilcraft:pure_ranks_feltsilver",
+    "civilcraft:pure_ranks_glazecopper"
+  ],
+  "result": {
+    "id": "civilcraft:ranks_small_archer",
+    "count": 1
+  },
+  "show_notification": false
+}

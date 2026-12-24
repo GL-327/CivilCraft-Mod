@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "civilcraft:pure_smileplease_smilestone",
+    "civilcraft:pure_smileplease_squintite"
+  ],
+  "result": {
+    "id": "civilcraft:smileplease_good_side",
+    "count": 1
+  },
+  "show_notification": false
+}

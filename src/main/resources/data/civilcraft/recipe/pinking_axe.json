@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "AB",
+    "AC",
+    " C"
+  ],
+  "key": {
+    "A": "civilcraft:pure_thimble_tin",
+    "B": "civilcraft:pure_selvage",
+    "C": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:pinking_axe",
+    "count": 1
+  },
+  "show_notification": false
+}

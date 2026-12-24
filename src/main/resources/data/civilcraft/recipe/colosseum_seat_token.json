@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "civilcraft:pure_colosseum_gum_amber",
+    "civilcraft:pure_colosseum_hinge_copper"
+  ],
+  "result": {
+    "id": "civilcraft:colosseum_seat_token",
+    "count": 1
+  },
+  "show_notification": false
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "civilcraft:enchanted_iron",
+    "minecraft:amethyst_shard",
+    "civilcraft:spectral_dust"
+  ],
+  "result": {
+    "id": "civilcraft:lode_core",
+    "count": 1
+  },
+  "show_notification": false
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "civilcraft:pure_voyage_portglass",
+    "civilcraft:pure_voyage_keelstone"
+  ],
+  "result": {
+    "id": "civilcraft:voyage_whistle_cord",
+    "count": 1
+  },
+  "show_notification": false
+}

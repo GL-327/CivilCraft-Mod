@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ABA",
+    "AAA",
+    "AAC"
+  ],
+  "key": {
+    "A": "civilcraft:pure_graphite",
+    "B": "civilcraft:pure_bent_staple",
+    "C": "civilcraft:pure_highlight"
+  },
+  "result": {
+    "id": "civilcraft:popup_chestplate",
+    "count": 1
+  },
+  "show_notification": false
+}

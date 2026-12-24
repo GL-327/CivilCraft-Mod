@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " A ",
+    "BAC",
+    " D "
+  ],
+  "key": {
+    "A": "civilcraft:pure_longestday_meadowsilver",
+    "B": "civilcraft:pure_longestday_lintel_iron",
+    "C": "civilcraft:pure_longestday_solstice_gold",
+    "D": "civilcraft:longestday_gnomon"
+  },
+  "result": {
+    "id": "civilcraft:longestday_gnomon_blade",
+    "count": 1
+  },
+  "show_notification": false
+}

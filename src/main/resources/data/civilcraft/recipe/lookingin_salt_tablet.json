@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:sugar",
+    "minecraft:bone_meal",
+    "civilcraft:raw_lookingin_iriscopper"
+  ],
+  "result": {
+    "id": "civilcraft:lookingin_salt_tablet",
+    "count": 2
+  },
+  "show_notification": false
+}

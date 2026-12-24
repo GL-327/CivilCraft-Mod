@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "civilcraft:gleamfin",
+    "minecraft:glow_berries"
+  ],
+  "result": {
+    "id": "civilcraft:glow_grub",
+    "count": 8
+  },
+  "show_notification": false
+}

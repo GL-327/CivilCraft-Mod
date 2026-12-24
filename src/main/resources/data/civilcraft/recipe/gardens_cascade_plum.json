@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:sweet_berries",
+    "minecraft:sugar",
+    "civilcraft:raw_gardens_trellisite"
+  ],
+  "result": {
+    "id": "civilcraft:gardens_cascade_plum",
+    "count": 2
+  },
+  "show_notification": false
+}

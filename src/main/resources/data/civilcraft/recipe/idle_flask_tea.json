@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:glass_bottle",
+    "minecraft:coal",
+    "civilcraft:raw_idle_steel"
+  ],
+  "result": {
+    "id": "civilcraft:idle_flask_tea",
+    "count": 2
+  },
+  "show_notification": false
+}

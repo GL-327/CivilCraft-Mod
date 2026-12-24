@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:bread",
+    "minecraft:bone_meal",
+    "civilcraft:raw_repotted_sherdstone"
+  ],
+  "result": {
+    "id": "civilcraft:repotted_pith_bread",
+    "count": 2
+  },
+  "show_notification": false
+}

@@ -1,0 +1,11 @@
+// Adds a debug agent to the dev server, bound to this machine only, so tools/hotswap can swap method bodies into it.
+// Use it beside the server's own init script:  --init-script run/server-2.0-test/tools/server-2.0-test.gradle --init-script tools/server-debug.gradle
+// The port is full control of the server. Never bind it to anything but 127.0.0.1.
+allprojects {
+	afterEvaluate { project ->
+		def loom = project.extensions.findByName('loom')
+		if (loom != null) {
+			loom.runs.server.vmArg '-agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address=127.0.0.1:5005'
+		}
+	}
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ABA",
+    "A A"
+  ],
+  "key": {
+    "A": "civilcraft:pure_gleam",
+    "B": "civilcraft:pure_tain"
+  },
+  "result": {
+    "id": "civilcraft:shopfront_boots",
+    "count": 1
+  },
+  "show_notification": false
+}

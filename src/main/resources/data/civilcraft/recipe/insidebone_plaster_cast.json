@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "civilcraft:pure_insidebone_haemgold",
+    "civilcraft:pure_insidebone_knitglass",
+    "civilcraft:insidebone_callus_knot"
+  ],
+  "result": {
+    "id": "civilcraft:insidebone_plaster_cast",
+    "count": 1
+  },
+  "show_notification": false
+}

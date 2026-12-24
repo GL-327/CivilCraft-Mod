@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "AB",
+    " C",
+    " C"
+  ],
+  "key": {
+    "A": "civilcraft:pure_shellite",
+    "B": "civilcraft:pure_kelpglass",
+    "C": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:wrack_rake",
+    "count": 1
+  },
+  "show_notification": false
+}

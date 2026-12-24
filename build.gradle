@@ -1,0 +1,140 @@
+plugins {
+	id 'net.fabricmc.fabric-loom' version "${loom_version}"
+}
+
+base {
+	archivesName = 'civilcraft-reimagined'
+}
+
+repositories {
+	mavenCentral()
+	maven {
+		name = 'Nucleoid'
+		url = 'https://maven.nucleoid.xyz/'
+		content {
+			includeGroup 'eu.pb4'
+			includeGroup 'xyz.nucleoid'
+		}
+	}
+}
+
+loom {
+	mods {
+		civilcraft {
+			sourceSet sourceSets.main
+		}
+	}
+}
+
+fabricApi {
+	configureTests {
+		createSourceSet = true
+		modId = 'civilcraft-test'
+		// Server game tests start a dedicated server, which needs the Minecraft EULA accepted. The owner of this repository has.
+		enableGameTests = true
+		eula = true
+		enableClientGameTests = true
+	}
+}
+
+// The test client refuses to open on the desktop you are working on (see HiddenDesktopGuard).
+// `gradlew runClientGameTest -Pvisible` lets you watch it on purpose; `-Ptests=vfx,gui` picks tests by name.
+loom.runs.matching { it.name == 'clientGameTest' }.configureEach {
+	if (project.hasProperty('visible')) {
+		vmArg '-Dcivilcraft.test.visible=true'
+	}
+	if (project.hasProperty('tests')) {
+		vmArg "-Dcivilcraft.test=${project.property('tests')}"
+	}
+	// The name to join another server under, for -Ptests=join.
+	if (project.hasProperty('testUser')) {
+		programArgs '--username', project.property('testUser').toString()
+	}
+}
+
+// `gradlew runGameTest -Ponly=ways_test_*` runs the server tests with such a name and no others.
+loom.runs.matching { it.name == 'gameTest' }.configureEach {
+	if (project.hasProperty('only')) {
+		vmArg "-Dfabric-api.gametest.filter=civilcraft-test:${project.property('only')}"
+	}
+}
+
+// The server tests keep their world from run to run, forced chunks of a stopped run included. After a day that was two gigabytes and
+// two minutes of loading before the first test, so every run starts with a new one.
+tasks.matching { it.name == 'runGameTest' }.configureEach {
+	def testWorld = layout.buildDirectory.dir('run/gameTest/world').get().asFile
+	doFirst {
+		testWorld.deleteDir()
+	}
+}
+
+dependencies {
+	minecraft "com.mojang:minecraft:${project.minecraft_version}"
+	implementation "net.fabricmc:fabric-loader:${project.loader_version}"
+	implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+
+	// Polymer and sgui ship inside our jar, so a server only needs Fabric API next to it.
+	[
+		'polymer-common', 'polymer-reg-sync-manipulator', 'polymer-networking', 'polymer-core',
+		'polymer-resource-pack', 'polymer-autohost', 'polymer-virtual-entity', 'polymer-blocks'
+	].each { module ->
+		implementation include("eu.pb4:${module}:${project.polymer_version}")
+	}
+	implementation include("eu.pb4:sgui:${project.sgui_version}")
+	// The copies are opened as worlds only while someone is in them.
+	implementation include("xyz.nucleoid:fantasy:${project.fantasy_version}")
+
+	testImplementation "net.fabricmc:fabric-loader-junit:${project.loader_version}"
+}
+
+// The fresh look: a second pack for the base game that a player can turn off. It rides in the jar as one file (see FreshLook).
+def freshLook = tasks.register('freshLook', Zip) {
+	from 'look'
+	archiveFileName = 'civilcraft-look.zip'
+	destinationDirectory = layout.buildDirectory.dir('fresh-look')
+	preserveFileTimestamps = false
+	reproducibleFileOrder = true
+}
+
+processResources {
+	from freshLook
+	def version = project.version
+	inputs.property 'version', version
+	// /cca version reads this, so a server can say which commit it runs.
+	def gitHash = providers.exec {
+		commandLine 'git', 'rev-parse', '--short', 'HEAD'
+		ignoreExitValue = true
+	}.standardOutput.asText.map { it.trim() }.orElse('unknown')
+	inputs.property 'gitHash', gitHash
+	doLast {
+		new File(destinationDir, 'civilcraft-build.properties').text = "hash=${gitHash.get() ?: 'unknown'}\n"
+	}
+
+	filesMatching('fabric.mod.json') {
+		expand 'version': version
+	}
+
+	// The structure specs are built by the tool in structures/ and placed by world.structure at run time.
+	from('structures') {
+		include '*.json'
+		into 'data/civilcraft/structure_specs'
+	}
+}
+
+tasks.withType(JavaCompile).configureEach {
+	it.options.release = 25
+	it.options.encoding = 'UTF-8'
+}
+
+java {
+	withSourcesJar()
+
+	sourceCompatibility = JavaVersion.VERSION_25
+	targetCompatibility = JavaVersion.VERSION_25
+}
+
+test {
+	useJUnitPlatform()
+	// Seventy six copies with all their places take more than the half gigabyte a test process gets by itself.
+	maxHeapSize = '2g'
+}

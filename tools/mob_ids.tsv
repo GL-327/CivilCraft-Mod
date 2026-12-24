@@ -1,0 +1,451 @@
+again_bellringer	The Bellringer	zombie	OTHER
+again_census	The Census	vindicator	ILLAGER
+again_ennis	Ennis	zombie_villager	ZOMBIE
+again_upstairs	Ennis, Upstairs	husk	ZOMBIE
+almost_dimmer	Dimmer	zombie	ZOMBIE
+almost_gap	The Gap	vindicator	ILLAGER
+almost_glimmer	Glimmer	skeleton	SKELETON
+almost_what_is_left	What Is Left	zombie	OTHER
+ashback_boar	Ashback Boar	ravager	BEAST
+ashen_wyrm	The Ashen Wyrm	ghast	NETHER
+barrow_brute	Barrow Brute	zombie	ZOMBIE
+battering_ram	Battering Ram	ravager	ILLAGER
+bellwether	Bellwether	goat	OTHER
+benchmark	The Benchmark	iron_golem	OTHER
+between_chime_lark	Chime Lark	parrot	OTHER
+between_dew_wisp	Dew Wisp	allay	OTHER
+between_mint_ewe	Mint Ewe	sheep	OTHER
+blank_corrector	The Corrector	wither_skeleton	SKELETON
+blank_first_draft	The First Draft	zombie	OTHER
+blank_outline	Outline	skeleton	SKELETON
+blank_scribbler	Scribble	zombie	ZOMBIE
+bone_archer	Skeleton Archer	skeleton	SKELETON
+bone_archer_ii	Skeleton Archer II	skeleton	SKELETON
+bone_marshal	The Bone Marshal	skeleton	SKELETON
+bone_marshal_ii	The Bone Marshal II	skeleton	SKELETON
+bone_sergeant	Skeleton Sergeant	skeleton	SKELETON
+bone_sergeant_ii	Skeleton Sergeant II	skeleton	SKELETON
+bonewood_gleaner	Gleaner	stray	SKELETON
+bonewood_ribcage	The Ribcage	zombie	OTHER
+bonewood_searcher	Searcher	vindicator	ILLAGER
+bonewood_surveyor	Surveyor	zombie	ZOMBIE
+bottom_cable_hand	Cable Hand	stray	SKELETON
+bottom_inspector	Inspector	vindicator	ILLAGER
+bottom_machine	The Machine	zombie	OTHER
+bottom_porter	Porter	zombie	ZOMBIE
+bramblemaw	Bramblemaw	polar_bear	OTHER
+brine_crawler	Brine Crawler	silverfish	AQUATIC
+brood_spiderling	Brood Spiderling	cave_spider	SPIDER
+brood_spiderling_ii	Brood Spiderling II	cave_spider	SPIDER
+broodweaver	The Broodweaver	spider	SPIDER
+broodweaver_ii	The Broodweaver II	spider	SPIDER
+cinderback	Cinderback	hoglin	NETHER
+clicker_digit	Digit	zombie	OTHER
+clicker_ratchet	Ratchet	zombie	OTHER
+clicker_reset	Reset	vindicator	OTHER
+clicker_thumb	The Thumb	zombie	OTHER
+closedown_afterimage	Afterimage	zombie	OTHER
+closedown_dimmer	Dimmer	vindicator	OTHER
+closedown_last_viewer	The Last Viewer	zombie	OTHER
+closedown_watcher	Watcher	zombie	OTHER
+coldfire_coatless	Coatless	stray	SKELETON
+coldfire_cold_stove	The Cold Stove	zombie	OTHER
+coldfire_stoker	Stoker	zombie	ZOMBIE
+coldfire_sweep	Flue Sweep	vindicator	ILLAGER
+colosseum_crier	The Crier	zombie	OTHER
+colosseum_poster	Bill Poster	husk	OTHER
+colosseum_retiarius	Net Fighter	vindicator	OTHER
+colosseum_usher	Usher	zombie	OTHER
+colossus_weak_point	Weak Point	zombie	ZOMBIE
+crossing_barrel_dog	Barrel Dog	wolf	OTHER
+crossing_ostler	The Ostler	vindicator	OTHER
+crossing_painted_bull	The Painted Bull	zombie	OTHER
+crossing_snowdrift	Snowdrift	spider	OTHER
+crossing_stable_hand	Stable Hand	zombie	OTHER
+dayb_bearer	Water Bearer	zombie	OTHER
+dayb_cat	Mosaic Cat	cat	OTHER
+dayb_fresco	Fresco	husk	OTHER
+dayb_tile_dog	The Tile Dog	zombie	OTHER
+dayb_vigil	Vigil	vindicator	OTHER
+deepmaw	Deepmaw	elder_guardian	AQUATIC
+deepsworn	The Deepsworn	warden	WARDEN
+deepsworn_ii	The Deepsworn II	warden	WARDEN
+doors_caller	Caller	stray	SKELETON
+doors_doorman	The Doorman	zombie	OTHER
+doors_lodger	Lodger	zombie	ZOMBIE
+doors_steward	Steward	vindicator	ILLAGER
+drip_droplet	Droplet	zombie	OTHER
+drip_glint	Glint	zombie	OTHER
+drip_keeper	What It Lands In	zombie	OTHER
+drip_undertow	Undertow	vindicator	OTHER
+drowned_leviathan	Drowned Leviathan	drowned	AQUATIC
+drysea_beached_hand	Beached Hand	zombie	ZOMBIE
+drysea_netman	The Netman	vindicator	ILLAGER
+drysea_shellback	Shellback	skeleton	SKELETON
+drysea_tideless	The Tideless	zombie	OTHER
+ember_grub	Ember Grub	magma_cube	NETHER
+end_gapwalker	Gapwalker	enderman	ENDERMAN
+end_lampbearer	Lampbearer	shulker	ENDERMAN
+end_threadmite	Threadmite	endermite	ENDERMAN
+end_voidwright	The Voidwright	enderman	ENDERMAN
+fairground_barker	Barker	stray	SKELETON
+fairground_last_customer	Last Customer	vindicator	ILLAGER
+fairground_queuer	Queuer	zombie	ZOMBIE
+fairground_ringmasters_coat	The Ringmaster's Coat	zombie	OTHER
+fallenoff_assembly	The Assembly	zombie	OTHER
+fallenoff_curl	Swarf Curl	zombie	OTHER
+fallenoff_nut	Loose Nut	zombie	OTHER
+fallenoff_wrecker	Wrecker	vindicator	OTHER
+faller_cutter	Line Cutter	vindicator	ILLAGER
+faller_man	The Faller	zombie	OTHER
+faller_passer	A Man	zombie	ZOMBIE
+faller_ropehand	Ropehand	zombie	ZOMBIE
+faller_spotter	Spotter	stray	SKELETON
+finalorder_clerk	Clerk	zombie	OTHER
+finalorder_sealer	Sealer	vindicator	OTHER
+finalorder_signature	The Last Signature	zombie	OTHER
+finalorder_wrapped	Wrapped	zombie	OTHER
+flashbulb_cutout	Cutout	zombie	OTHER
+flashbulb_photographer	Photographer	vindicator	OTHER
+flashbulb_popper	Popper	skeleton	OTHER
+flashbulb_red_eye	Red Eye	zombie	OTHER
+flight_ballast	Ballast	zombie	OTHER
+flight_headwind	The Headwind	zombie	OTHER
+flight_moult	Moult	allay	OTHER
+flight_timekeeper	The Timekeeper	vindicator	OTHER
+flight_tryer	Tryer	husk	OTHER
+gale_tyrant	The Gale Tyrant	phantom	UNDEAD
+gardens_flyman	The Flyman	zombie	OTHER
+gardens_gardener	Hedge Gardener	husk	OTHER
+gardens_marshal	Gridiron Marshal	vindicator	OTHER
+gardens_stagehand	Stagehand	zombie	OTHER
+gilded_warlord	The Gilded Warlord	piglin_brute	PIGLIN
+gilded_warlord_ii	The Gilded Warlord II	piglin_brute	PIGLIN
+gloomstag	Gloomstag	goat	OTHER
+grave_thrall	Grave Thrall	zombie	ZOMBIE
+grave_thrall_ii	Grave Thrall II	zombie	ZOMBIE
+grave_tyrant	The Grave Tyrant	zombie	ZOMBIE
+grave_tyrant_ii	The Grave Tyrant II	zombie	ZOMBIE
+greyback	Greyback	wolf	OTHER
+hangingsea_angler	The Angler Above	zombie	OTHER
+hangingsea_drifter	Drifter	zombie	ZOMBIE
+hangingsea_glimmer	Glimmer	stray	SKELETON
+hangingsea_hookjaw	Hookjaw	vindicator	ILLAGER
+highwater	Highwater	drowned	ZOMBIE
+holdline_agent	The Next Available Agent	zombie	OTHER
+holdline_figure	Line Figure	zombie	OTHER
+holdline_ringer	Ringer	zombie	OTHER
+holdline_supervisor	Supervisor	vindicator	OTHER
+hullbreaker	Hullbreaker	elder_guardian	AQUATIC
+idle_bucket	Loose Bucket	zombie	OTHER
+idle_foreman	Foreman	vindicator	OTHER
+idle_handle_body	The Dead Man's Handle	zombie	OTHER
+idle_jacket	Empty Jacket	zombie	OTHER
+insidebone_callus	The Callus	zombie	OTHER
+insidebone_marrowling	Marrowling	zombie	OTHER
+insidebone_setter	Setter	vindicator	OTHER
+insidebone_splinter	Splinter	zombie	OTHER
+jetty_bucket_hand	Bucket Hand	zombie	OTHER
+jetty_ember_hound	Ember Hound	wolf	OTHER
+jetty_firebreak	The Firebreak	zombie	OTHER
+jetty_hook_warden	Hook Warden	vindicator	OTHER
+kelp_strangler	Kelp Strangler	drowned	AQUATIC
+kept_light	Kept Light	skeleton	SKELETON
+kilnworld_fireman	The Fireman	wither_skeleton	SKELETON
+kilnworld_greenware	Greenware	zombie	ZOMBIE
+kilnworld_mistake	The Potter's Mistake	wither_skeleton	OTHER
+kilnworld_stoker	Stoker	skeleton	SKELETON
+lamplit_moth	The Moth	zombie	OTHER
+lamplit_oil_moth	Oil Moth	zombie	OTHER
+lamplit_outsider	Outsider	vindicator	OTHER
+lamplit_snuffer	Snuffer	zombie	OTHER
+lastreading_closing_crew	The Closing Crew	zombie	OTHER
+lastreading_counter	Counter	stray	SKELETON
+lastreading_washer	Washer	vindicator	ILLAGER
+lastreading_watchman	Watchman	zombie	ZOMBIE
+launch_minus_one	Minus One	zombie	OTHER
+launch_range_officer	Range Officer	vindicator	OTHER
+launch_spectator	Spectator	zombie	OTHER
+launch_technician	Technician	husk	OTHER
+leaflet_cutout_ewe	Cutout Ewe	sheep	OTHER
+leaflet_folded_crane	Folded Crane	parrot	OTHER
+leaflet_practice_target	Practice Target	snow_golem	OTHER
+left_backwalker	Backwalker	stray	SKELETON
+left_hander	Left-Hander	zombie	ZOMBIE
+left_surveyor	The Other Surveyor	skeleton	OTHER
+left_your_left	Your Left	vindicator	ILLAGER
+leveller	Leveller	slime	SLIME
+library_copyist	Copyist	zombie	OTHER
+library_runner	Page Runner	husk	OTHER
+library_shelver	The Shelver	zombie	OTHER
+library_warden	Stack Warden	vindicator	OTHER
+longestday_late_shadow	The Late Shadow	zombie	OTHER
+longestday_shade	Shade	husk	OTHER
+longestday_sitter	Sitter	zombie	OTHER
+longestday_steward	Steward	vindicator	OTHER
+lookingin_blink	The Blink	zombie	OTHER
+lookingin_floater	Floater	zombie	OTHER
+lookingin_lashling	Lashling	zombie	OTHER
+lookingin_lookout	Lookout	vindicator	OTHER
+lookingin_stye	Stye	zombie	OTHER
+lowtide_beachcomber	Beachcomber	zombie	OTHER
+lowtide_sidler	Sidler	zombie	OTHER
+lowtide_slack_water	Slack Water	zombie	OTHER
+lowtide_wader	Wader	vindicator	OTHER
+lung_gulper	Gulper	vindicator	ILLAGER
+lung_held_breath	The Held Breath	zombie	OTHER
+lung_tallyman	Tallyman	zombie	ZOMBIE
+lung_wheezer	Wheezer	stray	SKELETON
+margin_circler	Circler	vindicator	OTHER
+margin_red_pen	The Red Pen	zombie	OTHER
+margin_scribble	Scribble	zombie	OTHER
+margin_stickfig	Stick Figure	stray	OTHER
+marshal_banner	Marshal's Banner	zombie	ZOMBIE
+mire_king	The Mire King	slime	SLIME
+mire_king_ii	The Mire King II	slime	SLIME
+mire_prince	Mire Prince	slime	SLIME
+mire_prince_ii	Mire Prince II	slime	SLIME
+molten_wisp	Molten Wisp	blaze	NETHER
+morning_caller	Early Caller	vindicator	OTHER
+morning_gnome	Gnome	zombie	OTHER
+morning_leaver	Leaver	zombie	OTHER
+morning_paperboy	Paperboy	stray	OTHER
+morning_ten_past	Ten Past	zombie	OTHER
+negative_afterimage	Afterimage	zombie	ZOMBIE
+negative_sitter	The Sitter	vindicator	ILLAGER
+negative_strobe	Strobe	stray	SKELETON
+negative_undeveloped	The Undeveloped	zombie	OTHER
+nether_ash_marshal	Ash Marshal	wither_skeleton	SKELETON
+nether_enforcer	Bastion Enforcer	piglin_brute	PIGLIN
+nether_kiln_blaze	Kiln Blaze	blaze	NETHER
+nether_pyre_ghast	Pyre Ghast	ghast	NETHER
+nether_razorback	Razorback	hoglin	BEAST
+nether_slag_heart	Slag Heart	magma_cube	SLIME
+nether_soul_archer	Soul Archer	skeleton	SKELETON
+nether_stoker	The Stoker	blaze	NETHER
+nether_warp_stalker	Warp Stalker	enderman	ENDERMAN
+nightlight_chairshape	Clothes Chair	zombie	OTHER
+nightlight_coatshape	Hooked Coat	zombie	OTHER
+nightlight_door_coat	The Coat on the Door	zombie	OTHER
+nightlight_heap	Washing Heap	vindicator	OTHER
+numbered_census	Census Taker	vindicator	OTHER
+numbered_not_on_the_list	Not on the List	zombie	OTHER
+numbered_one_more	One More	zombie	OTHER
+numbered_spare	Spare	skeleton	OTHER
+numbered_tagged	Tagged	zombie	OTHER
+nursery_drummer	Tin Drummer	zombie	ZOMBIE
+nursery_favourite	The Favourite	zombie	OTHER
+nursery_stuffed	Stuffed Thing	zombie	ZOMBIE
+nursery_tidier	Tidier	vindicator	ILLAGER
+onebrick_clerk	Clerk of Works	vindicator	OTHER
+onebrick_gaffer	The Gaffer	zombie	OTHER
+onebrick_hodman	Hodman	zombie	OTHER
+onebrick_sweep	Sweep	stray	OTHER
+orrery_counter	Counter	zombie	ZOMBIE
+orrery_moon_left_over	The Moon Left Over	zombie	OTHER
+orrery_nudger	Nudger	skeleton	SKELETON
+orrery_remainder	Remainder	vindicator	ILLAGER
+outlook_deckchair	Deckchair	zombie	OTHER
+outlook_kite	Kite	allay	OTHER
+outlook_lifeguard	Lifeguard	vindicator	OTHER
+outlook_presenter	The Presenter	zombie	OTHER
+overgrowth_double_oak	The Double Oak	zombie	OTHER
+overgrowth_pruner	The Pruner	vindicator	ILLAGER
+overgrowth_seedcarrier	Seed Carrier	zombie	ZOMBIE
+overgrowth_twicegrown	Twice-Grown	skeleton	SKELETON
+pane_behind	The One Behind	vindicator	OTHER
+pane_lamp	Standard Lamp	zombie	OTHER
+pane_last_passer	The Last Passer-by	zombie	OTHER
+pane_shopper	Shopper	zombie	OTHER
+paper_dunes_archivist	Archivist	vindicator	ILLAGER
+paper_dunes_clerk	Clerk	zombie	ZOMBIE
+paper_dunes_misfiled	The Misfiled	zombie	OTHER
+paper_dunes_redactor	Redactor	stray	SKELETON
+patchwork_frame	The Frame	zombie	OTHER
+patchwork_patchling	Patchling	zombie	OTHER
+patchwork_pincushion	Pincushion	stray	OTHER
+patchwork_ripper	Seam Ripper	vindicator	OTHER
+piglin_guard	Piglin Guard	piglin	PIGLIN
+piglin_guard_ii	Piglin Guard II	piglin	PIGLIN
+plumb	Plumb	spider	SPIDER
+pyramid_clerk	The Clerk of Works	vindicator	OTHER
+pyramid_hauler	Hauler	zombie	OTHER
+pyramid_plummet	The Plummet	zombie	OTHER
+pyramid_roller	Stone Roller	spider	OTHER
+pyre_serpent	Pyre Serpent	magma_cube	NETHER
+ranks_far_bookend	The Far Bookend	zombie	OTHER
+ranks_kiln_dog	Kiln Dog	wolf	OTHER
+ranks_mender	The Mender	vindicator	OTHER
+ranks_risen	Standing Archer	zombie	OTHER
+ranks_unfired	Unfired	zombie	OTHER
+reef_snapper	Reef Snapper	guardian	AQUATIC
+repotted_crock	Cracked Pot	zombie	OTHER
+repotted_root_ball	The Root Ball	zombie	OTHER
+repotted_sprout	Sprout	zombie	OTHER
+repotted_tendril	Tendril	zombie	OTHER
+repotted_walker	Walker	vindicator	OTHER
+rift_anchor	Rift Anchor	zombie	ZOMBIE
+rift_blaze	Cinder Blaze	blaze	NETHER
+rift_bogged	Fen Bogged	bogged	SKELETON
+rift_burning_husk	Burning Husk	husk	ZOMBIE
+rift_curse_totem	Curse Totem	iron_golem	OTHER
+rift_dune_archer	Dune Archer	skeleton	SKELETON
+rift_guardian_gloomfen_1	The Mirelight Crone	witch	ILLAGER
+rift_guardian_gloomfen_2	The Mirelight Crone	witch	ILLAGER
+rift_guardian_gloomfen_3	The Mirelight Crone	witch	ILLAGER
+rift_guardian_gloomfen_4	The Mirelight Crone	witch	ILLAGER
+rift_guardian_gloomfen_5	The Mirelight Crone	witch	ILLAGER
+rift_guardian_rimefrost_1	The Hoarfrost Matron	stray	SKELETON
+rift_guardian_rimefrost_2	The Hoarfrost Matron	stray	SKELETON
+rift_guardian_rimefrost_3	The Hoarfrost Matron	stray	SKELETON
+rift_guardian_rimefrost_4	The Hoarfrost Matron	stray	SKELETON
+rift_guardian_rimefrost_5	The Hoarfrost Matron	stray	SKELETON
+rift_guardian_sandglass_1	The Hourkeeper	husk	ZOMBIE
+rift_guardian_sandglass_2	The Hourkeeper	husk	ZOMBIE
+rift_guardian_sandglass_3	The Hourkeeper	husk	ZOMBIE
+rift_guardian_sandglass_4	The Hourkeeper	husk	ZOMBIE
+rift_guardian_sandglass_5	The Hourkeeper	husk	ZOMBIE
+rift_guardian_scorchland_1	The Cinder Matriarch	blaze	NETHER
+rift_guardian_scorchland_2	The Cinder Matriarch	blaze	NETHER
+rift_guardian_scorchland_3	The Cinder Matriarch	blaze	NETHER
+rift_guardian_scorchland_4	The Cinder Matriarch	blaze	NETHER
+rift_guardian_scorchland_5	The Cinder Matriarch	blaze	NETHER
+rift_guardian_thornwild_1	The Briar Stag	goat	OTHER
+rift_guardian_thornwild_2	The Briar Stag	goat	OTHER
+rift_guardian_thornwild_3	The Briar Stag	goat	OTHER
+rift_guardian_thornwild_4	The Briar Stag	goat	OTHER
+rift_guardian_thornwild_5	The Briar Stag	goat	OTHER
+rift_guardian_tidewrack_1	The Brinehulk	drowned	ZOMBIE
+rift_guardian_tidewrack_2	The Brinehulk	drowned	ZOMBIE
+rift_guardian_tidewrack_3	The Brinehulk	drowned	ZOMBIE
+rift_guardian_tidewrack_4	The Brinehulk	drowned	ZOMBIE
+rift_guardian_tidewrack_5	The Brinehulk	drowned	ZOMBIE
+rift_leafbound	Leafbound	zombie	ZOMBIE
+rift_magma_cube	Cinder Cube	magma_cube	SLIME
+rift_mire_slime	Mire Slime	slime	SLIME
+rift_mirror	The Riftwalker	enderman	ENDERMAN
+rift_polar_bear	Frost Bear	polar_bear	OTHER
+rift_rimebound	Rimebound	zombie	ZOMBIE
+rift_sand_husk	Sand Husk	husk	ZOMBIE
+rift_sand_vex	Sand Vex	vex	ILLAGER
+rift_stray	Rime Stray	stray	SKELETON
+rift_thorn_spider	Thorn Spider	spider	SPIDER
+rift_tide_guardian	Tide Guardian	guardian	AQUATIC
+rift_trident_drowned	Wrack Drowned	drowned	ZOMBIE
+rift_wild_wolf	Wild Wolf	wolf	OTHER
+rift_witch	Fen Witch	witch	ILLAGER
+rift_wrack_crab	Wrack Crab	silverfish	ARTHROPOD
+riftwalker	The Riftwalker	enderman	ENDERMAN
+riftwalker_ii	The Riftwalker II	enderman	ENDERMAN
+rustsea_pilot	Pilot	zombie	ZOMBIE
+rustsea_spotter	Spotter	skeleton	SKELETON
+rustsea_strider	Strider	vindicator	ILLAGER
+rustsea_thirteenth	The Thirteenth Walker	zombie	OTHER
+saltglass_chimer	Chimer	stray	SKELETON
+saltglass_dishhead	Dishhead	vindicator	ILLAGER
+saltglass_listener	Listener	zombie	ZOMBIE
+saltglass_low_note	The Low Note	zombie	OTHER
+saltspine_eel	Saltspine Eel	guardian	AQUATIC
+seafront_bather	Bather	zombie	OTHER
+seafront_lifeguard	The Lifeguard	zombie	OTHER
+seafront_sitter	Sitter	zombie	OTHER
+seafront_warden	Beach Warden	vindicator	OTHER
+seamline_both	Both Of It	zombie	OTHER
+seamline_shear	Shear	vindicator	ILLAGER
+seamline_squeezed	Squeezed	zombie	ZOMBIE
+seamline_underhang	Underhang	stray	SKELETON
+season_almanac	The Almanac	skeleton	OTHER
+season_leaf_heap	Leaf Heap	zombie	ZOMBIE
+season_observer	The Duty Observer	pillager	ILLAGER
+season_snowcomer	Snowcomer	stray	SKELETON
+season_sunstruck	Sunstruck	husk	ZOMBIE
+second_sun	The Second Sun	phantom	UNDEAD
+siege_captain	Siege Captain	vindicator	ILLAGER
+siege_warlord	Warlord	ravager	ILLAGER
+skyreaver	Skyreaver	phantom	UNDEAD
+slag_titan	Slag Titan	iron_golem	NETHER
+slagjaw	Slagjaw	strider	NETHER
+smileplease_back_row	The Back Row	zombie	OTHER
+smileplease_blur	Blur	zombie	OTHER
+smileplease_photographer	Photographer	vindicator	OTHER
+smileplease_smiler	Smiler	zombie	OTHER
+smileplease_standin	Stand-In	zombie	OTHER
+spyhole_bystander	Bystander	zombie	OTHER
+spyhole_caller	Caller	vindicator	OTHER
+spyhole_squinter	Squinter	zombie	OTHER
+spyhole_visitor	The Visitor	zombie	OTHER
+stacked	Stacked	zombie	ZOMBIE
+static_carrier_wave	The Carrier Wave	zombie	OTHER
+static_cutter	Jump Cutter	vindicator	ILLAGER
+static_ghost	Ghost	stray	SKELETON
+static_viewer	Viewer	zombie	ZOMBIE
+steps_foreman_plumb	Foreman Plumb	zombie	OTHER
+steps_grader	The Grader	vindicator	ILLAGER
+steps_leveller	Leveller	zombie	ZOMBIE
+steps_plumbline	Plumbline	stray	SKELETON
+stone_colossus	The Stone Colossus	iron_golem	OTHER
+stone_thrall	Stone Thrall	endermite	ENDERMAN
+stoppedstorm_camper	Camper	zombie	ZOMBIE
+stoppedstorm_dripper	Dripper	skeleton	SKELETON
+stoppedstorm_forecaster	Forecaster	vindicator	ILLAGER
+stoppedstorm_last_bolt	The Last Bolt	zombie	OTHER
+storm_totem	Storm Totem	zombie	ZOMBIE
+surface_glint	Glint	stray	SKELETON
+surface_underhand	Underhand	vindicator	ILLAGER
+surface_wader	Wader	zombie	ZOMBIE
+surface_waves_back	What Waves Back	zombie	OTHER
+testcard_continuity	Continuity	zombie	OTHER
+testcard_fringe	Fringe	zombie	OTHER
+testcard_letterbox	Letterbox	vindicator	OTHER
+testcard_sitter	Sitter	zombie	OTHER
+the_understudy	The Understudy	zombie	OTHER
+thunderhoof	Thunderhoof	ravager	BEAST
+tidal_wraith	Tidal Wraith	vex	AQUATIC
+tidewalker	Tidewalker	drowned	ZOMBIE
+tribute_chest	Tribute Chest	zombie	ZOMBIE
+truenorth_filing	Filing	zombie	ZOMBIE
+truenorth_horseshoe	Horseshoe	stray	SKELETON
+truenorth_needleback	Needleback	vindicator	ILLAGER
+truenorth_true_north	True North	zombie	OTHER
+twin_footman	Footman	skeleton	SKELETON
+twin_houseguest	Houseguest	zombie	ZOMBIE
+twin_housekeeper	The Housekeeper	zombie	OTHER
+twin_valet	The Valet	wither_skeleton	SKELETON
+two_shadow	Two-Shadow	husk	ZOMBIE
+two_shadow_shadow	Shadow	husk	ZOMBIE
+underbed_bunny	Dust Bunny	zombie	OTHER
+underbed_look	The Look Under	zombie	OTHER
+underbed_stray	Odd Sock	zombie	OTHER
+underbed_tidier	Tidier	vindicator	OTHER
+undersigned_blot	Blot	zombie	OTHER
+undersigned_hand	Paper Hand	zombie	OTHER
+undersigned_namesake	Namesake	vindicator	OTHER
+undersigned_no_further_action	No Further Action	zombie	OTHER
+unlit_caller	Caller	vindicator	OTHER
+unlit_echo	Echo	zombie	OTHER
+unlit_listener	Listener	zombie	OTHER
+unlit_pickup	Someone Picks Up	zombie	OTHER
+valhalla_brother	Shield Brother	husk	OTHER
+valhalla_fallen	Fallen Fighter	zombie	OTHER
+valhalla_raven	Hall Raven	parrot	OTHER
+valhalla_snared_wolf	Snared Hunter	wolf	OTHER
+valhalla_thrice_fallen	The Thrice Fallen	zombie	OTHER
+valhalla_warden	Raven Warden	vindicator	OTHER
+voyage_bandsman	Bandsman	vindicator	OTHER
+voyage_master_at_arms	Master at Arms	vindicator	OTHER
+voyage_purser	The Purser	zombie	OTHER
+voyage_steward	Steward	zombie	OTHER
+voyage_stoker	Stoker	husk	OTHER
+welcome_cone	Cone	husk	OTHER
+welcome_gantry	The Gantry	zombie	OTHER
+welcome_hitchhiker	Hitchhiker	zombie	OTHER
+welcome_marshal	Marshal	vindicator	OTHER
+windowsill_can	The Can	zombie	OTHER
+windowsill_cutting	Cutting	zombie	OTHER
+windowsill_drip	Drip	zombie	OTHER
+windowsill_pruner	Pruner	vindicator	OTHER
+worn_baster	The Baster	wither_skeleton	SKELETON
+worn_ragdoll	Ragdoll	zombie	ZOMBIE
+worn_seamstress	The Seamstress	wither_skeleton	OTHER
+worn_unpicker	Unpicker	skeleton	SKELETON
+wyrm_segment	The Ashen Wyrm	magma_cube	SLIME

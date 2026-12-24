@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "civilcraft:pure_gardens_flatstone",
+    "civilcraft:pure_gardens_cascade_copper"
+  ],
+  "result": {
+    "id": "civilcraft:gardens_sandbag_charm",
+    "count": 1
+  },
+  "show_notification": false
+}

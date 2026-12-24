@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "civilcraft:pure_cloudless",
+    "civilcraft:pure_stormglass",
+    "civilcraft:sun_sticker"
+  ],
+  "result": {
+    "id": "civilcraft:folding_deckchair",
+    "count": 1
+  },
+  "show_notification": false
+}

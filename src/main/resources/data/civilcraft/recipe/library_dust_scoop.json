@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ABB",
+    " C ",
+    " C "
+  ],
+  "key": {
+    "A": "civilcraft:pure_library_shelfiron",
+    "B": "civilcraft:pure_library_papyrite",
+    "C": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:library_dust_scoop",
+    "count": 1
+  },
+  "show_notification": false
+}

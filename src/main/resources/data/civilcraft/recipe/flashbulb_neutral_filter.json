@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "civilcraft:pure_flashbulb_glaresilver",
+    "civilcraft:pure_flashbulb_redeye_garnet"
+  ],
+  "result": {
+    "id": "civilcraft:flashbulb_neutral_filter",
+    "count": 1
+  },
+  "show_notification": false
+}

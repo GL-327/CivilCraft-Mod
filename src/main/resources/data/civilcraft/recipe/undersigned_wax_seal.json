@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "civilcraft:pure_undersigned_loopgold",
+    "civilcraft:pure_undersigned_endmark"
+  ],
+  "result": {
+    "id": "civilcraft:undersigned_wax_seal",
+    "count": 1
+  },
+  "show_notification": false
+}

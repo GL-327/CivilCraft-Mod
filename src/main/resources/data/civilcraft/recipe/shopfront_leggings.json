@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "AAA",
+    "ABA",
+    "A A"
+  ],
+  "key": {
+    "A": "civilcraft:pure_gleam",
+    "B": "civilcraft:pure_tain"
+  },
+  "result": {
+    "id": "civilcraft:shopfront_leggings",
+    "count": 1
+  },
+  "show_notification": false
+}

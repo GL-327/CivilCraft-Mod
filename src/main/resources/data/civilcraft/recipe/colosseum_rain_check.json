@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "civilcraft:pure_colosseum_frankiron",
+    "civilcraft:pure_colosseum_hinge_copper",
+    "civilcraft:colosseum_bill"
+  ],
+  "result": {
+    "id": "civilcraft:colosseum_rain_check",
+    "count": 1
+  },
+  "show_notification": false
+}

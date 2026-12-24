@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "civilcraft:pure_pair_copper",
+    "civilcraft:pure_dial_tone"
+  ],
+  "result": {
+    "id": "civilcraft:priority_ticket",
+    "count": 1
+  },
+  "show_notification": false
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:wheat_seeds",
+    "minecraft:dirt"
+  ],
+  "result": {
+    "id": "civilcraft:worm_bait",
+    "count": 8
+  },
+  "show_notification": false
+}

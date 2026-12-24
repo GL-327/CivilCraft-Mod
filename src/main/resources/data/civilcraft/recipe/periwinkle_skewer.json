@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:cod",
+    "minecraft:stick",
+    "civilcraft:raw_shellite"
+  ],
+  "result": {
+    "id": "civilcraft:periwinkle_skewer",
+    "count": 2
+  },
+  "show_notification": false
+}

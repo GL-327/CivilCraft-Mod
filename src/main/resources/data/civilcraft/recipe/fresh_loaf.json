@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:wheat",
+    "minecraft:sugar",
+    "civilcraft:raw_kettle_tin"
+  ],
+  "result": {
+    "id": "civilcraft:fresh_loaf",
+    "count": 2
+  },
+  "show_notification": false
+}

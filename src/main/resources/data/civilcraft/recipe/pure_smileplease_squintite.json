@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "civilcraft:raw_smileplease_squintite",
+    "civilcraft:raw_smileplease_squintite",
+    "civilcraft:raw_smileplease_squintite",
+    "civilcraft:raw_smileplease_squintite"
+  ],
+  "result": {
+    "id": "civilcraft:pure_smileplease_squintite",
+    "count": 1
+  },
+  "show_notification": false
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:honey_bottle",
+    "minecraft:dried_kelp",
+    "civilcraft:raw_lamplit_wickstone"
+  ],
+  "result": {
+    "id": "civilcraft:lamplit_night_tea",
+    "count": 2
+  },
+  "show_notification": false
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ABA",
+    " C ",
+    " C "
+  ],
+  "key": {
+    "A": "civilcraft:pure_testcard_magentine",
+    "B": "civilcraft:pure_testcard_greyscale_iron",
+    "C": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:testcard_bar_pick",
+    "count": 1
+  },
+  "show_notification": false
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " A ",
+    "BAC",
+    " D "
+  ],
+  "key": {
+    "A": "civilcraft:pure_undersigned_fibrestone",
+    "B": "civilcraft:pure_undersigned_loopgold",
+    "C": "civilcraft:pure_undersigned_endmark",
+    "D": "civilcraft:undersigned_dot"
+  },
+  "result": {
+    "id": "civilcraft:undersigned_flourish",
+    "count": 1
+  },
+  "show_notification": false
+}

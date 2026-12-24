@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ABC",
+    " D "
+  ],
+  "key": {
+    "A": "civilcraft:pure_unlit_ringback",
+    "B": "civilcraft:pure_unlit_murmurite",
+    "C": "civilcraft:pure_unlit_hearsilver",
+    "D": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:unlit_hush_pin",
+    "count": 1
+  },
+  "show_notification": false
+}

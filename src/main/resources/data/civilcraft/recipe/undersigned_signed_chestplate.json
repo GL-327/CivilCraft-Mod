@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ABA",
+    "AAA",
+    "AAC"
+  ],
+  "key": {
+    "A": "civilcraft:pure_undersigned_inkrun",
+    "B": "civilcraft:pure_undersigned_fibrestone",
+    "C": "civilcraft:pure_undersigned_loopgold"
+  },
+  "result": {
+    "id": "civilcraft:undersigned_signed_chestplate",
+    "count": 1
+  },
+  "show_notification": false
+}

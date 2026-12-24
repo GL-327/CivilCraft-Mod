@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:bread",
+    "minecraft:cooked_porkchop",
+    "civilcraft:raw_fireclay"
+  ],
+  "result": {
+    "id": "civilcraft:doorstep_roll",
+    "count": 2
+  },
+  "show_notification": false
+}

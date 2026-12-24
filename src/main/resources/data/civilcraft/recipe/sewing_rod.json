@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "  A",
+    " AB",
+    "C D"
+  ],
+  "key": {
+    "A": "civilcraft:pure_thimble_tin",
+    "B": "minecraft:stick",
+    "C": "civilcraft:pure_selvage",
+    "D": "minecraft:string"
+  },
+  "result": {
+    "id": "civilcraft:sewing_rod",
+    "count": 1
+  },
+  "show_notification": false
+}

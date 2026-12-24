@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "civilcraft:pure_library_shelfiron",
+    "civilcraft:pure_library_ashless_gold"
+  ],
+  "result": {
+    "id": "civilcraft:library_bookmark",
+    "count": 1
+  },
+  "show_notification": false
+}

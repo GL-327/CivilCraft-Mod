@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "civilcraft:pure_dayb_grout_silver",
+    "civilcraft:pure_dayb_noon_gold"
+  ],
+  "result": {
+    "id": "civilcraft:dayb_signet",
+    "count": 1
+  },
+  "show_notification": false
+}

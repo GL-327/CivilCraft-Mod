@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:bread",
+    "minecraft:egg",
+    "civilcraft:raw_longestday_sarsenite"
+  ],
+  "result": {
+    "id": "civilcraft:longestday_sandwich",
+    "count": 2
+  },
+  "show_notification": false
+}

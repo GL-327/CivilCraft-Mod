@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ABB",
+    " C ",
+    " C "
+  ],
+  "key": {
+    "A": "civilcraft:pure_repotted_rootbone",
+    "B": "civilcraft:pure_repotted_sherdstone",
+    "C": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:repotted_pot_spade",
+    "count": 1
+  },
+  "show_notification": false
+}

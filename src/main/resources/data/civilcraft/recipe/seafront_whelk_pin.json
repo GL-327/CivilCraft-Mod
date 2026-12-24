@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ABC",
+    " D "
+  ],
+  "key": {
+    "A": "civilcraft:pure_seafront_soakstone",
+    "B": "civilcraft:pure_seafront_dripiron",
+    "C": "civilcraft:pure_seafront_pierbrass",
+    "D": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:seafront_whelk_pin",
+    "count": 1
+  },
+  "show_notification": false
+}

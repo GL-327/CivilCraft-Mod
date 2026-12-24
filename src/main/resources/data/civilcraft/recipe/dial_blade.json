@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " A ",
+    "BAC",
+    " D "
+  ],
+  "key": {
+    "A": "civilcraft:pure_pair_copper",
+    "B": "civilcraft:pure_bakelite",
+    "C": "civilcraft:pure_dial_tone",
+    "D": "civilcraft:coiled_cord"
+  },
+  "result": {
+    "id": "civilcraft:dial_blade",
+    "count": 1
+  },
+  "show_notification": false
+}

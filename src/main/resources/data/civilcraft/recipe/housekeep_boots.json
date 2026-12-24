@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ABA",
+    "A A"
+  ],
+  "key": {
+    "A": "civilcraft:pure_twinsilver",
+    "B": "civilcraft:pure_warmstone"
+  },
+  "result": {
+    "id": "civilcraft:housekeep_boots",
+    "count": 1
+  },
+  "show_notification": false
+}

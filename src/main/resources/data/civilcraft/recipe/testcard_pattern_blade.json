@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " A ",
+    "BAC",
+    " D "
+  ],
+  "key": {
+    "A": "civilcraft:pure_testcard_greyscale_iron",
+    "B": "civilcraft:pure_testcard_toneglass",
+    "C": "civilcraft:pure_testcard_gridsilver",
+    "D": "civilcraft:testcard_cue_card"
+  },
+  "result": {
+    "id": "civilcraft:testcard_pattern_blade",
+    "count": 1
+  },
+  "show_notification": false
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "civilcraft:pure_nightlight_shapestone",
+    "civilcraft:pure_nightlight_plugsilver",
+    "civilcraft:nightlight_hat"
+  ],
+  "result": {
+    "id": "civilcraft:nightlight_flat_key",
+    "count": 1
+  },
+  "show_notification": false
+}

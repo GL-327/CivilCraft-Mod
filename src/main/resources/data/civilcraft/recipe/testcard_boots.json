@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ABA",
+    "ACA"
+  ],
+  "key": {
+    "A": "civilcraft:pure_testcard_magentine",
+    "B": "civilcraft:pure_testcard_greyscale_iron",
+    "C": "civilcraft:pure_testcard_toneglass"
+  },
+  "result": {
+    "id": "civilcraft:testcard_boots",
+    "count": 1
+  },
+  "show_notification": false
+}

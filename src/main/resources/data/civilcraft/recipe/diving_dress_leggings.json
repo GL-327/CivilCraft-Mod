@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "AAA",
+    "ABA",
+    "A A"
+  ],
+  "key": {
+    "A": "civilcraft:pure_brinestone",
+    "B": "civilcraft:pure_hullrust"
+  },
+  "result": {
+    "id": "civilcraft:diving_dress_leggings",
+    "count": 1
+  },
+  "show_notification": false
+}

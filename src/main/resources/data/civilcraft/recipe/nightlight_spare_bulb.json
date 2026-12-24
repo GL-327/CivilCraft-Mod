@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "civilcraft:pure_nightlight_hookbrass",
+    "civilcraft:pure_nightlight_plugsilver"
+  ],
+  "result": {
+    "id": "civilcraft:nightlight_spare_bulb",
+    "count": 1
+  },
+  "show_notification": false
+}

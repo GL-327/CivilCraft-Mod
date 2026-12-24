@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:glow_berries",
+    "minecraft:honey_bottle",
+    "civilcraft:raw_gardens_trellisite"
+  ],
+  "result": {
+    "id": "civilcraft:gardens_mist_pear",
+    "count": 2
+  },
+  "show_notification": false
+}

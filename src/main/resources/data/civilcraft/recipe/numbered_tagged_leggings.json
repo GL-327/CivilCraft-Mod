@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "AAA",
+    "ABA",
+    "ACA"
+  ],
+  "key": {
+    "A": "civilcraft:pure_numbered_tallystone",
+    "B": "civilcraft:pure_numbered_notchiron",
+    "C": "civilcraft:pure_numbered_surplite"
+  },
+  "result": {
+    "id": "civilcraft:numbered_tagged_leggings",
+    "count": 1
+  },
+  "show_notification": false
+}

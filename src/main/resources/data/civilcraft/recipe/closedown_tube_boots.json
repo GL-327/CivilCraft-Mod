@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ABA",
+    "ACA"
+  ],
+  "key": {
+    "A": "civilcraft:pure_closedown_dotsilver",
+    "B": "civilcraft:pure_closedown_burnstone",
+    "C": "civilcraft:pure_closedown_humcopper"
+  },
+  "result": {
+    "id": "civilcraft:closedown_tube_boots",
+    "count": 1
+  },
+  "show_notification": false
+}

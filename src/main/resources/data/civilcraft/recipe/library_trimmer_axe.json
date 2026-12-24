@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "AB",
+    "AC",
+    " C"
+  ],
+  "key": {
+    "A": "civilcraft:pure_library_papyrite",
+    "B": "civilcraft:pure_library_shelfiron",
+    "C": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:library_trimmer_axe",
+    "count": 1
+  },
+  "show_notification": false
+}

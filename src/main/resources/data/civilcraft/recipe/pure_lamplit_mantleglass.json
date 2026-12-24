@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "civilcraft:raw_lamplit_mantleglass",
+    "civilcraft:raw_lamplit_mantleglass",
+    "civilcraft:raw_lamplit_mantleglass",
+    "civilcraft:raw_lamplit_mantleglass"
+  ],
+  "result": {
+    "id": "civilcraft:pure_lamplit_mantleglass",
+    "count": 1
+  },
+  "show_notification": false
+}

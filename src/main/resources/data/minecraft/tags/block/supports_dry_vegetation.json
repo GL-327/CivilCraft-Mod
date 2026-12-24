@@ -1,0 +1,18 @@
+{
+	"replace": false,
+	"values": [
+		"civilcraft:bisque",
+		"civilcraft:bleached_reef",
+		"civilcraft:brine_crust",
+		"civilcraft:dust_floor",
+		"civilcraft:flight_black_sand",
+		"civilcraft:flight_sand",
+		"civilcraft:flight_shade",
+		"civilcraft:flight_shaft",
+		"civilcraft:flight_wet",
+		"civilcraft:pyramid_chalk",
+		"civilcraft:pyramid_sand",
+		"civilcraft:seabed_silt",
+		"civilcraft:tide_silt"
+	]
+}

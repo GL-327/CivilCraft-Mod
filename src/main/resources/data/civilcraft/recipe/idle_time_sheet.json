@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "civilcraft:pure_idle_bucket",
+    "civilcraft:pure_idle_brass"
+  ],
+  "result": {
+    "id": "civilcraft:idle_time_sheet",
+    "count": 1
+  },
+  "show_notification": false
+}

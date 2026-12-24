@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "civilcraft:enchanted_redstone",
+    "minecraft:glass_pane",
+    "minecraft:polished_deepslate",
+    "civilcraft:ring_cable",
+    "civilcraft:aperture_leaf"
+  ],
+  "result": {
+    "id": "civilcraft:computer_desk",
+    "count": 1
+  },
+  "show_notification": false
+}

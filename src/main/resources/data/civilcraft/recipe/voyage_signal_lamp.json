@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ABB",
+    "BCB",
+    "DB "
+  ],
+  "key": {
+    "A": "civilcraft:pure_voyage_saloon_silver",
+    "B": "civilcraft:pure_voyage_rivetite",
+    "C": "civilcraft:pure_voyage_portglass",
+    "D": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:voyage_signal_lamp",
+    "count": 1
+  },
+  "show_notification": false
+}

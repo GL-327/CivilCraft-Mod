@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:bread",
+    "minecraft:sugar",
+    "civilcraft:raw_smileplease_shutterbrass"
+  ],
+  "result": {
+    "id": "civilcraft:smileplease_picnic_roll",
+    "count": 2
+  },
+  "show_notification": false
+}

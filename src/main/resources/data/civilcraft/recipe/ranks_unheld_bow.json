@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " AB",
+    "C D",
+    " AE"
+  ],
+  "key": {
+    "A": "civilcraft:pure_ranks_rankstone",
+    "B": "civilcraft:pure_ranks_glazecopper",
+    "C": "civilcraft:pure_ranks_feltsilver",
+    "D": "minecraft:string",
+    "E": "civilcraft:ranks_trigger"
+  },
+  "result": {
+    "id": "civilcraft:ranks_unheld_bow",
+    "count": 1
+  },
+  "show_notification": false
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "civilcraft:pure_feedstone",
+    "civilcraft:pure_limescale"
+  ],
+  "result": {
+    "id": "civilcraft:seed_packet",
+    "count": 1
+  },
+  "show_notification": false
+}

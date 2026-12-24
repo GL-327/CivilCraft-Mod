@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "AB",
+    "AC",
+    " C"
+  ],
+  "key": {
+    "A": "civilcraft:pure_gardens_trellisite",
+    "B": "civilcraft:pure_gardens_mistsilver",
+    "C": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:gardens_billhook",
+    "count": 1
+  },
+  "show_notification": false
+}

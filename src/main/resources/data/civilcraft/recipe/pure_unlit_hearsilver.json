@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "civilcraft:raw_unlit_hearsilver",
+    "civilcraft:raw_unlit_hearsilver",
+    "civilcraft:raw_unlit_hearsilver",
+    "civilcraft:raw_unlit_hearsilver"
+  ],
+  "result": {
+    "id": "civilcraft:pure_unlit_hearsilver",
+    "count": 1
+  },
+  "show_notification": false
+}

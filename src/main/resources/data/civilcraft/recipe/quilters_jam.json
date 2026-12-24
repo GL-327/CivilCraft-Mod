@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:sweet_berries",
+    "minecraft:glass_bottle",
+    "civilcraft:raw_thimble_tin"
+  ],
+  "result": {
+    "id": "civilcraft:quilters_jam",
+    "count": 2
+  },
+  "show_notification": false
+}

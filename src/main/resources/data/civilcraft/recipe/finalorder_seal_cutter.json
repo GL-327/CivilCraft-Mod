@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " A ",
+    "BAC",
+    " D "
+  ],
+  "key": {
+    "A": "civilcraft:pure_finalorder_tapegold",
+    "B": "civilcraft:pure_finalorder_sandbag_clay",
+    "C": "civilcraft:pure_finalorder_wrapglass",
+    "D": "civilcraft:finalorder_flourish"
+  },
+  "result": {
+    "id": "civilcraft:finalorder_seal_cutter",
+    "count": 1
+  },
+  "show_notification": false
+}

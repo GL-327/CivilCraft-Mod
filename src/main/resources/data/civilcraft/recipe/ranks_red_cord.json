@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "civilcraft:pure_ranks_rankstone",
+    "civilcraft:pure_ranks_glazecopper"
+  ],
+  "result": {
+    "id": "civilcraft:ranks_red_cord",
+    "count": 1
+  },
+  "show_notification": false
+}

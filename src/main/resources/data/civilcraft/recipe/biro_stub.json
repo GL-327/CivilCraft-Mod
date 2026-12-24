@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "civilcraft:pure_staple_steel",
+    "civilcraft:pure_eraser_gum",
+    "civilcraft:red_pen_nib"
+  ],
+  "result": {
+    "id": "civilcraft:biro_stub",
+    "count": 1
+  },
+  "show_notification": false
+}

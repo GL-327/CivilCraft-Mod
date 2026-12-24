@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ABA",
+    "AAA",
+    "AAC"
+  ],
+  "key": {
+    "A": "civilcraft:pure_sunbleach",
+    "B": "civilcraft:pure_cloudless",
+    "C": "civilcraft:pure_sunspot"
+  },
+  "result": {
+    "id": "civilcraft:deckchair_chestplate",
+    "count": 1
+  },
+  "show_notification": false
+}

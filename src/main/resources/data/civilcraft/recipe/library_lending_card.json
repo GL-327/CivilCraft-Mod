@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "civilcraft:pure_library_shelfiron",
+    "civilcraft:pure_library_ashless_gold",
+    "civilcraft:library_index_card"
+  ],
+  "result": {
+    "id": "civilcraft:library_lending_card",
+    "count": 1
+  },
+  "show_notification": false
+}

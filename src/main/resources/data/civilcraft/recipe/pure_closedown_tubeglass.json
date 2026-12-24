@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "civilcraft:raw_closedown_tubeglass",
+    "civilcraft:raw_closedown_tubeglass",
+    "civilcraft:raw_closedown_tubeglass",
+    "civilcraft:raw_closedown_tubeglass"
+  ],
+  "result": {
+    "id": "civilcraft:pure_closedown_tubeglass",
+    "count": 1
+  },
+  "show_notification": false
+}

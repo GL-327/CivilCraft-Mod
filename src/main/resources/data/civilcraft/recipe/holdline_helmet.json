@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "AAA",
+    "ABA"
+  ],
+  "key": {
+    "A": "civilcraft:pure_carbon_grain",
+    "B": "civilcraft:pure_pair_copper"
+  },
+  "result": {
+    "id": "civilcraft:holdline_helmet",
+    "count": 1
+  },
+  "show_notification": false
+}

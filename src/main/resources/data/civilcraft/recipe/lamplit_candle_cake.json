@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:bread",
+    "minecraft:candle",
+    "civilcraft:raw_lamplit_wickstone"
+  ],
+  "result": {
+    "id": "civilcraft:lamplit_candle_cake",
+    "count": 2
+  },
+  "show_notification": false
+}

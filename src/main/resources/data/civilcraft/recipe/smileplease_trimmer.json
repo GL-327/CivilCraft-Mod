@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "AB",
+    "AC",
+    " C"
+  ],
+  "key": {
+    "A": "civilcraft:pure_smileplease_shutterbrass",
+    "B": "civilcraft:pure_smileplease_smilestone",
+    "C": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:smileplease_trimmer",
+    "count": 1
+  },
+  "show_notification": false
+}

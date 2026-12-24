@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ABA",
+    "CDE"
+  ],
+  "key": {
+    "A": "civilcraft:deep_residue",
+    "B": "civilcraft:sculk_tendon",
+    "C": "minecraft:netherite_ingot",
+    "D": "civilcraft:deepsworn_core",
+    "E": "civilcraft:refined_diamond"
+  },
+  "result": {
+    "id": "civilcraft:echoplate_boots",
+    "count": 1
+  },
+  "show_notification": false
+}

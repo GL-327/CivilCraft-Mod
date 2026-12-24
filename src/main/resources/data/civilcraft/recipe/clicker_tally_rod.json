@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ABB",
+    "BCB",
+    "DB "
+  ],
+  "key": {
+    "A": "civilcraft:pure_clicker_zeroth",
+    "B": "civilcraft:pure_clicker_ninesilver",
+    "C": "civilcraft:pure_clicker_clickbrass",
+    "D": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:clicker_tally_rod",
+    "count": 1
+  },
+  "show_notification": false
+}

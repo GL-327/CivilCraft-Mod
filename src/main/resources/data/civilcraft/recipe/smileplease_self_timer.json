@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "civilcraft:pure_smileplease_smilestone",
+    "civilcraft:pure_smileplease_squintite",
+    "civilcraft:smileplease_blurred_print"
+  ],
+  "result": {
+    "id": "civilcraft:smileplease_self_timer",
+    "count": 1
+  },
+  "show_notification": false
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " A ",
+    "BAC",
+    " D "
+  ],
+  "key": {
+    "A": "civilcraft:pure_smileplease_smilestone",
+    "B": "civilcraft:pure_smileplease_posegold",
+    "C": "civilcraft:pure_smileplease_squintite",
+    "D": "civilcraft:smileplease_blurred_print"
+  },
+  "result": {
+    "id": "civilcraft:smileplease_cane",
+    "count": 1
+  },
+  "show_notification": false
+}

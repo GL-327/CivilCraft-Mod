@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " AB",
+    "CD ",
+    "D  "
+  ],
+  "key": {
+    "A": "civilcraft:pure_closedown_burnstone",
+    "B": "civilcraft:pure_closedown_dotsilver",
+    "C": "civilcraft:pure_closedown_humcopper",
+    "D": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:closedown_rabbit_ears",
+    "count": 1
+  },
+  "show_notification": false
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " A ",
+    "BAC",
+    " D "
+  ],
+  "key": {
+    "A": "civilcraft:pure_selvage",
+    "B": "civilcraft:pure_buttonstone",
+    "C": "civilcraft:pure_goldwork",
+    "D": "civilcraft:last_square"
+  },
+  "result": {
+    "id": "civilcraft:cutting_shears",
+    "count": 1
+  },
+  "show_notification": false
+}

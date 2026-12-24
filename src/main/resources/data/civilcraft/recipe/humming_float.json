@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "civilcraft:quill_float",
+    "civilcraft:static_trout"
+  ],
+  "result": {
+    "id": "civilcraft:humming_float",
+    "count": 1
+  },
+  "show_notification": false
+}

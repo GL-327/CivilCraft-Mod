@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:wheat",
+    "minecraft:honey_bottle",
+    "civilcraft:raw_dayb_tesserite"
+  ],
+  "result": {
+    "id": "civilcraft:dayb_loaf",
+    "count": 2
+  },
+  "show_notification": false
+}

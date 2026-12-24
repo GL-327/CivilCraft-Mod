@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "civilcraft:pure_insidebone_haemgold",
+    "civilcraft:pure_insidebone_knitglass"
+  ],
+  "result": {
+    "id": "civilcraft:insidebone_loose_tooth",
+    "count": 1
+  },
+  "show_notification": false
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ABB",
+    " C ",
+    " C "
+  ],
+  "key": {
+    "A": "civilcraft:pure_tain",
+    "B": "civilcraft:pure_gleam",
+    "C": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:putty_spade",
+    "count": 1
+  },
+  "show_notification": false
+}

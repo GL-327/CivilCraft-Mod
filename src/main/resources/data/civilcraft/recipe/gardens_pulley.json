@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "civilcraft:pure_gardens_mistsilver",
+    "civilcraft:pure_gardens_cascade_copper",
+    "civilcraft:gardens_cue_sheet"
+  ],
+  "result": {
+    "id": "civilcraft:gardens_pulley",
+    "count": 1
+  },
+  "show_notification": false
+}

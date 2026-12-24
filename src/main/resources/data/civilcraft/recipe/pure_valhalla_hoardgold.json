@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "civilcraft:raw_valhalla_hoardgold",
+    "civilcraft:raw_valhalla_hoardgold",
+    "civilcraft:raw_valhalla_hoardgold",
+    "civilcraft:raw_valhalla_hoardgold"
+  ],
+  "result": {
+    "id": "civilcraft:pure_valhalla_hoardgold",
+    "count": 1
+  },
+  "show_notification": false
+}

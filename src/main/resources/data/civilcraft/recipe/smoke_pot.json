@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:clay_ball",
+    "civilcraft:tar_pitch",
+    "minecraft:charcoal"
+  ],
+  "result": {
+    "id": "civilcraft:smoke_pot",
+    "count": 1
+  },
+  "show_notification": false
+}

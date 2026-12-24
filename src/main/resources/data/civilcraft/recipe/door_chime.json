@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "civilcraft:pure_bevelite",
+    "civilcraft:pure_ghosting"
+  ],
+  "result": {
+    "id": "civilcraft:door_chime",
+    "count": 1
+  },
+  "show_notification": false
+}

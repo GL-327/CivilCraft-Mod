@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "civilcraft:pure_testcard_greyscale_iron",
+    "civilcraft:pure_testcard_gridsilver",
+    "civilcraft:testcard_cue_card"
+  ],
+  "result": {
+    "id": "civilcraft:testcard_cut_back",
+    "count": 1
+  },
+  "show_notification": false
+}

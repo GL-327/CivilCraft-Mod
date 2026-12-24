@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ABC",
+    " D ",
+    " E "
+  ],
+  "key": {
+    "A": "civilcraft:spent_heat_sink",
+    "B": "civilcraft:late_issue_plating",
+    "C": "civilcraft:vent_coil",
+    "D": "civilcraft:charged_capacitor",
+    "E": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:sinkhead_mace",
+    "count": 1
+  },
+  "show_notification": false
+}

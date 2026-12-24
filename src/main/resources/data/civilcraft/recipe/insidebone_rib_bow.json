@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " AB",
+    "C D",
+    " AE"
+  ],
+  "key": {
+    "A": "civilcraft:pure_insidebone_trabecite",
+    "B": "civilcraft:pure_insidebone_splintstone",
+    "C": "civilcraft:pure_insidebone_haemgold",
+    "D": "minecraft:string",
+    "E": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:insidebone_rib_bow",
+    "count": 1
+  },
+  "show_notification": false
+}

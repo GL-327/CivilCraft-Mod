@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "civilcraft:pure_unlit_ringback",
+    "civilcraft:pure_unlit_hushgold",
+    "civilcraft:unlit_receiver"
+  ],
+  "result": {
+    "id": "civilcraft:unlit_hand_bell",
+    "count": 1
+  },
+  "show_notification": false
+}

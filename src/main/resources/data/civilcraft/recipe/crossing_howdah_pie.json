@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:wheat",
+    "civilcraft:raw_crossing_blister_tin"
+  ],
+  "result": {
+    "id": "civilcraft:crossing_howdah_pie",
+    "count": 2
+  },
+  "show_notification": false
+}

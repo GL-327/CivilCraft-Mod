@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "civilcraft:raw_gloss",
+    "civilcraft:raw_gloss",
+    "civilcraft:raw_gloss",
+    "civilcraft:raw_gloss"
+  ],
+  "result": {
+    "id": "civilcraft:pure_gloss",
+    "count": 1
+  },
+  "show_notification": false
+}

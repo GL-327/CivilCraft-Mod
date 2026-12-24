@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:bread",
+    "minecraft:bone_meal",
+    "civilcraft:raw_underbed_dustlode"
+  ],
+  "result": {
+    "id": "civilcraft:underbed_crust",
+    "count": 2
+  },
+  "show_notification": false
+}

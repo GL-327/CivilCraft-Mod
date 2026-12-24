@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:sugar",
+    "minecraft:glass_bottle",
+    "civilcraft:raw_nightlight_nightglass"
+  ],
+  "result": {
+    "id": "civilcraft:nightlight_warm_milk",
+    "count": 2
+  },
+  "show_notification": false
+}

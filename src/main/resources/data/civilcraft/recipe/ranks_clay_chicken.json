@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:chicken",
+    "civilcraft:raw_ranks_loessite"
+  ],
+  "result": {
+    "id": "civilcraft:ranks_clay_chicken",
+    "count": 2
+  },
+  "show_notification": false
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:honey_bottle",
+    "minecraft:wheat",
+    "civilcraft:raw_valhalla_bogiron"
+  ],
+  "result": {
+    "id": "civilcraft:valhalla_mead",
+    "count": 2
+  },
+  "show_notification": false
+}

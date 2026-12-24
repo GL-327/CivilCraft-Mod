@@ -1,0 +1,50 @@
+# gradle
+.gradle/
+build/
+out/
+classes/
+
+# ide
+.idea/
+*.iml
+*.ipr
+*.iws
+*.launch
+.settings/
+.vscode/
+bin/
+.classpath
+.project
+
+# os
+*.DS_Store
+Thumbs.db
+
+# fabric
+/run/
+
+# java
+hs_err_*.log
+replay_*.log
+*.hprof
+*.jfr
+
+# structure tool output and caches
+/structures/renders/
+/structures/exports/
+__pycache__/
+.pytest_cache/
+
+# written by tests and dev runs
+/config/
+/logs/
+
+# python
+**/__pycache__/
+*.pyc
+
+# alternate build folders
+build-alt/
+build-alt.lock/
+build-copies/
+build-copies.lock/

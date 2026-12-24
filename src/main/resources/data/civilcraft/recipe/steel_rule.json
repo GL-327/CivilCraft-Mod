@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " A ",
+    "BAC",
+    " D "
+  ],
+  "key": {
+    "A": "civilcraft:pure_staple_steel",
+    "B": "civilcraft:pure_biro_ink",
+    "C": "civilcraft:pure_eraser_gum",
+    "D": "civilcraft:red_pen_nib"
+  },
+  "result": {
+    "id": "civilcraft:steel_rule",
+    "count": 1
+  },
+  "show_notification": false
+}

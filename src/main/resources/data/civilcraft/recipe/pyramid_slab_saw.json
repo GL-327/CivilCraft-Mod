@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " A ",
+    "BAC",
+    " D "
+  ],
+  "key": {
+    "A": "civilcraft:pure_pyramid_rampstone",
+    "B": "civilcraft:pure_pyramid_casing_silver",
+    "C": "civilcraft:pure_pyramid_haulcopper",
+    "D": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:pyramid_slab_saw",
+    "count": 1
+  },
+  "show_notification": false
+}

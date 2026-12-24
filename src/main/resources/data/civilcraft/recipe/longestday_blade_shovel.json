@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ABB",
+    " C ",
+    " C "
+  ],
+  "key": {
+    "A": "civilcraft:pure_longestday_meadowsilver",
+    "B": "civilcraft:pure_longestday_sarsenite",
+    "C": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:longestday_blade_shovel",
+    "count": 1
+  },
+  "show_notification": false
+}

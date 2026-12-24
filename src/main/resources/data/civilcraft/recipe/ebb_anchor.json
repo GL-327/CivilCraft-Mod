@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ABC",
+    " D ",
+    " E "
+  ],
+  "key": {
+    "A": "civilcraft:pure_ambergris",
+    "B": "civilcraft:pure_kelpglass",
+    "C": "civilcraft:pure_lowlight",
+    "D": "civilcraft:slack_clapper",
+    "E": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:ebb_anchor",
+    "count": 1
+  },
+  "show_notification": false
+}

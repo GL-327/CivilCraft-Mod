@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "civilcraft:raw_spyhole_chainbrass",
+    "civilcraft:raw_spyhole_chainbrass",
+    "civilcraft:raw_spyhole_chainbrass",
+    "civilcraft:raw_spyhole_chainbrass"
+  ],
+  "result": {
+    "id": "civilcraft:pure_spyhole_chainbrass",
+    "count": 1
+  },
+  "show_notification": false
+}

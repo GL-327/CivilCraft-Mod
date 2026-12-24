@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "civilcraft:pure_crossing_cliffcopper",
+    "civilcraft:pure_crossing_tuskstone"
+  ],
+  "result": {
+    "id": "civilcraft:crossing_blister",
+    "count": 1
+  },
+  "show_notification": false
+}

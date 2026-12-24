@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "civilcraft:pure_fallenoff_swarfstone",
+    "civilcraft:pure_fallenoff_stripgold",
+    "civilcraft:fallenoff_spare_part"
+  ],
+  "result": {
+    "id": "civilcraft:fallenoff_spanner",
+    "count": 1
+  },
+  "show_notification": false
+}

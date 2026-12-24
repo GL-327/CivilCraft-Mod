@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " A ",
+    "BAC",
+    " D "
+  ],
+  "key": {
+    "A": "civilcraft:pure_library_shelfiron",
+    "B": "civilcraft:pure_library_tagsilver",
+    "C": "civilcraft:pure_library_ashless_gold",
+    "D": "civilcraft:library_index_card"
+  },
+  "result": {
+    "id": "civilcraft:library_paper_knife",
+    "count": 1
+  },
+  "show_notification": false
+}

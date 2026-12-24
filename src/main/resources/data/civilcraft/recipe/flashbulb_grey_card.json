@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "civilcraft:pure_flashbulb_shadowslate",
+    "civilcraft:pure_flashbulb_redeye_garnet",
+    "civilcraft:flashbulb_red_lens"
+  ],
+  "result": {
+    "id": "civilcraft:flashbulb_grey_card",
+    "count": 1
+  },
+  "show_notification": false
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " AB",
+    "CD ",
+    "D  "
+  ],
+  "key": {
+    "A": "civilcraft:pure_kelpglass",
+    "B": "civilcraft:pure_shellite",
+    "C": "civilcraft:pure_ambergris",
+    "D": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:boathook",
+    "count": 1
+  },
+  "show_notification": false
+}

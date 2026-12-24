@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "civilcraft:pure_clicker_clickbrass",
+    "civilcraft:pure_clicker_carry_stone",
+    "civilcraft:clicker_carry_wheel"
+  ],
+  "result": {
+    "id": "civilcraft:clicker_reset_knob",
+    "count": 1
+  },
+  "show_notification": false
+}

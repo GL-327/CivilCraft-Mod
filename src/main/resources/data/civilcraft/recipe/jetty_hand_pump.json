@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ABB",
+    "BCB",
+    "DB "
+  ],
+  "key": {
+    "A": "civilcraft:pure_jetty_gablecopper",
+    "B": "civilcraft:pure_jetty_ovenstone",
+    "C": "civilcraft:pure_jetty_sparkgold",
+    "D": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:jetty_hand_pump",
+    "count": 1
+  },
+  "show_notification": false
+}

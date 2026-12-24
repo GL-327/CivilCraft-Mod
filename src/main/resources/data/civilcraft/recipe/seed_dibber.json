@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " AB",
+    "CD ",
+    "D  "
+  ],
+  "key": {
+    "A": "civilcraft:pure_greenglaze",
+    "B": "civilcraft:pure_potsherd",
+    "C": "civilcraft:pure_feedstone",
+    "D": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:seed_dibber",
+    "count": 1
+  },
+  "show_notification": false
+}

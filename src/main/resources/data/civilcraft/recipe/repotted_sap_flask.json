@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:glass_bottle",
+    "minecraft:short_grass",
+    "civilcraft:raw_repotted_sherdstone"
+  ],
+  "result": {
+    "id": "civilcraft:repotted_sap_flask",
+    "count": 2
+  },
+  "show_notification": false
+}

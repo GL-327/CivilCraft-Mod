@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:wheat",
+    "civilcraft:raw_flight_barbsilver"
+  ],
+  "result": {
+    "id": "civilcraft:flight_station_biscuit",
+    "count": 2
+  },
+  "show_notification": false
+}

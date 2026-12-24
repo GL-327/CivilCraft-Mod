@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ABB",
+    " C ",
+    " C "
+  ],
+  "key": {
+    "A": "civilcraft:pure_crossing_cliffcopper",
+    "B": "civilcraft:pure_crossing_blister_tin",
+    "C": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:crossing_slide_shovel",
+    "count": 1
+  },
+  "show_notification": false
+}

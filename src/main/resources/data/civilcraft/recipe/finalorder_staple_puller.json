@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "AB",
+    " C",
+    " C"
+  ],
+  "key": {
+    "A": "civilcraft:pure_finalorder_stampite",
+    "B": "civilcraft:pure_finalorder_tapegold",
+    "C": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:finalorder_staple_puller",
+    "count": 1
+  },
+  "show_notification": false
+}

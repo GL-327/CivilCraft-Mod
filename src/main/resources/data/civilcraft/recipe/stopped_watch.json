@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "civilcraft:pure_steamglass",
+    "civilcraft:pure_dewsilver",
+    "civilcraft:stopped_minute_hand"
+  ],
+  "result": {
+    "id": "civilcraft:stopped_watch",
+    "count": 1
+  },
+  "show_notification": false
+}

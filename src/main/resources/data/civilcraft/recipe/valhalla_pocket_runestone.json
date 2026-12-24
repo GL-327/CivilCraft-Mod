@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "civilcraft:pure_valhalla_skaldsilver",
+    "civilcraft:pure_valhalla_hoardgold",
+    "civilcraft:valhalla_host_horn"
+  ],
+  "result": {
+    "id": "civilcraft:valhalla_pocket_runestone",
+    "count": 1
+  },
+  "show_notification": false
+}

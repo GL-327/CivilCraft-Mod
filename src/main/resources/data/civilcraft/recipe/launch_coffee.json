@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:paper",
+    "minecraft:cocoa_beans",
+    "civilcraft:raw_launch_gantrite"
+  ],
+  "result": {
+    "id": "civilcraft:launch_coffee",
+    "count": 2
+  },
+  "show_notification": false
+}

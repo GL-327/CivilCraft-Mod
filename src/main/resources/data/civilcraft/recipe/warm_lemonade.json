@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:glass_bottle",
+    "minecraft:sweet_berries",
+    "civilcraft:raw_sunbleach"
+  ],
+  "result": {
+    "id": "civilcraft:warm_lemonade",
+    "count": 2
+  },
+  "show_notification": false
+}

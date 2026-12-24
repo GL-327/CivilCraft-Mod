@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:glass_bottle",
+    "minecraft:iron_ingot",
+    "civilcraft:raw_fallenoff_washerite"
+  ],
+  "result": {
+    "id": "civilcraft:fallenoff_foremans_tea",
+    "count": 2
+  },
+  "show_notification": false
+}

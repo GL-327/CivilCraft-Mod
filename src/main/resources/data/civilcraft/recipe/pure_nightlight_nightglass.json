@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "civilcraft:raw_nightlight_nightglass",
+    "civilcraft:raw_nightlight_nightglass",
+    "civilcraft:raw_nightlight_nightglass",
+    "civilcraft:raw_nightlight_nightglass"
+  ],
+  "result": {
+    "id": "civilcraft:pure_nightlight_nightglass",
+    "count": 1
+  },
+  "show_notification": false
+}

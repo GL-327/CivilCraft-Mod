@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " AB",
+    "CD ",
+    "D  "
+  ],
+  "key": {
+    "A": "civilcraft:pure_pyramid_casing_silver",
+    "B": "civilcraft:pure_pyramid_rampstone",
+    "C": "civilcraft:pure_pyramid_haulcopper",
+    "D": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:pyramid_lever",
+    "count": 1
+  },
+  "show_notification": false
+}

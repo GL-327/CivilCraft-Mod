@@ -1,0 +1,23 @@
+{
+  "namespace": "crafting",
+  "cc_dark_dialog_bg": {
+    "type": "image",
+    "texture": "textures/ui/cc_dark_dialog",
+    "size": [
+      "100%",
+      "100%"
+    ]
+  },
+  "cc_dark_cell_bg": {
+    "type": "image",
+    "texture": "textures/ui/cc_dark_cell",
+    "size": [
+      "100%",
+      "100%"
+    ]
+  },
+  "inventory_screen_base": {
+    "$dialog_background": "crafting.cc_dark_dialog_bg",
+    "$background_images": "crafting.cc_dark_cell_bg"
+  }
+}

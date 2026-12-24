@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "civilcraft:pure_fare_brass",
+    "civilcraft:pure_green_man",
+    "civilcraft:two_miles_plate"
+  ],
+  "result": {
+    "id": "civilcraft:ticket_stub",
+    "count": 1
+  },
+  "show_notification": false
+}

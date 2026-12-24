@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " AB",
+    "C D",
+    " AE"
+  ],
+  "key": {
+    "A": "civilcraft:pure_graphite",
+    "B": "civilcraft:pure_highlight",
+    "C": "civilcraft:pure_bent_staple",
+    "D": "minecraft:string",
+    "E": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:rubber_band",
+    "count": 1
+  },
+  "show_notification": false
+}

@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "civilcraft:raw_greenglaze",
+    "civilcraft:raw_greenglaze",
+    "civilcraft:raw_greenglaze",
+    "civilcraft:raw_greenglaze"
+  ],
+  "result": {
+    "id": "civilcraft:pure_greenglaze",
+    "count": 1
+  },
+  "show_notification": false
+}

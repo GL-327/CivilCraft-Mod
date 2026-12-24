@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:sugar",
+    "minecraft:bone_meal",
+    "civilcraft:raw_unlit_murmurite"
+  ],
+  "result": {
+    "id": "civilcraft:unlit_cough_sweet",
+    "count": 2
+  },
+  "show_notification": false
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ABA",
+    "AAA",
+    "AAC"
+  ],
+  "key": {
+    "A": "civilcraft:pure_drip_beadsilver",
+    "B": "civilcraft:pure_drip_skinstone",
+    "C": "civilcraft:pure_drip_splashcrown"
+  },
+  "result": {
+    "id": "civilcraft:drip_bell_chestplate",
+    "count": 1
+  },
+  "show_notification": false
+}

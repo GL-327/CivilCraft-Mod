@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "civilcraft:herring",
+    "minecraft:bone_meal"
+  ],
+  "result": {
+    "id": "civilcraft:cut_bait",
+    "count": 8
+  },
+  "show_notification": false
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ABA",
+    "A A"
+  ],
+  "key": {
+    "A": "civilcraft:pure_sapstone",
+    "B": "civilcraft:pure_rootiron"
+  },
+  "result": {
+    "id": "civilcraft:second_growth_boots",
+    "count": 1
+  },
+  "show_notification": false
+}

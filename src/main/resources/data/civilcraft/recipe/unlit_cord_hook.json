@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "AB",
+    " C",
+    " C"
+  ],
+  "key": {
+    "A": "civilcraft:pure_unlit_murmurite",
+    "B": "civilcraft:pure_unlit_ringback",
+    "C": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:unlit_cord_hook",
+    "count": 1
+  },
+  "show_notification": false
+}

@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "civilcraft:raw_dewsilver",
+    "civilcraft:raw_dewsilver",
+    "civilcraft:raw_dewsilver",
+    "civilcraft:raw_dewsilver"
+  ],
+  "result": {
+    "id": "civilcraft:pure_dewsilver",
+    "count": 1
+  },
+  "show_notification": false
+}

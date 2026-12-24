@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "AB",
+    "CD",
+    " D"
+  ],
+  "key": {
+    "A": "civilcraft:pure_potsherd",
+    "B": "civilcraft:pure_greenglaze",
+    "C": "civilcraft:pure_feedstone",
+    "D": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:billhook",
+    "count": 1
+  },
+  "show_notification": false
+}

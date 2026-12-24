@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ABC",
+    " D "
+  ],
+  "key": {
+    "A": "civilcraft:pure_dayb_grout_silver",
+    "B": "civilcraft:pure_dayb_tesserite",
+    "C": "civilcraft:pure_dayb_glazeline_copper",
+    "D": "minecraft:stick"
+  },
+  "result": {
+    "id": "civilcraft:dayb_stylus",
+    "count": 1
+  },
+  "show_notification": false
+}
